@@ -6,8 +6,6 @@ Not the first, but the best phone call recorder with [TrollStore](https://ios.cf
 
 [<img width="150" src="https://docs.havoc.app/img/badges/get_square.svg" alt="Get It On Havoc" />][now-on-havoc]
 
-![Screenshot](./res/screenshot.png)
-
 - Supports iOS 15.0 to iOS 17.0
 - **No iOS 14 support.**
 
@@ -51,7 +49,7 @@ Except for English and Simplified Chinese, all other localizations were generate
 
 ## Localization
 
-At minimum, a localization should include `Localizable.strings` and `InfoPlist.strings`. Example: [Localizable.strings](https://github.com/Lessica/TrollRecorder/blob/main/res/en.lproj/Localizable.strings).
+At minimum, a localization should include `Localizable.strings` and `InfoPlist.strings`. Example: [Localizable.strings](./res/en.lproj/Localizable.strings).
 
 **🙇 PLEASE HELP REVIEW LLM-GENERATED LOCALIZATIONS!**
 

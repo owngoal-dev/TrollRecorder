@@ -8,11 +8,7 @@
 
 All permissions requested by the app are solely to provide the necessary functionality. Most data processing occurs locally on your device.
 
-However, data related to technical errors may be uploaded to our servers to assist in improving app functionality. Additionally, cookies and similar technologies may be used to recognize your purchase record.
-
-## Technical Error Reporting
-
-We collect data on technical errors encountered while using our app to help improve its functionality. This data is securely uploaded to our servers and handled according to our data security protocols. For more information on how this data is used, please refer to the security information at [Bugsnag Security](https://www.bugsnag.com/product/security/).
+Cookies and similar technologies may be used to recognize your purchase record.
 
 ## Cookies and Similar Technologies
 
@@ -24,7 +20,7 @@ Your personal information remains confidential, and we do not share it with thir
 
 ## Cloud Storage Integration
 
-“TrollRecorder” allows users to upload their recordings to their own Google Drive, Dropbox, and Microsoft OneDrive accounts. This feature is optional and requires user authentication with the respective cloud storage service. The app securely stores your cloud storage credentials on your device; authentication is handled securely through the respective service’s API. Your recordings are uploaded directly from your device to your chosen cloud storage service, and “TrollRecorder” does not have access to your recordings stored in these services.
+“TrollRecorder” allows users to upload their recordings to their own Google Drive, Dropbox, and Microsoft OneDrive accounts. This feature is optional and requires user authentication with the respective cloud storage service. The app securely stores your cloud storage credentials on your device; authentication is handled securely through the respective service’s API. Your recordings are uploaded directly from your device to your chosen cloud storage service, and “TrollRecorder” does not have access to your recordings stored in these services.
 
 ## Links to Other Websites
 
