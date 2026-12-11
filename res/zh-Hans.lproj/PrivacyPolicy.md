@@ -4,11 +4,7 @@
 
 ## 个人数据收集与使用
 
-“巨魔录音机“ 不会收集或上传任何个人数据和录音。应用请求的所有权限都是为了提供应用程序功能所需的服务。大多数数据处理在您的设备上本地进行。然而，与技术错误有关的数据可能会被上传到 Bugsnag 的服务器，以帮助改进应用程序功能，同时可能会使用 Cookie 和类似技术来识别您的购买记录。
-
-## 技术错误报告
-
-我们收集使用应用程序时遇到的技术错误时候的数据，以帮助改善其功能。这些数据将安全上传到 Bugsnag 的服务器，并按照其数据安全协议处理。有关如何使用这些数据的更多信息，请参阅 [Bugsnag Security](https://www.bugsnag.com/product/security/) 上有关数据安全的信息。
+“巨魔录音机“ 不会收集或上传任何个人数据和录音。应用请求的所有权限都是为了提供应用程序功能所需的服务。大多数数据处理在您的设备上本地进行。应用可能会使用 Cookie 和类似技术来识别您的购买记录。
 
 ## Cookie 和类似技术
 
@@ -46,7 +42,7 @@
 用户有权访问、更正或删除其在我们这里存储的个人信息。用户可以通过下方联系方式与我们联系以行使这些权利。
 
 - 电子邮件：[82flex@gmail.com](mailto:82flex@gmail.com)
-- 官方网站：[TrollRecorder](https://github.com/Lessica/TrollRecorder/issues/)
+- 官方网站：[TrollRecorder](https://github.com/owngoal-dev/TrollRecorder/issues/)
 
 ## 本隐私政策的变更
 

@@ -511,6 +511,9 @@
 /* Translated with LLM */
 "Byte Count" = "Počet bajtů";
 
+/* Recording list appearance. */
+"Cached Recording" = "Dočasná nahrávka";
+
 /* Translated with LLM */
 "Calculating…" = "Probíhá výpočet…";
 
@@ -1010,6 +1013,9 @@
 "Directory not found." = "Adresář nebyl nalezen.";
 
 /* Translated with LLM */
+"Disable Jailbreak Root Mode?" = "Vypnout režim kořene jailbreaku?";
+
+/* Translated with LLM */
 "Disabled" = "Vypnuto";
 
 /* Translated with LLM */
@@ -1074,6 +1080,12 @@
 
 /* Translated with LLM */
 "Display a notification banner when the synchronization fails." = "Zobrazit oznamovací banner, když se synchronizace nezdaří.";
+
+/* Recording list appearance. */
+"Display contact photos for Phone and FaceTime recordings." = "Zobrazovat fotografie kontaktů u nahrávek hovorů z aplikací Telefon a FaceTime.";
+
+/* Recording list appearance. */
+"Display large icons beside recordings instead of waveform previews." = "Zobrazovat vedle nahrávek velké ikony místo náhledů průběhu vlny.";
 
 /* Translated with LLM */
 "Display the detail of recordings in the notification banner." = "Zobrazit podrobnosti nahrávek v oznamovacím banneru.";
@@ -1209,6 +1221,9 @@
 
 /* Translated with LLM */
 "Enable Face ID" = "Povolit Face ID";
+
+/* Translated with LLM */
+"Enable Jailbreak Root Mode?" = "Zapnout režim kořene jailbreaku?";
 
 /* Translated with LLM */
 "Enable level metering to drive the real-time waveform on the “Recording” status panel and present a bar indicator when the hoverball is folded." = "Povolte měření úrovně pro řízení průběhu v reálném čase na stavovém panelu „Nahrávání“ a zobrazení sloupcového indikátoru, když je sbalená plovoucí koule.";
@@ -1805,10 +1820,16 @@
 "Item #%lu" = "Položka #%lu";
 
 /* Translated with LLM */
+"Jailbreak Root Mode" = "Režim kořene jailbreaku";
+
+/* Translated with LLM */
 "Just in case that you love it." = "Jen pro případ, že se ti to líbí.";
 
 /* Translated with LLM */
 "Just now" = "Právě teď";
+
+/* Translated with LLM */
+"Keep recordings, settings and caches in the jailbreak root instead of their default location. iCloud features are not available in this mode." = "Uchovávat nahrávky, nastavení a mezipaměti v kořeni jailbreaku místo výchozího umístění. Funkce iCloudu nejsou v tomto režimu dostupné.";
 
 /* Translated with LLM */
 "Keep Screen On When Connected" = "Ponechat obrazovku zapnutou při připojení";
@@ -2738,6 +2759,9 @@
 "Recording (Localized)" = "Nahrávání (lokalizované)";
 
 /* Translated with LLM */
+"Recording Briefly Interrupted" = "Nahrávání krátce přerušeno";
+
+/* Translated with LLM */
 "recording directory" = "adresář nahrávek";
 
 /* Translated with LLM */
@@ -2745,6 +2769,9 @@
 
 /* Translated with LLM */
 "recording file" = "soubor nahrávky";
+
+/* Translated with LLM */
+"Recording has resumed, but audio during the interruption was not recorded." = "Nahrávání bylo obnoveno, ale zvuk během přerušení nebyl zaznamenán.";
 
 /* Translated with LLM */
 "Recording Info" = "Informace o nahrávání";
@@ -2897,7 +2924,13 @@
 "Restart Render Server" = "Restartovat vykreslovací server";
 
 /* Translated with LLM */
+"Restart Required" = "Je vyžadován restart";
+
+/* Translated with LLM */
 "Restart SpringBoard and “Launch Shield” widgets." = "Restartovat SpringBoard a widgety „Launch Shield“.";
+
+/* Translated with LLM */
+"Restart Userspace" = "Restartovat uživatelský prostor";
 
 /* Translated with LLM */
 "Restore" = "Obnovit";
@@ -2985,6 +3018,9 @@
 
 /* Translated with LLM */
 "Scene Identification" = "Identifikace scény";
+
+/* Recording list appearance. */
+"Scheduled for Automatic Removal" = "Naplánováno automatické odstranění";
 
 /* Translated with LLM */
 "screen" = "obrazovka";
@@ -3166,11 +3202,17 @@
 /* Translated with LLM */
 "Show Bundle Name" = "Zobrazit název svazku";
 
+/* Recording list appearance. */
+"Show Contact Avatars" = "Zobrazit fotografie kontaktů";
+
 /* Translated with LLM */
 "Show Contact Names" = "Zobrazit jména kontaktů";
 
 /* Translated with LLM */
 "Show Hoverball" = "Zobrazit Hoverball";
+
+/* Recording list appearance. */
+"Show Large Icons" = "Zobrazit velké ikony";
 
 /* Translated with LLM */
 "Show Notification" = "Zobrazit oznámení";
@@ -3893,6 +3935,9 @@
 "Unable to locate your personal “OneDrive”." = "Nelze najít váš osobní „OneDrive“.";
 
 /* Translated with LLM */
+"Unable to move your data. Nothing has been changed." = "Vaše data se nepodařilo přesunout. Nic nebylo změněno.";
+
+/* Translated with LLM */
 "Unable to perform incremental bi-directional synchronization, a full resynchronization is required." = "Nelze provést přírůstkovou obousměrnou synchronizaci, je nutná úplná resynchronizace.";
 
 /* Translated with LLM */
@@ -4406,7 +4451,16 @@
 "You may need to reboot your device to make this application work properly." = "Pro správnou funkci této aplikace může být nutné restartovat zařízení.";
 
 /* Translated with LLM */
+"Your data has been moved, but userspace could not be restarted. Please restart userspace manually." = "Vaše data byla přesunuta, ale uživatelský prostor se nepodařilo restartovat. Restartujte jej prosím ručně.";
+
+/* Translated with LLM */
 "Your information on this %@ will be uploaded and merged with the recordings stored in “%@”." = "Vaše informace o tomto %1$@ budou nahrány a sloučeny s nahrávkami uloženými v „%2$@“.";
+
+/* Translated with LLM */
+"Your recordings, settings and caches will be moved back to their default location. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "Vaše nahrávky, nastavení a mezipaměti budou přesunuty zpět do výchozího umístění. Probíhající nahrávání bude zastaveno. Aby se změna projevila, je třeba restartovat uživatelský prostor.";
+
+/* Translated with LLM */
+"Your recordings, settings and caches will be moved to the jailbreak root. “Smart Cloud Archive” and “Backup With iCloud” will be turned off. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "Vaše nahrávky, nastavení a mezipaměti budou přesunuty do kořene jailbreaku. „Chytrý cloudový archiv“ a „Zálohování pomocí iCloudu“ budou vypnuty. Probíhající nahrávání bude zastaveno. Aby se změna projevila, je třeba restartovat uživatelský prostor.";
 
 /* Translated with LLM */
 "You’re now using the free version of “TrollRecorder JB”." = "Nyní používáte bezplatnou verzi „TrollRecorder JB“.";

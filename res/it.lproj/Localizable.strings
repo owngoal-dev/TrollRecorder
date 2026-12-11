@@ -511,6 +511,9 @@
 /* Translated with LLM */
 "Byte Count" = "Conteggio byte";
 
+/* Recording list appearance. */
+"Cached Recording" = "Registrazione temporanea";
+
 /* Translated with LLM */
 "Calculating…" = "Calcolo in corso…";
 
@@ -1010,6 +1013,9 @@
 "Directory not found." = "Directory non trovata.";
 
 /* Translated with LLM */
+"Disable Jailbreak Root Mode?" = "Disattivare la modalità root del jailbreak?";
+
+/* Translated with LLM */
 "Disabled" = "Disabilitato";
 
 /* Translated with LLM */
@@ -1074,6 +1080,12 @@
 
 /* Translated with LLM */
 "Display a notification banner when the synchronization fails." = "Mostra un banner di notifica quando la sincronizzazione fallisce.";
+
+/* Recording list appearance. */
+"Display contact photos for Phone and FaceTime recordings." = "Mostra le foto dei contatti per le registrazioni delle chiamate di Telefono e FaceTime.";
+
+/* Recording list appearance. */
+"Display large icons beside recordings instead of waveform previews." = "Mostra icone grandi accanto alle registrazioni al posto delle anteprime della forma d’onda.";
 
 /* Translated with LLM */
 "Display the detail of recordings in the notification banner." = "Visualizza i dettagli delle registrazioni nel banner di notifica.";
@@ -1209,6 +1221,9 @@
 
 /* Translated with LLM */
 "Enable Face ID" = "Abilita Face ID";
+
+/* Translated with LLM */
+"Enable Jailbreak Root Mode?" = "Attivare la modalità root del jailbreak?";
 
 /* Translated with LLM */
 "Enable level metering to drive the real-time waveform on the “Recording” status panel and present a bar indicator when the hoverball is folded." = "Abilita la misurazione del livello per pilotare la forma d’onda in tempo reale sul pannello di stato “Registrazione” e presentare un indicatore a barre quando la sfera fluttuante è compressa.";
@@ -1805,10 +1820,16 @@
 "Item #%lu" = "Elemento #%lu";
 
 /* Translated with LLM */
+"Jailbreak Root Mode" = "Modalità root del jailbreak";
+
+/* Translated with LLM */
 "Just in case that you love it." = "Nel caso in cui ti piaccia.";
 
 /* Translated with LLM */
 "Just now" = "Proprio ora";
+
+/* Translated with LLM */
+"Keep recordings, settings and caches in the jailbreak root instead of their default location. iCloud features are not available in this mode." = "Conserva registrazioni, impostazioni e cache nella root del jailbreak anziché nella posizione predefinita. Le funzioni iCloud non sono disponibili in questa modalità.";
 
 /* Translated with LLM */
 "Keep Screen On When Connected" = "Mantieni lo schermo acceso quando connesso";
@@ -2738,6 +2759,9 @@
 "Recording (Localized)" = "Registrazione (localizzata)";
 
 /* Translated with LLM */
+"Recording Briefly Interrupted" = "Registrazione interrotta brevemente";
+
+/* Translated with LLM */
 "recording directory" = "directory di registrazione";
 
 /* Translated with LLM */
@@ -2745,6 +2769,9 @@
 
 /* Translated with LLM */
 "recording file" = "file di registrazione";
+
+/* Translated with LLM */
+"Recording has resumed, but audio during the interruption was not recorded." = "La registrazione è ripresa, ma l’audio durante l’interruzione non è stato registrato.";
 
 /* Translated with LLM */
 "Recording Info" = "Informazioni registrazione";
@@ -2897,7 +2924,13 @@
 "Restart Render Server" = "Riavvia il server di rendering";
 
 /* Translated with LLM */
+"Restart Required" = "Riavvio necessario";
+
+/* Translated with LLM */
 "Restart SpringBoard and “Launch Shield” widgets." = "Riavvia SpringBoard e i widget “Launch Shield”.";
+
+/* Translated with LLM */
+"Restart Userspace" = "Riavvia userspace";
 
 /* Translated with LLM */
 "Restore" = "Ripristina";
@@ -2985,6 +3018,9 @@
 
 /* Translated with LLM */
 "Scene Identification" = "Identificazione della scena";
+
+/* Recording list appearance. */
+"Scheduled for Automatic Removal" = "Eliminazione automatica programmata";
 
 /* Translated with LLM */
 "screen" = "schermo";
@@ -3166,11 +3202,17 @@
 /* Translated with LLM */
 "Show Bundle Name" = "Mostra il nome del bundle";
 
+/* Recording list appearance. */
+"Show Contact Avatars" = "Mostra foto dei contatti";
+
 /* Translated with LLM */
 "Show Contact Names" = "Mostra i nomi dei contatti";
 
 /* Translated with LLM */
 "Show Hoverball" = "Mostra Hoverball";
+
+/* Recording list appearance. */
+"Show Large Icons" = "Mostra icone grandi";
 
 /* Translated with LLM */
 "Show Notification" = "Mostra notifica";
@@ -3893,6 +3935,9 @@
 "Unable to locate your personal “OneDrive”." = "Impossibile individuare il tuo “OneDrive” personale.";
 
 /* Translated with LLM */
+"Unable to move your data. Nothing has been changed." = "Impossibile spostare i tuoi dati. Non è stato modificato nulla.";
+
+/* Translated with LLM */
 "Unable to perform incremental bi-directional synchronization, a full resynchronization is required." = "Impossibile eseguire la sincronizzazione bidirezionale incrementale, è necessaria una risincronizzazione completa.";
 
 /* Translated with LLM */
@@ -4406,7 +4451,16 @@
 "You may need to reboot your device to make this application work properly." = "Potrebbe essere necessario riavviare il dispositivo per far funzionare correttamente questa applicazione.";
 
 /* Translated with LLM */
+"Your data has been moved, but userspace could not be restarted. Please restart userspace manually." = "I tuoi dati sono stati spostati, ma non è stato possibile riavviare lo userspace. Riavvialo manualmente.";
+
+/* Translated with LLM */
 "Your information on this %@ will be uploaded and merged with the recordings stored in “%@”." = "Le tue informazioni su %1$@ verranno caricate e unite alle registrazioni archiviate in “%2$@”.";
+
+/* Translated with LLM */
+"Your recordings, settings and caches will be moved back to their default location. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "Le tue registrazioni, impostazioni e cache verranno riportate nella posizione predefinita. Qualsiasi registrazione in corso verrà interrotta. È necessario riavviare lo userspace per applicare la modifica.";
+
+/* Translated with LLM */
+"Your recordings, settings and caches will be moved to the jailbreak root. “Smart Cloud Archive” and “Backup With iCloud” will be turned off. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "Le tue registrazioni, impostazioni e cache verranno spostate nella root del jailbreak. “Archivio cloud intelligente” e “Backup con iCloud” verranno disattivati. Qualsiasi registrazione in corso verrà interrotta. È necessario riavviare lo userspace per applicare la modifica.";
 
 /* Translated with LLM */
 "You’re now using the free version of “TrollRecorder JB”." = "Stai utilizzando la versione gratuita di “TrollRecorder JB”.";

@@ -511,6 +511,9 @@
 /* Translated with LLM */
 "Byte Count" = "バイト数";
 
+/* Recording list appearance. */
+"Cached Recording" = "一時録音";
+
 /* Translated with LLM */
 "Calculating…" = "計算中…";
 
@@ -1010,6 +1013,9 @@
 "Directory not found." = "ディレクトリが見つかりません。";
 
 /* Translated with LLM */
+"Disable Jailbreak Root Mode?" = "脱獄ルートモードを無効にしますか？";
+
+/* Translated with LLM */
 "Disabled" = "無効";
 
 /* Translated with LLM */
@@ -1074,6 +1080,12 @@
 
 /* Translated with LLM */
 "Display a notification banner when the synchronization fails." = "同期に失敗したときに通知バナーを表示する。";
+
+/* Recording list appearance. */
+"Display contact photos for Phone and FaceTime recordings." = "電話とFaceTimeの通話録音に連絡先の写真を表示します。";
+
+/* Recording list appearance. */
+"Display large icons beside recordings instead of waveform previews." = "波形プレビューの代わりに、録音の横に大きいアイコンを表示します。";
 
 /* Translated with LLM */
 "Display the detail of recordings in the notification banner." = "通知バナーに録音の詳細を表示する。";
@@ -1209,6 +1221,9 @@
 
 /* Translated with LLM */
 "Enable Face ID" = "Face IDを有効にする";
+
+/* Translated with LLM */
+"Enable Jailbreak Root Mode?" = "脱獄ルートモードを有効にしますか？";
 
 /* Translated with LLM */
 "Enable level metering to drive the real-time waveform on the “Recording” status panel and present a bar indicator when the hoverball is folded." = "レベルメータリングを有効にして、「録音中」ステータスパネルのリアルタイム波形を駆動し、ホバーボールが折りたたまれたときにバーインジケータを表示します。";
@@ -1805,10 +1820,16 @@
 "Item #%lu" = "項目 #%lu";
 
 /* Translated with LLM */
+"Jailbreak Root Mode" = "脱獄ルートモード";
+
+/* Translated with LLM */
 "Just in case that you love it." = "万が一、気に入っていただけたら。";
 
 /* Translated with LLM */
 "Just now" = "たった今";
+
+/* Translated with LLM */
+"Keep recordings, settings and caches in the jailbreak root instead of their default location. iCloud features are not available in this mode." = "録音、設定、キャッシュをデフォルトの場所ではなく脱獄ルートに保存します。このモードでは iCloud 関連の機能は利用できません。";
 
 /* Translated with LLM */
 "Keep Screen On When Connected" = "接続時に画面をオンのままにする";
@@ -2738,6 +2759,9 @@
 "Recording (Localized)" = "録音（ローカライズ）";
 
 /* Translated with LLM */
+"Recording Briefly Interrupted" = "録音が一時中断されました";
+
+/* Translated with LLM */
 "recording directory" = "録音ディレクトリ";
 
 /* Translated with LLM */
@@ -2745,6 +2769,9 @@
 
 /* Translated with LLM */
 "recording file" = "録音ファイル";
+
+/* Translated with LLM */
+"Recording has resumed, but audio during the interruption was not recorded." = "録音は再開されましたが、中断中の音声は録音されていません。";
 
 /* Translated with LLM */
 "Recording Info" = "録音情報";
@@ -2897,7 +2924,13 @@
 "Restart Render Server" = "レンダーサーバーを再起動";
 
 /* Translated with LLM */
+"Restart Required" = "再起動が必要です";
+
+/* Translated with LLM */
 "Restart SpringBoard and “Launch Shield” widgets." = "SpringBoardを再起動し、「Launch Shield」ウィジェットを起動します。";
+
+/* Translated with LLM */
+"Restart Userspace" = "ユーザースペースを再起動";
 
 /* Translated with LLM */
 "Restore" = "復元";
@@ -2985,6 +3018,9 @@
 
 /* Translated with LLM */
 "Scene Identification" = "シーン識別";
+
+/* Recording list appearance. */
+"Scheduled for Automatic Removal" = "自動削除予定";
 
 /* Translated with LLM */
 "screen" = "画面収録";
@@ -3166,11 +3202,17 @@
 /* Translated with LLM */
 "Show Bundle Name" = "バンドル名を表示";
 
+/* Recording list appearance. */
+"Show Contact Avatars" = "連絡先の写真を表示";
+
 /* Translated with LLM */
 "Show Contact Names" = "連絡先の名前を表示";
 
 /* Translated with LLM */
 "Show Hoverball" = "ホバーボールを表示";
+
+/* Recording list appearance. */
+"Show Large Icons" = "大きいアイコンを表示";
 
 /* Translated with LLM */
 "Show Notification" = "通知を表示";
@@ -3893,6 +3935,9 @@
 "Unable to locate your personal “OneDrive”." = "個人の「OneDrive」が見つかりません。";
 
 /* Translated with LLM */
+"Unable to move your data. Nothing has been changed." = "データを移動できませんでした。何も変更されていません。";
+
+/* Translated with LLM */
 "Unable to perform incremental bi-directional synchronization, a full resynchronization is required." = "増分双方向同期を実行できません。完全な再同期が必要です。";
 
 /* Translated with LLM */
@@ -4406,7 +4451,16 @@
 "You may need to reboot your device to make this application work properly." = "このアプリケーションを正しく動作させるには、デバイスの再起動が必要な場合があります。";
 
 /* Translated with LLM */
+"Your data has been moved, but userspace could not be restarted. Please restart userspace manually." = "データは移動されましたが、ユーザースペースを再起動できませんでした。手動でユーザースペースを再起動してください。";
+
+/* Translated with LLM */
 "Your information on this %@ will be uploaded and merged with the recordings stored in “%@”." = "この%1$@のあなたの情報はアップロードされ、「%2$@」に保存されている録音と統合されます。";
+
+/* Translated with LLM */
+"Your recordings, settings and caches will be moved back to their default location. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "録音、設定、キャッシュがデフォルトの場所に戻されます。進行中の録音は停止されます。変更を適用するにはユーザースペースの再起動が必要です。";
+
+/* Translated with LLM */
+"Your recordings, settings and caches will be moved to the jailbreak root. “Smart Cloud Archive” and “Backup With iCloud” will be turned off. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "録音、設定、キャッシュが脱獄ルートに移動され、「スマートクラウドアーカイブ」と「iCloudでバックアップ」がオフになります。進行中の録音は停止されます。変更を適用するにはユーザースペースの再起動が必要です。";
 
 /* Translated with LLM */
 "You’re now using the free version of “TrollRecorder JB”." = "「TrollRecorder JB」の無料版をご利用中です。";

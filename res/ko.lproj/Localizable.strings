@@ -511,6 +511,9 @@
 /* Translated with LLM */
 "Byte Count" = "바이트 수";
 
+/* Recording list appearance. */
+"Cached Recording" = "임시 녹음";
+
 /* Translated with LLM */
 "Calculating…" = "계산 중...";
 
@@ -1010,6 +1013,9 @@
 "Directory not found." = "디렉토리를 찾을 수 없습니다.";
 
 /* Translated with LLM */
+"Disable Jailbreak Root Mode?" = "탈옥 루트 모드를 끄시겠습니까?";
+
+/* Translated with LLM */
 "Disabled" = "끄기";
 
 /* Translated with LLM */
@@ -1074,6 +1080,12 @@
 
 /* Translated with LLM */
 "Display a notification banner when the synchronization fails." = "동기화에 실패하면 알림 배너를 표시합니다.";
+
+/* Recording list appearance. */
+"Display contact photos for Phone and FaceTime recordings." = "전화 및 FaceTime 통화 녹음에 연락처 사진을 표시합니다.";
+
+/* Recording list appearance. */
+"Display large icons beside recordings instead of waveform previews." = "파형 미리보기 대신 녹음 옆에 큰 아이콘을 표시합니다.";
 
 /* Translated with LLM */
 "Display the detail of recordings in the notification banner." = "알림 배너에 녹음 세부사항을 표시합니다.";
@@ -1209,6 +1221,9 @@
 
 /* Translated with LLM */
 "Enable Face ID" = "Face ID 활성화";
+
+/* Translated with LLM */
+"Enable Jailbreak Root Mode?" = "탈옥 루트 모드를 켜시겠습니까?";
 
 /* Translated with LLM */
 "Enable level metering to drive the real-time waveform on the “Recording” status panel and present a bar indicator when the hoverball is folded." = "레벨 미터링을 활성화하여 ’녹음 중’ 상태 패널에서 실시간 파형을 구동하고 호버볼이 접혀 있을 때 막대 표시기를 표시합니다.";
@@ -1805,10 +1820,16 @@
 "Item #%lu" = "항목 #%lu";
 
 /* Translated with LLM */
+"Jailbreak Root Mode" = "탈옥 루트 모드";
+
+/* Translated with LLM */
 "Just in case that you love it." = "당신이 그것을 좋아하길 바랍니다.";
 
 /* Translated with LLM */
 "Just now" = "지금";
+
+/* Translated with LLM */
+"Keep recordings, settings and caches in the jailbreak root instead of their default location. iCloud features are not available in this mode." = "녹음, 설정 및 캐시를 기본 위치 대신 탈옥 루트에 보관합니다. 이 모드에서는 iCloud 관련 기능을 사용할 수 없습니다.";
 
 /* Translated with LLM */
 "Keep Screen On When Connected" = "연결 시 화면 켜짐 유지";
@@ -2738,6 +2759,9 @@
 "Recording (Localized)" = "녹음 (현지화)";
 
 /* Translated with LLM */
+"Recording Briefly Interrupted" = "녹음이 잠시 중단됨";
+
+/* Translated with LLM */
 "recording directory" = "녹음 디렉터리";
 
 /* Translated with LLM */
@@ -2745,6 +2769,9 @@
 
 /* Translated with LLM */
 "recording file" = "녹음 파일";
+
+/* Translated with LLM */
+"Recording has resumed, but audio during the interruption was not recorded." = "녹음이 재개되었지만 중단된 동안의 오디오는 녹음되지 않았습니다.";
 
 /* Translated with LLM */
 "Recording Info" = "녹음 정보";
@@ -2897,7 +2924,13 @@
 "Restart Render Server" = "렌더링 서버 재시작";
 
 /* Translated with LLM */
+"Restart Required" = "재시작 필요";
+
+/* Translated with LLM */
 "Restart SpringBoard and “Launch Shield” widgets." = "SpringBoard 및 “Launch Shield” 위젯을 다시 시작합니다.";
+
+/* Translated with LLM */
+"Restart Userspace" = "유저스페이스 재시작";
 
 /* Translated with LLM */
 "Restore" = "복원";
@@ -2985,6 +3018,9 @@
 
 /* Translated with LLM */
 "Scene Identification" = "상황 인식";
+
+/* Recording list appearance. */
+"Scheduled for Automatic Removal" = "자동 삭제 예정";
 
 /* Translated with LLM */
 "screen" = "화면";
@@ -3166,11 +3202,17 @@
 /* Translated with LLM */
 "Show Bundle Name" = "번들 이름 표시";
 
+/* Recording list appearance. */
+"Show Contact Avatars" = "연락처 사진 표시";
+
 /* Translated with LLM */
 "Show Contact Names" = "연락처 이름 표시";
 
 /* Translated with LLM */
 "Show Hoverball" = "호버볼 표시";
+
+/* Recording list appearance. */
+"Show Large Icons" = "큰 아이콘 표시";
 
 /* Translated with LLM */
 "Show Notification" = "알림 표시";
@@ -3893,6 +3935,9 @@
 "Unable to locate your personal “OneDrive”." = "개인 “OneDrive“를 찾을 수 없습니다.";
 
 /* Translated with LLM */
+"Unable to move your data. Nothing has been changed." = "데이터를 이동할 수 없습니다. 변경된 내용이 없습니다.";
+
+/* Translated with LLM */
 "Unable to perform incremental bi-directional synchronization, a full resynchronization is required." = "증분적 양방향 동기화를 수행할 수 없으므로 전체 재동기화가 필요합니다.";
 
 /* Translated with LLM */
@@ -4406,7 +4451,16 @@
 "You may need to reboot your device to make this application work properly." = "이 응용 프로그램이 제대로 작동하려면 기기를 재시동해야 할 수도 있습니다.";
 
 /* Translated with LLM */
+"Your data has been moved, but userspace could not be restarted. Please restart userspace manually." = "데이터는 이동되었지만 유저스페이스를 재시작하지 못했습니다. 유저스페이스를 직접 재시작하세요.";
+
+/* Translated with LLM */
 "Your information on this %@ will be uploaded and merged with the recordings stored in “%@”." = "%1$@에 대한 귀하의 정보가 업로드되고 “%2$@“에 저장된 녹음과 병합됩니다.";
+
+/* Translated with LLM */
+"Your recordings, settings and caches will be moved back to their default location. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "녹음, 설정 및 캐시가 기본 위치로 다시 이동됩니다. 진행 중인 녹음은 중지됩니다. 변경 사항을 적용하려면 유저스페이스를 재시작해야 합니다.";
+
+/* Translated with LLM */
+"Your recordings, settings and caches will be moved to the jailbreak root. “Smart Cloud Archive” and “Backup With iCloud” will be turned off. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "녹음, 설정 및 캐시가 탈옥 루트로 이동되고 “지능형 클라우드 아카이브”와 “iCloud로 백업”이 꺼집니다. 진행 중인 녹음은 중지됩니다. 변경 사항을 적용하려면 유저스페이스를 재시작해야 합니다.";
 
 /* Translated with LLM */
 "You’re now using the free version of “TrollRecorder JB”." = "귀하는 현재 “TrollRecorder JB” 무료 버전을 사용하고 계십니다.";

@@ -511,6 +511,9 @@
 /* Translated with LLM */
 "Byte Count" = "Jumlah Byte";
 
+/* Recording list appearance. */
+"Cached Recording" = "Rekaman Sementara";
+
 /* Translated with LLM */
 "Calculating…" = "Menghitung…";
 
@@ -1010,6 +1013,9 @@
 "Directory not found." = "Direktori tidak ditemukan.";
 
 /* Translated with LLM */
+"Disable Jailbreak Root Mode?" = "Nonaktifkan Mode Root Jailbreak?";
+
+/* Translated with LLM */
 "Disabled" = "Dinonaktifkan";
 
 /* Translated with LLM */
@@ -1074,6 +1080,12 @@
 
 /* Translated with LLM */
 "Display a notification banner when the synchronization fails." = "Tampilkan spanduk notifikasi saat sinkronisasi gagal.";
+
+/* Recording list appearance. */
+"Display contact photos for Phone and FaceTime recordings." = "Tampilkan foto kontak untuk rekaman panggilan Telepon dan FaceTime.";
+
+/* Recording list appearance. */
+"Display large icons beside recordings instead of waveform previews." = "Tampilkan ikon besar di samping rekaman sebagai pengganti pratinjau bentuk gelombang.";
 
 /* Translated with LLM */
 "Display the detail of recordings in the notification banner." = "Menampilkan detail rekaman di spanduk notifikasi.";
@@ -1209,6 +1221,9 @@
 
 /* Translated with LLM */
 "Enable Face ID" = "Aktifkan Face ID";
+
+/* Translated with LLM */
+"Enable Jailbreak Root Mode?" = "Aktifkan Mode Root Jailbreak?";
 
 /* Translated with LLM */
 "Enable level metering to drive the real-time waveform on the “Recording” status panel and present a bar indicator when the hoverball is folded." = "Aktifkan pengukuran level untuk menggerakkan bentuk gelombang waktu nyata pada panel status “Rekaman” dan menampilkan indikator batang saat hoverball dilipat.";
@@ -1805,10 +1820,16 @@
 "Item #%lu" = "Item #%lu";
 
 /* Translated with LLM */
+"Jailbreak Root Mode" = "Mode Root Jailbreak";
+
+/* Translated with LLM */
 "Just in case that you love it." = "Siapa tahu Anda menyukainya.";
 
 /* Translated with LLM */
 "Just now" = "Baru saja";
+
+/* Translated with LLM */
+"Keep recordings, settings and caches in the jailbreak root instead of their default location. iCloud features are not available in this mode." = "Simpan rekaman, pengaturan, dan cache di root jailbreak, bukan di lokasi default. Fitur iCloud tidak tersedia dalam mode ini.";
 
 /* Translated with LLM */
 "Keep Screen On When Connected" = "Jaga Layar Tetap Menyala Saat Tersambung";
@@ -2738,6 +2759,9 @@
 "Recording (Localized)" = "Rekaman (Lokal)";
 
 /* Translated with LLM */
+"Recording Briefly Interrupted" = "Perekaman Terputus Sejenak";
+
+/* Translated with LLM */
 "recording directory" = "direktori rekaman";
 
 /* Translated with LLM */
@@ -2745,6 +2769,9 @@
 
 /* Translated with LLM */
 "recording file" = "file rekaman";
+
+/* Translated with LLM */
+"Recording has resumed, but audio during the interruption was not recorded." = "Perekaman telah dilanjutkan, tetapi audio selama gangguan tidak terekam.";
 
 /* Translated with LLM */
 "Recording Info" = "Info Perekaman";
@@ -2897,7 +2924,13 @@
 "Restart Render Server" = "Mulai Ulang Server Render";
 
 /* Translated with LLM */
+"Restart Required" = "Perlu Mulai Ulang";
+
+/* Translated with LLM */
 "Restart SpringBoard and “Launch Shield” widgets." = "Mulai ulang SpringBoard dan widget “Launch Shield”.";
+
+/* Translated with LLM */
+"Restart Userspace" = "Mulai Ulang Userspace";
 
 /* Translated with LLM */
 "Restore" = "Pulihkan";
@@ -2985,6 +3018,9 @@
 
 /* Translated with LLM */
 "Scene Identification" = "Identifikasi Panggilan";
+
+/* Recording list appearance. */
+"Scheduled for Automatic Removal" = "Dijadwalkan untuk Dihapus Otomatis";
 
 /* Translated with LLM */
 "screen" = "layar";
@@ -3166,11 +3202,17 @@
 /* Translated with LLM */
 "Show Bundle Name" = "Tampilkan Nama Bundel";
 
+/* Recording list appearance. */
+"Show Contact Avatars" = "Tampilkan Foto Kontak";
+
 /* Translated with LLM */
 "Show Contact Names" = "Tampilkan Nama Kontak";
 
 /* Translated with LLM */
 "Show Hoverball" = "Tampilkan Hoverball";
+
+/* Recording list appearance. */
+"Show Large Icons" = "Tampilkan Ikon Besar";
 
 /* Translated with LLM */
 "Show Notification" = "Tampilkan Pemberitahuan";
@@ -3893,6 +3935,9 @@
 "Unable to locate your personal “OneDrive”." = "Tidak dapat menemukan “OneDrive” pribadi Anda.";
 
 /* Translated with LLM */
+"Unable to move your data. Nothing has been changed." = "Tidak dapat memindahkan data Anda. Tidak ada yang diubah.";
+
+/* Translated with LLM */
 "Unable to perform incremental bi-directional synchronization, a full resynchronization is required." = "Tidak dapat melakukan sinkronisasi dua arah inkremental, diperlukan sinkronisasi ulang penuh.";
 
 /* Translated with LLM */
@@ -4406,7 +4451,16 @@
 "You may need to reboot your device to make this application work properly." = "Anda mungkin perlu memulai ulang perangkat Anda agar aplikasi ini berfungsi dengan baik.";
 
 /* Translated with LLM */
+"Your data has been moved, but userspace could not be restarted. Please restart userspace manually." = "Data Anda telah dipindahkan, tetapi userspace tidak dapat dimulai ulang. Harap mulai ulang userspace secara manual.";
+
+/* Translated with LLM */
 "Your information on this %@ will be uploaded and merged with the recordings stored in “%@”." = "Informasi Anda di %1$@ ini akan diunggah dan digabungkan dengan rekaman yang tersimpan di “%2$@”.";
+
+/* Translated with LLM */
+"Your recordings, settings and caches will be moved back to their default location. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "Rekaman, pengaturan, dan cache Anda akan dipindahkan kembali ke lokasi default. Perekaman yang sedang berlangsung akan dihentikan. Userspace perlu dimulai ulang untuk menerapkan perubahan ini.";
+
+/* Translated with LLM */
+"Your recordings, settings and caches will be moved to the jailbreak root. “Smart Cloud Archive” and “Backup With iCloud” will be turned off. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "Rekaman, pengaturan, dan cache Anda akan dipindahkan ke root jailbreak. “Arsip Cloud Cerdas” dan “Cadangkan dengan iCloud” akan dimatikan. Perekaman yang sedang berlangsung akan dihentikan. Userspace perlu dimulai ulang untuk menerapkan perubahan ini.";
 
 /* Translated with LLM */
 "You’re now using the free version of “TrollRecorder JB”." = "Anda sekarang menggunakan versi gratis dari “TrollRecorder JB”.";

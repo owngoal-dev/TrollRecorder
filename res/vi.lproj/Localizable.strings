@@ -511,6 +511,9 @@
 /* Translated with LLM */
 "Byte Count" = "Số byte";
 
+/* Recording list appearance. */
+"Cached Recording" = "Bản ghi tạm thời";
+
 /* Translated with LLM */
 "Calculating…" = "Đang tính toán…";
 
@@ -1010,6 +1013,9 @@
 "Directory not found." = "Không tìm thấy thư mục.";
 
 /* Translated with LLM */
+"Disable Jailbreak Root Mode?" = "Tắt chế độ gốc jailbreak?";
+
+/* Translated with LLM */
 "Disabled" = "Đã Tắt";
 
 /* Translated with LLM */
@@ -1074,6 +1080,12 @@
 
 /* Translated with LLM */
 "Display a notification banner when the synchronization fails." = "Hiển thị biểu ngữ thông báo khi đồng bộ thất bại.";
+
+/* Recording list appearance. */
+"Display contact photos for Phone and FaceTime recordings." = "Hiển thị ảnh liên hệ cho bản ghi cuộc gọi Điện thoại và FaceTime.";
+
+/* Recording list appearance. */
+"Display large icons beside recordings instead of waveform previews." = "Hiển thị biểu tượng lớn bên cạnh bản ghi thay cho bản xem trước dạng sóng.";
 
 /* Translated with LLM */
 "Display the detail of recordings in the notification banner." = "Hiển thị chi tiết các bản ghi âm trong biểu ngữ thông báo.";
@@ -1209,6 +1221,9 @@
 
 /* Translated with LLM */
 "Enable Face ID" = "Bật Face ID";
+
+/* Translated with LLM */
+"Enable Jailbreak Root Mode?" = "Bật chế độ gốc jailbreak?";
 
 /* Translated with LLM */
 "Enable level metering to drive the real-time waveform on the “Recording” status panel and present a bar indicator when the hoverball is folded." = "Bật tính năng đo mức âm thanh để hiển thị dạng sóng thời gian thực trên bảng trạng thái “Ghi âm” và hiển thị thanh chỉ báo khi quả cầu trôi được thu gọn lại.";
@@ -1805,10 +1820,16 @@
 "Item #%lu" = "Mục #%lu";
 
 /* Translated with LLM */
+"Jailbreak Root Mode" = "Chế độ gốc jailbreak";
+
+/* Translated with LLM */
 "Just in case that you love it." = "Trong trường hợp bạn thích nó.";
 
 /* Translated with LLM */
 "Just now" = "Vừa rồi";
+
+/* Translated with LLM */
+"Keep recordings, settings and caches in the jailbreak root instead of their default location. iCloud features are not available in this mode." = "Lưu bản ghi, cài đặt và bộ nhớ đệm trong thư mục gốc jailbreak thay vì vị trí mặc định. Các tính năng iCloud không khả dụng ở chế độ này.";
 
 /* Translated with LLM */
 "Keep Screen On When Connected" = "Giữ Màn Hình Bật Khi Kết Nối";
@@ -2738,6 +2759,9 @@
 "Recording (Localized)" = "Ghi âm (Địa phương hóa)";
 
 /* Translated with LLM */
+"Recording Briefly Interrupted" = "Ghi âm bị gián đoạn trong chốc lát";
+
+/* Translated with LLM */
 "recording directory" = "thư mục ghi âm";
 
 /* Translated with LLM */
@@ -2745,6 +2769,9 @@
 
 /* Translated with LLM */
 "recording file" = "tệp ghi âm";
+
+/* Translated with LLM */
+"Recording has resumed, but audio during the interruption was not recorded." = "Việc ghi âm đã tiếp tục, nhưng âm thanh trong lúc gián đoạn không được ghi lại.";
 
 /* Translated with LLM */
 "Recording Info" = "Thông Tin Ghi Âm";
@@ -2897,7 +2924,13 @@
 "Restart Render Server" = "Khởi động lại máy chủ kết xuất";
 
 /* Translated with LLM */
+"Restart Required" = "Cần khởi động lại";
+
+/* Translated with LLM */
 "Restart SpringBoard and “Launch Shield” widgets." = "Khởi động lại SpringBoard và widget “Launch Shield”.";
+
+/* Translated with LLM */
+"Restart Userspace" = "Khởi động lại userspace";
 
 /* Translated with LLM */
 "Restore" = "Khôi phục";
@@ -2985,6 +3018,9 @@
 
 /* Translated with LLM */
 "Scene Identification" = "Nhận dạng cảnh";
+
+/* Recording list appearance. */
+"Scheduled for Automatic Removal" = "Đã lên lịch tự động xóa";
 
 /* Translated with LLM */
 "screen" = "màn hình";
@@ -3166,11 +3202,17 @@
 /* Translated with LLM */
 "Show Bundle Name" = "Hiển thị tên gói";
 
+/* Recording list appearance. */
+"Show Contact Avatars" = "Hiển thị ảnh liên hệ";
+
 /* Translated with LLM */
 "Show Contact Names" = "Hiển thị tên liên hệ";
 
 /* Translated with LLM */
 "Show Hoverball" = "Hiển thị Bong Bóng";
+
+/* Recording list appearance. */
+"Show Large Icons" = "Hiển thị biểu tượng lớn";
 
 /* Translated with LLM */
 "Show Notification" = "Hiển thị thông báo";
@@ -3893,6 +3935,9 @@
 "Unable to locate your personal “OneDrive”." = "Không thể xác định “OneDrive” cá nhân của bạn.";
 
 /* Translated with LLM */
+"Unable to move your data. Nothing has been changed." = "Không thể di chuyển dữ liệu của bạn. Không có gì thay đổi.";
+
+/* Translated with LLM */
 "Unable to perform incremental bi-directional synchronization, a full resynchronization is required." = "Không thể thực hiện đồng bộ hóa hai chiều gia tăng, cần phải đồng bộ hóa lại hoàn toàn.";
 
 /* Translated with LLM */
@@ -4406,7 +4451,16 @@
 "You may need to reboot your device to make this application work properly." = "Bạn có thể cần khởi động lại thiết bị của mình để ứng dụng này hoạt động đúng cách.";
 
 /* Translated with LLM */
+"Your data has been moved, but userspace could not be restarted. Please restart userspace manually." = "Dữ liệu của bạn đã được di chuyển nhưng không thể khởi động lại userspace. Vui lòng khởi động lại userspace theo cách thủ công.";
+
+/* Translated with LLM */
 "Your information on this %@ will be uploaded and merged with the recordings stored in “%@”." = "Thông tin của bạn trên %1$@ sẽ được tải lên và hợp nhất với các bản ghi được lưu trữ trong “%2$@”.";
+
+/* Translated with LLM */
+"Your recordings, settings and caches will be moved back to their default location. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "Bản ghi, cài đặt và bộ nhớ đệm của bạn sẽ được chuyển về vị trí mặc định. Bản ghi đang thực hiện sẽ bị dừng. Cần khởi động lại userspace để áp dụng thay đổi này.";
+
+/* Translated with LLM */
+"Your recordings, settings and caches will be moved to the jailbreak root. “Smart Cloud Archive” and “Backup With iCloud” will be turned off. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "Bản ghi, cài đặt và bộ nhớ đệm của bạn sẽ được chuyển vào thư mục gốc jailbreak. “Lưu trữ đám mây thông minh” và “Sao lưu với iCloud” sẽ bị tắt. Bản ghi đang thực hiện sẽ bị dừng. Cần khởi động lại userspace để áp dụng thay đổi này.";
 
 /* Translated with LLM */
 "You’re now using the free version of “TrollRecorder JB”." = "Bạn đang sử dụng phiên bản miễn phí của “TrollRecorder JB”.";

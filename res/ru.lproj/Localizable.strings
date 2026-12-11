@@ -511,6 +511,9 @@
 /* Translated with LLM */
 "Byte Count" = "Количество байтов";
 
+/* Recording list appearance. */
+"Cached Recording" = "Временная запись";
+
 /* Translated with LLM */
 "Calculating…" = "Вычисление…";
 
@@ -1010,6 +1013,9 @@
 "Directory not found." = "Директория не найдена.";
 
 /* Translated with LLM */
+"Disable Jailbreak Root Mode?" = "Выключить режим корня джейлбрейка?";
+
+/* Translated with LLM */
 "Disabled" = "Отключено";
 
 /* Translated with LLM */
@@ -1074,6 +1080,12 @@
 
 /* Translated with LLM */
 "Display a notification banner when the synchronization fails." = "Показывать уведомление при ошибке синхронизации.";
+
+/* Recording list appearance. */
+"Display contact photos for Phone and FaceTime recordings." = "Показывать фотографии контактов для записей звонков из приложений «Телефон» и FaceTime.";
+
+/* Recording list appearance. */
+"Display large icons beside recordings instead of waveform previews." = "Показывать крупные значки рядом с записями вместо предпросмотра звуковой волны.";
 
 /* Translated with LLM */
 "Display the detail of recordings in the notification banner." = "Показывать детали записи в уведомлении.";
@@ -1209,6 +1221,9 @@
 
 /* Translated with LLM */
 "Enable Face ID" = "Включить Face ID";
+
+/* Translated with LLM */
+"Enable Jailbreak Root Mode?" = "Включить режим корня джейлбрейка?";
 
 /* Translated with LLM */
 "Enable level metering to drive the real-time waveform on the “Recording” status panel and present a bar indicator when the hoverball is folded." = "Включите измерение уровня для отображения формы сигнала в реальном времени на панели состояния «Запись» и отображения индикатора в виде полосы, когда плавающий шар свёрнут.";
@@ -1805,10 +1820,16 @@
 "Item #%lu" = "Элемент №%lu";
 
 /* Translated with LLM */
+"Jailbreak Root Mode" = "Режим корня джейлбрейка";
+
+/* Translated with LLM */
 "Just in case that you love it." = "На случай, если вам понравится.";
 
 /* Translated with LLM */
 "Just now" = "Только что";
+
+/* Translated with LLM */
+"Keep recordings, settings and caches in the jailbreak root instead of their default location. iCloud features are not available in this mode." = "Хранить записи, настройки и кэш в корне джейлбрейка, а не в расположении по умолчанию. Функции iCloud в этом режиме недоступны.";
 
 /* Translated with LLM */
 "Keep Screen On When Connected" = "Не выключать экран при подключении";
@@ -2738,6 +2759,9 @@
 "Recording (Localized)" = "Запись (локализованная)";
 
 /* Translated with LLM */
+"Recording Briefly Interrupted" = "Запись ненадолго прервалась";
+
+/* Translated with LLM */
 "recording directory" = "каталог записи";
 
 /* Translated with LLM */
@@ -2745,6 +2769,9 @@
 
 /* Translated with LLM */
 "recording file" = "файл записи";
+
+/* Translated with LLM */
+"Recording has resumed, but audio during the interruption was not recorded." = "Запись возобновлена, но звук во время перерыва не был записан.";
 
 /* Translated with LLM */
 "Recording Info" = "Информация о записи";
@@ -2897,7 +2924,13 @@
 "Restart Render Server" = "Перезапустить сервер рендеринга";
 
 /* Translated with LLM */
+"Restart Required" = "Требуется перезапуск";
+
+/* Translated with LLM */
 "Restart SpringBoard and “Launch Shield” widgets." = "Перезапустить SpringBoard и виджеты «Launch Shield».";
+
+/* Translated with LLM */
+"Restart Userspace" = "Перезапустить пользовательское пространство";
 
 /* Translated with LLM */
 "Restore" = "Восстановить";
@@ -2985,6 +3018,9 @@
 
 /* Translated with LLM */
 "Scene Identification" = "Идентификация сцены";
+
+/* Recording list appearance. */
+"Scheduled for Automatic Removal" = "Запланировано автоматическое удаление";
 
 /* Translated with LLM */
 "screen" = "экран";
@@ -3166,11 +3202,17 @@
 /* Translated with LLM */
 "Show Bundle Name" = "Показывать имя пакета";
 
+/* Recording list appearance. */
+"Show Contact Avatars" = "Показывать фото контактов";
+
 /* Translated with LLM */
 "Show Contact Names" = "Показывать имена контактов";
 
 /* Translated with LLM */
 "Show Hoverball" = "Показывать Hoverball";
+
+/* Recording list appearance. */
+"Show Large Icons" = "Показывать крупные значки";
 
 /* Translated with LLM */
 "Show Notification" = "Показывать уведомление";
@@ -3893,6 +3935,9 @@
 "Unable to locate your personal “OneDrive”." = "Не удалось найти ваш OneDrive.";
 
 /* Translated with LLM */
+"Unable to move your data. Nothing has been changed." = "Не удалось переместить ваши данные. Ничего не изменено.";
+
+/* Translated with LLM */
 "Unable to perform incremental bi-directional synchronization, a full resynchronization is required." = "Требуется полная синхронизация (инкрементная невозможна).";
 
 /* Translated with LLM */
@@ -4406,7 +4451,16 @@
 "You may need to reboot your device to make this application work properly." = "Для корректной работы приложения может потребоваться перезагрузка устройства.";
 
 /* Translated with LLM */
+"Your data has been moved, but userspace could not be restarted. Please restart userspace manually." = "Ваши данные перемещены, но перезапустить пользовательское пространство не удалось. Перезапустите его вручную.";
+
+/* Translated with LLM */
 "Your information on this %@ will be uploaded and merged with the recordings stored in “%@”." = "Ваши данные с %@ будут загружены и объединены с записями в «%@».";
+
+/* Translated with LLM */
+"Your recordings, settings and caches will be moved back to their default location. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "Ваши записи, настройки и кэш будут возвращены в расположение по умолчанию. Текущая запись будет остановлена. Чтобы применить изменение, необходимо перезапустить пользовательское пространство.";
+
+/* Translated with LLM */
+"Your recordings, settings and caches will be moved to the jailbreak root. “Smart Cloud Archive” and “Backup With iCloud” will be turned off. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "Ваши записи, настройки и кэш будут перемещены в корень джейлбрейка. «Умное облачное архивирование» и «Резервная копия в iCloud» будут отключены. Текущая запись будет остановлена. Чтобы применить изменение, необходимо перезапустить пользовательское пространство.";
 
 /* Translated with LLM */
 "You’re now using the free version of “TrollRecorder JB”." = "Вы используете бесплатную версию “TrollRecorder JB”.";

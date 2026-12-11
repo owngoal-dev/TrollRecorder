@@ -511,6 +511,9 @@
 /* Translated with LLM */
 "Byte Count" = "Bayt Sayısı";
 
+/* Recording list appearance. */
+"Cached Recording" = "Geçici Kayıt";
+
 /* Translated with LLM */
 "Calculating…" = "Hesaplanıyor…";
 
@@ -1010,6 +1013,9 @@
 "Directory not found." = "Dizin bulunamadı.";
 
 /* Translated with LLM */
+"Disable Jailbreak Root Mode?" = "Jailbreak Kök Modu devre dışı bırakılsın mı?";
+
+/* Translated with LLM */
 "Disabled" = "Devre Dışı";
 
 /* Translated with LLM */
@@ -1074,6 +1080,12 @@
 
 /* Translated with LLM */
 "Display a notification banner when the synchronization fails." = "Senkronizasyon başarısız olduğunda bir bildirim banner’ı görüntüleyin.";
+
+/* Recording list appearance. */
+"Display contact photos for Phone and FaceTime recordings." = "Telefon ve FaceTime arama kayıtlarında kişi fotoğraflarını göster.";
+
+/* Recording list appearance. */
+"Display large icons beside recordings instead of waveform previews." = "Kayıtların yanında dalga biçimi önizlemeleri yerine büyük simgeler göster.";
 
 /* Translated with LLM */
 "Display the detail of recordings in the notification banner." = "Bildirim afişinde kayıt detaylarını göster.";
@@ -1209,6 +1221,9 @@
 
 /* Translated with LLM */
 "Enable Face ID" = "Face ID’yi Etkinleştir";
+
+/* Translated with LLM */
+"Enable Jailbreak Root Mode?" = "Jailbreak Kök Modu etkinleştirilsin mi?";
 
 /* Translated with LLM */
 "Enable level metering to drive the real-time waveform on the “Recording” status panel and present a bar indicator when the hoverball is folded." = "Ses seviyesi ölçümünü etkinleştirerek “Kayıt” durum panelinde gerçek zamanlı dalga formunu sürün ve hoverball katlandığında bir çubuk göstergesi gösterin.";
@@ -1805,10 +1820,16 @@
 "Item #%lu" = "Öğe #%lu";
 
 /* Translated with LLM */
+"Jailbreak Root Mode" = "Jailbreak Kök Modu";
+
+/* Translated with LLM */
 "Just in case that you love it." = "Sevdiğiniz ihtimaline karşı.";
 
 /* Translated with LLM */
 "Just now" = "Şimdi";
+
+/* Translated with LLM */
+"Keep recordings, settings and caches in the jailbreak root instead of their default location. iCloud features are not available in this mode." = "Kayıtları, ayarları ve önbellekleri varsayılan konum yerine jailbreak kökünde saklayın. Bu modda iCloud özellikleri kullanılamaz.";
 
 /* Translated with LLM */
 "Keep Screen On When Connected" = "Bağlandığında Ekranı Açık Tut";
@@ -2738,6 +2759,9 @@
 "Recording (Localized)" = "Kayıt (Yerelleştirilmiş)";
 
 /* Translated with LLM */
+"Recording Briefly Interrupted" = "Kayıt Kısa Süreliğine Kesildi";
+
+/* Translated with LLM */
 "recording directory" = "kayıt dizini";
 
 /* Translated with LLM */
@@ -2745,6 +2769,9 @@
 
 /* Translated with LLM */
 "recording file" = "kayıt dosyası";
+
+/* Translated with LLM */
+"Recording has resumed, but audio during the interruption was not recorded." = "Kayıt devam ediyor, ancak kesinti sırasındaki ses kaydedilmedi.";
 
 /* Translated with LLM */
 "Recording Info" = "Kayıt Bilgisi";
@@ -2897,7 +2924,13 @@
 "Restart Render Server" = "Render Sunucusunu Yeniden Başlat";
 
 /* Translated with LLM */
+"Restart Required" = "Yeniden Başlatma Gerekli";
+
+/* Translated with LLM */
 "Restart SpringBoard and “Launch Shield” widgets." = "SpringBoard ve “Launch Shield” widget’larını yeniden başlatın.";
+
+/* Translated with LLM */
+"Restart Userspace" = "Kullanıcı Alanını Yeniden Başlat";
 
 /* Translated with LLM */
 "Restore" = "Geri Yükle";
@@ -2985,6 +3018,9 @@
 
 /* Translated with LLM */
 "Scene Identification" = "Sahne Tanımlama";
+
+/* Recording list appearance. */
+"Scheduled for Automatic Removal" = "Otomatik Silinmek Üzere Planlandı";
 
 /* Translated with LLM */
 "screen" = "ekran";
@@ -3166,11 +3202,17 @@
 /* Translated with LLM */
 "Show Bundle Name" = "Paket Adını Göster";
 
+/* Recording list appearance. */
+"Show Contact Avatars" = "Kişi Fotoğraflarını Göster";
+
 /* Translated with LLM */
 "Show Contact Names" = "Kişi Adlarını Göster";
 
 /* Translated with LLM */
 "Show Hoverball" = "Hoverball’ı Göster";
+
+/* Recording list appearance. */
+"Show Large Icons" = "Büyük Simgeleri Göster";
 
 /* Translated with LLM */
 "Show Notification" = "Bildirim Göster";
@@ -3893,6 +3935,9 @@
 "Unable to locate your personal “OneDrive”." = "Kişisel “OneDrive” ınız bulunamıyor.";
 
 /* Translated with LLM */
+"Unable to move your data. Nothing has been changed." = "Verileriniz taşınamadı. Hiçbir şey değiştirilmedi.";
+
+/* Translated with LLM */
 "Unable to perform incremental bi-directional synchronization, a full resynchronization is required." = "Artımlı çift yönlü senkronizasyon gerçekleştirilemiyor, tam bir yeniden senkronizasyon gerekiyor.";
 
 /* Translated with LLM */
@@ -4406,7 +4451,16 @@
 "You may need to reboot your device to make this application work properly." = "Bu uygulamanın düzgün çalışması için cihazınızı yeniden başlatmanız gerekebilir.";
 
 /* Translated with LLM */
+"Your data has been moved, but userspace could not be restarted. Please restart userspace manually." = "Verileriniz taşındı ancak kullanıcı alanı yeniden başlatılamadı. Lütfen kullanıcı alanını elle yeniden başlatın.";
+
+/* Translated with LLM */
 "Your information on this %@ will be uploaded and merged with the recordings stored in “%@”." = "Bu %1$@ adresindeki bilgileriniz yüklenecek ve “%2$@” adresinde depolanan kayıtlarla birleştirilecektir.";
+
+/* Translated with LLM */
+"Your recordings, settings and caches will be moved back to their default location. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "Kayıtlarınız, ayarlarınız ve önbellekleriniz varsayılan konuma geri taşınacak. Devam eden kayıt durdurulacak. Bu değişikliğin uygulanması için kullanıcı alanının yeniden başlatılması gerekir.";
+
+/* Translated with LLM */
+"Your recordings, settings and caches will be moved to the jailbreak root. “Smart Cloud Archive” and “Backup With iCloud” will be turned off. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "Kayıtlarınız, ayarlarınız ve önbellekleriniz jailbreak köküne taşınacak. “Akıllı Bulut Arşivi” ve “iCloud ile Yedekle” kapatılacak. Devam eden kayıt durdurulacak. Bu değişikliğin uygulanması için kullanıcı alanının yeniden başlatılması gerekir.";
 
 /* Translated with LLM */
 "You’re now using the free version of “TrollRecorder JB”." = "Şu anda “TrollRecorder JB”nin ücretsiz sürümünü kullanıyorsunuz.";

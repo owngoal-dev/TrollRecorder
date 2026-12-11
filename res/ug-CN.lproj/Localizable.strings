@@ -511,6 +511,9 @@
 /* Translated with LLM */
 "Byte Count" = "بايت سانى";
 
+/* Recording list appearance. */
+"Cached Recording" = "ۋاقىتلىق ئۈن خاتىرىسى";
+
 /* Translated with LLM */
 "Calculating…" = "ھېسابلاۋاتىدۇ…";
 
@@ -1010,6 +1013,9 @@
 "Directory not found." = "مۇندەرىجە تېپىلمىدى.";
 
 /* Translated with LLM */
+"Disable Jailbreak Root Mode?" = "قەپەزسىزلەشتۈرۈش غول ھالىتىنى تاقامسىز؟";
+
+/* Translated with LLM */
 "Disabled" = "تاقاق";
 
 /* Translated with LLM */
@@ -1074,6 +1080,12 @@
 
 /* Translated with LLM */
 "Display a notification banner when the synchronization fails." = "قەدەملەشتۈرۈش مەغلۇپ بولغاندا، ئۇقتۇرۇش لەۋھىسىنى كۆرسىتىش.";
+
+/* Recording list appearance. */
+"Display contact photos for Phone and FaceTime recordings." = "تېلېفون ۋە FaceTime چاقىرىق خاتىرىلىرىدە ئالاقىداش سۈرەتلىرىنى كۆرسىتىدۇ.";
+
+/* Recording list appearance. */
+"Display large icons beside recordings instead of waveform previews." = "ئۈن خاتىرىلىرىنىڭ يېنىدا دولقۇن شەكلى ئالدىن كۆرۈنۈشىنىڭ ئورنىغا چوڭ سىنبەلگىلەرنى كۆرسىتىدۇ.";
 
 /* Translated with LLM */
 "Display the detail of recordings in the notification banner." = "ئۇقتۇرۇش لەۋھىسىدە ئۈن خاتىرىسىنىڭ تەپسىلاتىنى كۆرسىتىش.";
@@ -1209,6 +1221,9 @@
 
 /* Translated with LLM */
 "Enable Face ID" = "Face ID نى قوزغىتىش";
+
+/* Translated with LLM */
+"Enable Jailbreak Root Mode?" = "قەپەزسىزلەشتۈرۈش غول ھالىتىنى قوزغىتامسىز؟";
 
 /* Translated with LLM */
 "Enable level metering to drive the real-time waveform on the “Recording” status panel and present a bar indicator when the hoverball is folded." = "ئاۋاز سەۋىيەسىنى ئۆلچەشنى قوزغىتىش، «خاتىرىلەۋاتىدۇ» ھالىتى تاختىسىدىكى ھەقىقىي ۋاقىت دولقۇن شەكلىنى ھەرىكەتلەندۈرۈش ۋە لەيلەپ تۇرغۇچى توپ قاتلانغاندا ستون كۆرسەتكۈچىنى كۆرسىتىش ئۈچۈن.";
@@ -1805,10 +1820,16 @@
 "Item #%lu" = "تۈر #%lu";
 
 /* Translated with LLM */
+"Jailbreak Root Mode" = "قەپەزسىزلەشتۈرۈش غول ھالىتى";
+
+/* Translated with LLM */
 "Just in case that you love it." = "سىز ياقتۇرۇپ قالارسىز دېگەن ئۈمىدتە.";
 
 /* Translated with LLM */
 "Just now" = "ھازىرلا";
+
+/* Translated with LLM */
+"Keep recordings, settings and caches in the jailbreak root instead of their default location. iCloud features are not available in this mode." = "ئۈن خاتىرىلىرى، تەڭشەكلەر ۋە غەملەكلەرنى كۆڭۈلدىكى ئورۇنغا ئەمەس، قەپەزسىزلەشتۈرۈش غول مۇندەرىجىسىگە ساقلايدۇ. بۇ ھالەتتە iCloud ئىقتىدارلىرىنى ئىشلەتكىلى بولمايدۇ.";
 
 /* Translated with LLM */
 "Keep Screen On When Connected" = "باغلانغاندا ئېكران ئوچۇق تۇرسۇن";
@@ -2738,6 +2759,9 @@
 "Recording (Localized)" = "ئۈن يازما (مەھەللىيلەشتۈرۈلگەن)";
 
 /* Translated with LLM */
+"Recording Briefly Interrupted" = "خاتىرىلەش قىسقا ۋاقىت توختاپ قالدى";
+
+/* Translated with LLM */
 "recording directory" = "خاتىرىلەش مۇندەرىجىسى";
 
 /* Translated with LLM */
@@ -2745,6 +2769,9 @@
 
 /* Translated with LLM */
 "recording file" = "خاتىرىلەش ھۆججىتى";
+
+/* Translated with LLM */
+"Recording has resumed, but audio during the interruption was not recorded." = "خاتىرىلەش ئەسلىگە كەلدى، لېكىن توختاپ قالغان مەزگىلدىكى ئاۋاز خاتىرىلەنمىدى.";
 
 /* Translated with LLM */
 "Recording Info" = "ئۈن يازما ئۇچۇرى";
@@ -2897,7 +2924,13 @@
 "Restart Render Server" = "رېندېر مۇلازىمېتىرىنى قايتا قوزغىتىش";
 
 /* Translated with LLM */
+"Restart Required" = "قايتا قوزغىتىش كېرەك";
+
+/* Translated with LLM */
 "Restart SpringBoard and “Launch Shield” widgets." = "SpringBoard ۋە «قوغداش قوزغىتىش» ۋىجېتلىرىنى قايتا قوزغىتىڭ.";
+
+/* Translated with LLM */
+"Restart Userspace" = "ئىشلەتكۈچى بوشلۇقىنى قايتا قوزغىتىش";
 
 /* Translated with LLM */
 "Restore" = "ئەسلىگە كەلتۈرۈش";
@@ -2985,6 +3018,9 @@
 
 /* Translated with LLM */
 "Scene Identification" = "چاقىرىش كۆرۈنۈش تونۇش";
+
+/* Recording list appearance. */
+"Scheduled for Automatic Removal" = "ئاپتوماتىك ئۆچۈرۈش پىلانلانغان";
 
 /* Translated with LLM */
 "screen" = "ئېكران";
@@ -3166,11 +3202,17 @@
 /* Translated with LLM */
 "Show Bundle Name" = "بوغچا ئاتىنى كۆرسىتىش";
 
+/* Recording list appearance. */
+"Show Contact Avatars" = "ئالاقىداش سۈرەتلىرىنى كۆرسىتىش";
+
 /* Translated with LLM */
 "Show Contact Names" = "ئالاقىداش ئىسىملىرىنى كۆرسىتىش";
 
 /* Translated with LLM */
 "Show Hoverball" = "لەيلىمە توپنى كۆرسىتىش";
+
+/* Recording list appearance. */
+"Show Large Icons" = "چوڭ سىنبەلگىلەرنى كۆرسىتىش";
 
 /* Translated with LLM */
 "Show Notification" = "ئۇقتۇرۇشنى كۆرسىتىش";
@@ -3893,6 +3935,9 @@
 "Unable to locate your personal “OneDrive”." = "شەخسىي “OneDrive”ىڭىزنى تېپىش مۇمكىن ئەمەس.";
 
 /* Translated with LLM */
+"Unable to move your data. Nothing has been changed." = "سانلىق مەلۇماتلىرىڭىزنى يۆتكىگىلى بولمىدى. ھېچنېمە ئۆزگەرتىلمىدى.";
+
+/* Translated with LLM */
 "Unable to perform incremental bi-directional synchronization, a full resynchronization is required." = "تولۇق ئەمەس ئىككى تەرەپلىك سىنكرونلاشتۇرۇشنى ئەمەلگە ئاشۇرغىلى بولمايدۇ، تولۇق قايتا سىنكرونلاشتۇرۇش تەلەپ قىلىنىدۇ.";
 
 /* Translated with LLM */
@@ -4406,7 +4451,16 @@
 "You may need to reboot your device to make this application work properly." = "بۇ پروگراممىنىڭ نورمال ئىشلىشى ئۈچۈن ئۈسكۈنىڭىزنى قايتا يۈكلەشىڭىز كېرەك بولۇشى مۇمكىن.";
 
 /* Translated with LLM */
+"Your data has been moved, but userspace could not be restarted. Please restart userspace manually." = "سانلىق مەلۇماتلىرىڭىز يۆتكەلدى، لېكىن ئىشلەتكۈچى بوشلۇقىنى قايتا قوزغاتقىلى بولمىدى. ئۇنى قولدا قايتا قوزغىتىڭ.";
+
+/* Translated with LLM */
 "Your information on this %@ will be uploaded and merged with the recordings stored in “%@”." = "بۇ %1$@ دىكى ئۇچۇرلىرىڭىز يۈكلەپ چىقىرىلىپ، “%2$@” دا ساقلانغان ئۈن خاتىرىلىرى بىلەن بىرلەشتۈرۈلىدۇ.";
+
+/* Translated with LLM */
+"Your recordings, settings and caches will be moved back to their default location. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "ئۈن خاتىرىلىرىڭىز، تەڭشەكلىرىڭىز ۋە غەملەكلىرىڭىز كۆڭۈلدىكى ئورۇنغا قايتۇرۇلىدۇ. داۋاملىشىۋاتقان ئۈن ئېلىش توختىتىلىدۇ. بۇ ئۆزگىرىشنى كۈچكە ئىگە قىلىش ئۈچۈن ئىشلەتكۈچى بوشلۇقىنى قايتا قوزغىتىش كېرەك.";
+
+/* Translated with LLM */
+"Your recordings, settings and caches will be moved to the jailbreak root. “Smart Cloud Archive” and “Backup With iCloud” will be turned off. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "ئۈن خاتىرىلىرىڭىز، تەڭشەكلىرىڭىز ۋە غەملەكلىرىڭىز قەپەزسىزلەشتۈرۈش غول مۇندەرىجىسىگە يۆتكىلىدۇ. “ئەقلىي بۇلۇت ئارخىپ” ۋە “iCloud ئارقىلىق زاپاسلا” تاقىلىدۇ. داۋاملىشىۋاتقان ئۈن ئېلىش توختىتىلىدۇ. بۇ ئۆزگىرىشنى كۈچكە ئىگە قىلىش ئۈچۈن ئىشلەتكۈچى بوشلۇقىنى قايتا قوزغىتىش كېرەك.";
 
 /* Translated with LLM */
 "You’re now using the free version of “TrollRecorder JB”." = "سىز ھازىر تىرول ئۈنئالغۇ قەپەزسىز نەشرىنىڭ سىناق نۇسخىسىنى ئىشلىتىۋاتىسىز.";

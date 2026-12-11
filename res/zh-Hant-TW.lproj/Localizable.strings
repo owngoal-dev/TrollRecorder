@@ -511,6 +511,9 @@
 /* Translated with LLM */
 "Byte Count" = "位元組計數";
 
+/* Recording list appearance. */
+"Cached Recording" = "暫存錄音";
+
 /* Translated with LLM */
 "Calculating…" = "計算中…";
 
@@ -1010,6 +1013,9 @@
 "Directory not found." = "找不到目錄。";
 
 /* Translated with LLM */
+"Disable Jailbreak Root Mode?" = "停用越獄根模式？";
+
+/* Translated with LLM */
 "Disabled" = "關閉";
 
 /* Translated with LLM */
@@ -1074,6 +1080,12 @@
 
 /* Translated with LLM */
 "Display a notification banner when the synchronization fails." = "當同步失敗時，顯示通知橫幅。";
+
+/* Recording list appearance. */
+"Display contact photos for Phone and FaceTime recordings." = "為系統電話和 FaceTime 通話錄音顯示聯絡人頭像。";
+
+/* Recording list appearance. */
+"Display large icons beside recordings instead of waveform previews." = "在錄音項目旁顯示大圖示，取代波形預覽。";
 
 /* Translated with LLM */
 "Display the detail of recordings in the notification banner." = "在通知橫幅中顯示錄音的詳細資訊。";
@@ -1209,6 +1221,9 @@
 
 /* Translated with LLM */
 "Enable Face ID" = "啓用面容 ID";
+
+/* Translated with LLM */
+"Enable Jailbreak Root Mode?" = "啟用越獄根模式？";
 
 /* Translated with LLM */
 "Enable level metering to drive the real-time waveform on the “Recording” status panel and present a bar indicator when the hoverball is folded." = "啟用電平測量，以驅動「錄製中」狀態面板上的即時波形，並在懸浮球折疊時顯示長條指示器。";
@@ -1805,10 +1820,16 @@
 "Item #%lu" = "項 #%lu";
 
 /* Translated with LLM */
+"Jailbreak Root Mode" = "越獄根模式";
+
+/* Translated with LLM */
 "Just in case that you love it." = "但願你喜歡。";
 
 /* Translated with LLM */
 "Just now" = "現在";
+
+/* Translated with LLM */
+"Keep recordings, settings and caches in the jailbreak root instead of their default location. iCloud features are not available in this mode." = "將錄音、設定和快取儲存在越獄根目錄下，而不是預設位置。此模式下無法使用 iCloud 相關功能。";
 
 /* Translated with LLM */
 "Keep Screen On When Connected" = "連接時保持螢幕常亮";
@@ -2738,6 +2759,9 @@
 "Recording (Localized)" = "錄音";
 
 /* Translated with LLM */
+"Recording Briefly Interrupted" = "錄音短暫中斷";
+
+/* Translated with LLM */
 "recording directory" = "錄音目錄";
 
 /* Translated with LLM */
@@ -2745,6 +2769,9 @@
 
 /* Translated with LLM */
 "recording file" = "錄音檔案";
+
+/* Translated with LLM */
+"Recording has resumed, but audio during the interruption was not recorded." = "錄音已自動恢復，但中斷期間的音訊未被錄下。";
 
 /* Translated with LLM */
 "Recording Info" = "錄製資訊";
@@ -2897,7 +2924,13 @@
 "Restart Render Server" = "重啓渲染服務";
 
 /* Translated with LLM */
+"Restart Required" = "需要重新啟動";
+
+/* Translated with LLM */
 "Restart SpringBoard and “Launch Shield” widgets." = "重新啟動 SpringBoard 和「啟動守護」小工具。";
+
+/* Translated with LLM */
+"Restart Userspace" = "重新啟動使用者空間";
 
 /* Translated with LLM */
 "Restore" = "恢復";
@@ -2985,6 +3018,9 @@
 
 /* Translated with LLM */
 "Scene Identification" = "通話場景識別";
+
+/* Recording list appearance. */
+"Scheduled for Automatic Removal" = "即將自動清除";
 
 /* Translated with LLM */
 "screen" = "螢幕";
@@ -3166,11 +3202,17 @@
 /* Translated with LLM */
 "Show Bundle Name" = "顯示捆綁包名稱";
 
+/* Recording list appearance. */
+"Show Contact Avatars" = "顯示聯絡人頭像";
+
 /* Translated with LLM */
 "Show Contact Names" = "顯示聯絡人名稱";
 
 /* Translated with LLM */
 "Show Hoverball" = "顯示懸浮球";
+
+/* Recording list appearance. */
+"Show Large Icons" = "顯示大圖示";
 
 /* Translated with LLM */
 "Show Notification" = "顯示通知";
@@ -3893,6 +3935,9 @@
 "Unable to locate your personal “OneDrive”." = "無法找到您個人的 OneDrive。";
 
 /* Translated with LLM */
+"Unable to move your data. Nothing has been changed." = "無法移動你的資料，未作任何更改。";
+
+/* Translated with LLM */
 "Unable to perform incremental bi-directional synchronization, a full resynchronization is required." = "無法執行增量雙向同步，需要完全重新同步。";
 
 /* Translated with LLM */
@@ -4406,7 +4451,16 @@
 "You may need to reboot your device to make this application work properly." = "你可能需要重新啓動你的設備以使此應用程序正常工作。";
 
 /* Translated with LLM */
+"Your data has been moved, but userspace could not be restarted. Please restart userspace manually." = "你的資料已移動，但未能重新啟動使用者空間。請手動重新啟動使用者空間。";
+
+/* Translated with LLM */
 "Your information on this %@ will be uploaded and merged with the recordings stored in “%@”." = "您在此 %1$@ 上的資訊將上傳並與儲存在「%2$@」中的錄音合併。";
+
+/* Translated with LLM */
+"Your recordings, settings and caches will be moved back to their default location. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "你的錄音、設定和快取將被移回預設位置。正在進行的錄音將會停止。需要重新啟動使用者空間才能生效。";
+
+/* Translated with LLM */
+"Your recordings, settings and caches will be moved to the jailbreak root. “Smart Cloud Archive” and “Backup With iCloud” will be turned off. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "你的錄音、設定和快取將被移動到越獄根目錄下，「智能雲歸檔」和「通過 iCloud 備份」將被關閉。正在進行的錄音將會停止。需要重新啟動使用者空間才能生效。";
 
 /* Translated with LLM */
 "You’re now using the free version of “TrollRecorder JB”." = "你現在正在試用巨魔錄音機越獄版。";

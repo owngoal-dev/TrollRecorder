@@ -8,11 +8,7 @@
 
 Mọi quyền mà ứng dụng yêu cầu chỉ nhằm mục đích cung cấp các chức năng cần thiết. Hầu hết quá trình xử lý dữ liệu diễn ra cục bộ trên thiết bị của bạn.
 
-Tuy nhiên, dữ liệu liên quan đến lỗi kỹ thuật có thể được tải lên máy chủ của chúng tôi để hỗ trợ cải thiện chức năng ứng dụng. Ngoài ra, cookie và các công nghệ tương tự có thể được sử dụng để nhận dạng hồ sơ mua hàng của bạn.
-
-## Báo cáo Lỗi Kỹ thuật
-
-Chúng tôi thu thập dữ liệu về các lỗi kỹ thuật gặp phải khi sử dụng ứng dụng để giúp cải thiện chức năng của ứng dụng. Dữ liệu này được tải lên máy chủ của chúng tôi một cách an toàn và được xử lý theo các giao thức bảo mật dữ liệu của chúng tôi. Để biết thêm thông tin về cách sử dụng dữ liệu này, vui lòng tham khảo thông tin bảo mật tại [Bugsnag Security](https://www.bugsnag.com/product/security/).
+Cookie và các công nghệ tương tự có thể được sử dụng để nhận dạng hồ sơ mua hàng của bạn.
 
 ## Cookie và Công nghệ Tương tự
 

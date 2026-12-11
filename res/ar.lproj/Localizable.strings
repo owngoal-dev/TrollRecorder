@@ -511,6 +511,9 @@
 /* Translated with LLM */
 "Byte Count" = "عدد البايتات";
 
+/* Recording list appearance. */
+"Cached Recording" = "تسجيل مؤقت";
+
 /* Translated with LLM */
 "Calculating…" = "جارٍ الحساب…";
 
@@ -1010,6 +1013,9 @@
 "Directory not found." = "الدليل غير موجود.";
 
 /* Translated with LLM */
+"Disable Jailbreak Root Mode?" = "تعطيل وضع جذر كسر الحماية؟";
+
+/* Translated with LLM */
 "Disabled" = "معطل";
 
 /* Translated with LLM */
@@ -1074,6 +1080,12 @@
 
 /* Translated with LLM */
 "Display a notification banner when the synchronization fails." = "عرض لافتة إعلام عند فشل المزامنة.";
+
+/* Recording list appearance. */
+"Display contact photos for Phone and FaceTime recordings." = "عرض صور جهات الاتصال لتسجيلات مكالمات الهاتف وFaceTime.";
+
+/* Recording list appearance. */
+"Display large icons beside recordings instead of waveform previews." = "عرض أيقونات كبيرة بجانب التسجيلات بدلاً من معاينات الموجات الصوتية.";
 
 /* Translated with LLM */
 "Display the detail of recordings in the notification banner." = "عرض تفاصيل التسجيلات في لافتة الإشعارات.";
@@ -1209,6 +1221,9 @@
 
 /* Translated with LLM */
 "Enable Face ID" = "تمكين معرف الوجه";
+
+/* Translated with LLM */
+"Enable Jailbreak Root Mode?" = "تفعيل وضع جذر كسر الحماية؟";
 
 /* Translated with LLM */
 "Enable level metering to drive the real-time waveform on the “Recording” status panel and present a bar indicator when the hoverball is folded." = "قم بتمكين قياس المستوى لتشغيل شكل الموجة في الوقت الحقيقي على لوحة حالة “التسجيل” وعرض مؤشر شريطي عند طي كرة التحويم.";
@@ -1805,10 +1820,16 @@
 "Item #%lu" = "العنصر #%lu";
 
 /* Translated with LLM */
+"Jailbreak Root Mode" = "وضع جذر كسر الحماية";
+
+/* Translated with LLM */
 "Just in case that you love it." = "فقط في حال أنك تحبها.";
 
 /* Translated with LLM */
 "Just now" = "الآن فقط";
+
+/* Translated with LLM */
+"Keep recordings, settings and caches in the jailbreak root instead of their default location. iCloud features are not available in this mode." = "الاحتفاظ بالتسجيلات والإعدادات والملفات المؤقتة في جذر كسر الحماية بدلاً من موقعها الافتراضي. ميزات iCloud غير متاحة في هذا الوضع.";
 
 /* Translated with LLM */
 "Keep Screen On When Connected" = "إبقاء الشاشة قيد التشغيل عند الاتصال";
@@ -2738,6 +2759,9 @@
 "Recording (Localized)" = "التسجيل (محلي)";
 
 /* Translated with LLM */
+"Recording Briefly Interrupted" = "انقطع التسجيل لفترة وجيزة";
+
+/* Translated with LLM */
 "recording directory" = "دليل التسجيل";
 
 /* Translated with LLM */
@@ -2745,6 +2769,9 @@
 
 /* Translated with LLM */
 "recording file" = "ملف التسجيل";
+
+/* Translated with LLM */
+"Recording has resumed, but audio during the interruption was not recorded." = "استُؤنف التسجيل، لكن الصوت خلال فترة الانقطاع لم يُسجَّل.";
 
 /* Translated with LLM */
 "Recording Info" = "معلومات التسجيل";
@@ -2897,7 +2924,13 @@
 "Restart Render Server" = "إعادة تشغيل خادم التقديم";
 
 /* Translated with LLM */
+"Restart Required" = "إعادة التشغيل مطلوبة";
+
+/* Translated with LLM */
 "Restart SpringBoard and “Launch Shield” widgets." = "أعد تشغيل SpringBoard وأدوات “Launch Shield”.";
+
+/* Translated with LLM */
+"Restart Userspace" = "إعادة تشغيل مساحة المستخدم";
 
 /* Translated with LLM */
 "Restore" = "استعادة";
@@ -2985,6 +3018,9 @@
 
 /* Translated with LLM */
 "Scene Identification" = "التعرف على المشهد";
+
+/* Recording list appearance. */
+"Scheduled for Automatic Removal" = "مجدول للإزالة التلقائية";
 
 /* Translated with LLM */
 "screen" = "الشاشة";
@@ -3166,11 +3202,17 @@
 /* Translated with LLM */
 "Show Bundle Name" = "إظهار اسم الحزمة";
 
+/* Recording list appearance. */
+"Show Contact Avatars" = "إظهار صور جهات الاتصال";
+
 /* Translated with LLM */
 "Show Contact Names" = "إظهار أسماء جهات الاتصال";
 
 /* Translated with LLM */
 "Show Hoverball" = "إظهار الكرة الطائرة";
+
+/* Recording list appearance. */
+"Show Large Icons" = "إظهار أيقونات كبيرة";
 
 /* Translated with LLM */
 "Show Notification" = "إظهار الإشعار";
@@ -3893,6 +3935,9 @@
 "Unable to locate your personal “OneDrive”." = "تعذر العثور على “OneDrive” الشخصي الخاص بك.";
 
 /* Translated with LLM */
+"Unable to move your data. Nothing has been changed." = "تعذّر نقل بياناتك. لم يتم تغيير أي شيء.";
+
+/* Translated with LLM */
 "Unable to perform incremental bi-directional synchronization, a full resynchronization is required." = "غير قادر على إجراء المزامنة الثنائية الاتجاه التزايدية، يلزم إعادة المزامنة الكاملة.";
 
 /* Translated with LLM */
@@ -4406,7 +4451,16 @@
 "You may need to reboot your device to make this application work properly." = "قد تحتاج إلى إعادة تشغيل جهازك لجعل هذا التطبيق يعمل بشكل صحيح.";
 
 /* Translated with LLM */
+"Your data has been moved, but userspace could not be restarted. Please restart userspace manually." = "تم نقل بياناتك، لكن تعذّرت إعادة تشغيل مساحة المستخدم. يرجى إعادة تشغيلها يدوياً.";
+
+/* Translated with LLM */
 "Your information on this %@ will be uploaded and merged with the recordings stored in “%@”." = "سيتم تحميل معلوماتك على %1$@ ودمجها مع التسجيلات المخزنة في “%2$@”.";
+
+/* Translated with LLM */
+"Your recordings, settings and caches will be moved back to their default location. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "ستتم إعادة تسجيلاتك وإعداداتك وملفاتك المؤقتة إلى موقعها الافتراضي. سيتم إيقاف أي تسجيل جارٍ. يجب إعادة تشغيل مساحة المستخدم لتطبيق هذا التغيير.";
+
+/* Translated with LLM */
+"Your recordings, settings and caches will be moved to the jailbreak root. “Smart Cloud Archive” and “Backup With iCloud” will be turned off. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "سيتم نقل تسجيلاتك وإعداداتك وملفاتك المؤقتة إلى جذر كسر الحماية. سيتم إيقاف “الأرشيف السحابي الذكي” و“النسخ الاحتياطي باستخدام iCloud”. سيتم إيقاف أي تسجيل جارٍ. يجب إعادة تشغيل مساحة المستخدم لتطبيق هذا التغيير.";
 
 /* Translated with LLM */
 "You’re now using the free version of “TrollRecorder JB”." = "أنت الآن تستخدم الإصدار المجاني من “TrollRecorder JB”.";

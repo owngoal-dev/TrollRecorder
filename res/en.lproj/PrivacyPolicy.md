@@ -8,11 +8,7 @@
 
 All permissions requested by the app are solely to provide the necessary functionality. Most data processing occurs locally on your device.
 
-However, data related to technical errors may be uploaded to our servers to assist in improving app functionality. Additionally, cookies and similar technologies may be used to recognize your purchase record.
-
-## Technical Error Reporting
-
-We collect data on technical errors encountered while using our app to help improve its functionality. This data is securely uploaded to our servers and handled according to our data security protocols. For more information on how this data is used, please refer to the security information at [Bugsnag Security](https://www.bugsnag.com/product/security/).
+Cookies and similar technologies may be used to recognize your purchase record.
 
 ## Cookies and Similar Technologies
 

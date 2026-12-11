@@ -511,6 +511,9 @@
 /* No comment provided by engineer. */
 "Byte Count" = "Byte Count";
 
+/* Recording list appearance. */
+"Cached Recording" = "Cached Recording";
+
 /* No comment provided by engineer. */
 "Calculating…" = "Calculating…";
 
@@ -1010,6 +1013,9 @@
 "Directory not found." = "Directory not found.";
 
 /* No comment provided by engineer. */
+"Disable Jailbreak Root Mode?" = "Disable Jailbreak Root Mode?";
+
+/* No comment provided by engineer. */
 "Disabled" = "Disabled";
 
 /* No comment provided by engineer. */
@@ -1074,6 +1080,12 @@
 
 /* No comment provided by engineer. */
 "Display a notification banner when the synchronization fails." = "Display a notification banner when the synchronization fails.";
+
+/* Recording list appearance. */
+"Display contact photos for Phone and FaceTime recordings." = "Display contact photos for Phone and FaceTime recordings.";
+
+/* Recording list appearance. */
+"Display large icons beside recordings instead of waveform previews." = "Display large icons beside recordings instead of waveform previews.";
 
 /* No comment provided by engineer. */
 "Display the detail of recordings in the notification banner." = "Display the detail of recordings in the notification banner.";
@@ -1209,6 +1221,9 @@
 
 /* No comment provided by engineer. */
 "Enable Face ID" = "Enable Face ID";
+
+/* No comment provided by engineer. */
+"Enable Jailbreak Root Mode?" = "Enable Jailbreak Root Mode?";
 
 /* No comment provided by engineer. */
 "Enable level metering to drive the real-time waveform on the “Recording” status panel and present a bar indicator when the hoverball is folded." = "Enable level metering to drive the real-time waveform on the “Recording” status panel and present a bar indicator when the hoverball is folded.";
@@ -1805,10 +1820,16 @@
 "Item #%lu" = "Item #%lu";
 
 /* No comment provided by engineer. */
+"Jailbreak Root Mode" = "Jailbreak Root Mode";
+
+/* No comment provided by engineer. */
 "Just in case that you love it." = "Just in case that you love it.";
 
 /* No comment provided by engineer. */
 "Just now" = "Just now";
+
+/* No comment provided by engineer. */
+"Keep recordings, settings and caches in the jailbreak root instead of their default location. iCloud features are not available in this mode." = "Keep recordings, settings and caches in the jailbreak root instead of their default location. iCloud features are not available in this mode.";
 
 /* No comment provided by engineer. */
 "Keep Screen On When Connected" = "Keep Screen On When Connected";
@@ -2737,6 +2758,9 @@
 /* No comment provided by engineer. */
 "Recording (Localized)" = "Recording (Localized)";
 
+/* No comment provided by engineer. */
+"Recording Briefly Interrupted" = "Recording Briefly Interrupted";
+
 /* Shortcut search keyword, not user-visible. Prefer searchable phrasing over literal translation. */
 "recording directory" = "recording directory";
 
@@ -2745,6 +2769,9 @@
 
 /* Shortcut search keyword, not user-visible. Prefer searchable phrasing over literal translation. */
 "recording file" = "recording file";
+
+/* No comment provided by engineer. */
+"Recording has resumed, but audio during the interruption was not recorded." = "Recording has resumed, but audio during the interruption was not recorded.";
 
 /* No comment provided by engineer. */
 "Recording Info" = "Recording Info";
@@ -2897,7 +2924,13 @@
 "Restart Render Server" = "Restart Render Server";
 
 /* No comment provided by engineer. */
+"Restart Required" = "Restart Required";
+
+/* No comment provided by engineer. */
 "Restart SpringBoard and “Launch Shield” widgets." = "Restart SpringBoard and “Launch Shield” widgets.";
+
+/* No comment provided by engineer. */
+"Restart Userspace" = "Restart Userspace";
 
 /* No comment provided by engineer. */
 "Restore" = "Restore";
@@ -2985,6 +3018,9 @@
 
 /* No comment provided by engineer. */
 "Scene Identification" = "Scene Identification";
+
+/* Recording list appearance. */
+"Scheduled for Automatic Removal" = "Scheduled for Automatic Removal";
 
 /* No comment provided by engineer. */
 "screen" = "screen";
@@ -3166,11 +3202,17 @@
 /* No comment provided by engineer. */
 "Show Bundle Name" = "Show Bundle Name";
 
+/* Recording list appearance. */
+"Show Contact Avatars" = "Show Contact Avatars";
+
 /* No comment provided by engineer. */
 "Show Contact Names" = "Show Contact Names";
 
 /* No comment provided by engineer. */
 "Show Hoverball" = "Show Hoverball";
+
+/* Recording list appearance. */
+"Show Large Icons" = "Show Large Icons";
 
 /* No comment provided by engineer. */
 "Show Notification" = "Show Notification";
@@ -3893,6 +3935,9 @@
 "Unable to locate your personal “OneDrive”." = "Unable to locate your personal “OneDrive”.";
 
 /* No comment provided by engineer. */
+"Unable to move your data. Nothing has been changed." = "Unable to move your data. Nothing has been changed.";
+
+/* No comment provided by engineer. */
 "Unable to perform incremental bi-directional synchronization, a full resynchronization is required." = "Unable to perform incremental bi-directional synchronization, a full resynchronization is required.";
 
 /* No comment provided by engineer. */
@@ -4406,7 +4451,16 @@
 "You may need to reboot your device to make this application work properly." = "You may need to reboot your device to make this application work properly.";
 
 /* No comment provided by engineer. */
+"Your data has been moved, but userspace could not be restarted. Please restart userspace manually." = "Your data has been moved, but userspace could not be restarted. Please restart userspace manually.";
+
+/* No comment provided by engineer. */
 "Your information on this %@ will be uploaded and merged with the recordings stored in “%@”." = "Your information on this %1$@ will be uploaded and merged with the recordings stored in “%2$@”.";
+
+/* No comment provided by engineer. */
+"Your recordings, settings and caches will be moved back to their default location. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "Your recordings, settings and caches will be moved back to their default location. Any recording in progress will be stopped. Userspace needs to restart to apply this change.";
+
+/* No comment provided by engineer. */
+"Your recordings, settings and caches will be moved to the jailbreak root. “Smart Cloud Archive” and “Backup With iCloud” will be turned off. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "Your recordings, settings and caches will be moved to the jailbreak root. “Smart Cloud Archive” and “Backup With iCloud” will be turned off. Any recording in progress will be stopped. Userspace needs to restart to apply this change.";
 
 /* No comment provided by engineer. */
 "You’re now using the free version of “TrollRecorder JB”." = "You’re now using the free version of “TrollRecorder JB”.";
