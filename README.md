@@ -10,9 +10,8 @@ Not the first, but the best phone call recorder with [TrollStore](https://ios.cf
 
 ## Compatibility
 
-| | TrollStore version | Jailbreak version |
+| | [TrollStore version](https://havoc.app/package/trollrecorder) | [Jailbreak version](https://havoc.app/package/trollrecorderjb) |
 |------|------|------|
-| Get it | [TrollRecorder](https://havoc.app/package/trollrecorder) | [TrollRecorder JB](https://havoc.app/package/trollrecorderjb) |
 | iOS | 15.0 to 17.0 | 15.0 to 26.x |
 | Requires | [TrollStore](https://ios.cfw.guide/installing-trollstore/) | A rootful, rootless ([Dopamine](https://github.com/opa334/Dopamine), [palera1n](https://palera.in/)) or [RootHide](https://github.com/roothide/Dopamine2-roothide) jailbreak |
 
@@ -47,16 +46,16 @@ Core features are free. A Pro license unlocks the rest:
 | WeChat and other apps | ✅ | ✅ | Third-party apps that do not use CallKit |
 | Automatic Recording and Quick Recording | ✅ | ✅ | Records calls by itself, or press both volume buttons during a call |
 | Play Recording Warning | ✅ | ✅ | Plays a voice prompt to the other side before recording |
+| Location Services | ✅ | ✅ | Saves where each recording was made |
 | System Audio Recording | | ✅ | Records the sound your device plays |
 | Record Calls on Other Devices | | ✅ | Records calls your nearby devices on the same iCloud account receive |
 | 👍 Live Captions | | ✅ | Captions both sides of a call, voice memos and system audio while recording |
 | 👍 Transcript | | ✅ | Turns a recording into text |
-| Trim | | ✅ | Cuts a recording down to the part you need |
 | 👍 Real-time Encoding | | ✅ | Encodes while recording, for smaller temporary files and shorter post-processing |
 | 👍 Combined Mode and Preserve All Channels | | ✅ | Keep and play the speaker and microphone channels separately |
+| Trim | | ✅ | Cuts a recording down to the part you need |
 | More file and audio formats | | ✅ | m4a, caf and wav, with AAC encoding |
 | Custom sample rate | | ✅ | Better audio quality |
-| Location Services | ✅ | ✅ | Saves where each recording was made |
 
 #### Calls and Automation
 
@@ -65,19 +64,19 @@ Core features are free. A Pro license unlocks the rest:
 | Shortcuts actions | ✅ | ✅ | Control recording, the hoverball, live captions and screen recording. Answer, reject, end or mute calls, and play audio or speak text into a call |
 | 👍 Automation | | ✅ | Run an action with a physical key combination or by holding the hoverball, and run shortcuts on call and recording events |
 | 👍 Contact Exceptions | | ✅ | Always or never record chosen contacts and unknown callers, for Phone and FaceTime |
-| Applications | | ✅ | Choose automatic recording, hoverball and live captions for each app |
 | 👍 WeChat Assistant | | ✅ | Shows the remarks you gave your WeChat contacts |
+| Applications | | ✅ | Choose automatic recording, hoverball and live captions for each app |
 | Associate with Call History | | ✅ | Jailbreak version: see a call’s recordings in Phone’s Recents |
 
 #### Service
 
 | Feature | Free | Pro | Notes |
 |------|:----:|:----:|------|
+| Notifications | ✅ | ✅ | Vibration, haptics and notifications |
 | 👍 Low power use | ✅ | ✅ | Event-driven, so battery life barely changes |
 | 👍 Launch Shield | | ✅ | TrollStore version: starts the service after the first unlock. Needs the widget on the Lock Screen or Home Screen |
 | 👍 Always Keep-Alive in Background | | ✅ | Never misses a call. Needs the widget on the Lock Screen or Home Screen |
 | Go Home When Unlocked | | ✅ | Goes to the Home Screen after you unlock |
-| Notifications | ✅ | ✅ | Vibration, haptics and notifications |
 
 #### Hoverball and Appearance
 
