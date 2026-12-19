@@ -4,7 +4,7 @@
 
 [<img width="150" src="https://docs.havoc.app/img/badges/get_square.svg" alt="Get It On Havoc" />][now-on-havoc]
 
-Not the first, but the best phone call recorder with [TrollStore](https://ios.cfw.guide/installing-trollstore/).
+Not the first, but the best phone call recorder.
 
 [简体中文](README.zh-CN.md)
 
@@ -13,7 +13,7 @@ Not the first, but the best phone call recorder with [TrollStore](https://ios.cf
 | | [TrollStore version](https://havoc.app/package/trollrecorder) | [Jailbreak version](https://havoc.app/package/trollrecorderjb) |
 |------|------|------|
 | iOS | 15.0 to 17.0 | 15.0 to 26.x |
-| Requires | [TrollStore](https://ios.cfw.guide/installing-trollstore/) | A rootful, rootless ([Dopamine](https://github.com/opa334/Dopamine), [palera1n](https://palera.in/)) or [RootHide](https://github.com/roothide/Dopamine2-roothide) jailbreak |
+| Requires | [TrollStore](https://ios.cfw.guide/installing-trollstore/) | A rootful, rootless ([Dopamine](https://github.com/opa334/Dopamine), [palera1n](https://palera.in/)) or roothide ([Dopamine-roothide](https://github.com/roothide/Dopamine2-roothide), [Relaxin](https://relaxin.owngoal.dev)) jailbreak |
 
 **No iOS 14 support.**
 

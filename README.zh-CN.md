@@ -4,7 +4,7 @@
 
 [<img width="150" src="https://docs.havoc.app/img/badges/get_square.svg" alt="Get It On Havoc" />][now-on-havoc]
 
-不是第一个，但是最好用的[巨魔（TrollStore）](https://ios.cfw.guide/installing-trollstore/)通话录音机。
+不是第一个，但是最好用的通话录音机。
 
 [English](README.md)
 
@@ -13,7 +13,7 @@
 | | [巨魔版](https://havoc.app/package/trollrecorder) | [越狱版](https://havoc.app/package/trollrecorderjb) |
 |------|------|------|
 | iOS | 15.0 至 17.0 | 15.0 至 26.x |
-| 前提 | [巨魔（TrollStore）](https://ios.cfw.guide/installing-trollstore/) | 有根、无根（[Dopamine](https://github.com/opa334/Dopamine)、[palera1n](https://palera.in/)）或 [隐根（RootHide）](https://github.com/roothide/Dopamine2-roothide) 越狱 |
+| 前提 | [巨魔（TrollStore）](https://ios.cfw.guide/installing-trollstore/) | 有根、无根（[Dopamine](https://github.com/opa334/Dopamine)、[palera1n](https://palera.in/)）或隐根（[Dopamine-roothide](https://github.com/roothide/Dopamine2-roothide)、[Relaxin](https://relaxin.owngoal.dev)）越狱 |
 
 **不支持 iOS 14。**
 
