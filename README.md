@@ -10,8 +10,13 @@ Not the first, but the best phone call recorder with [TrollStore](https://ios.cf
 
 ## Compatibility
 
-- iOS 15.0 to 17.0 with TrollStore. **No iOS 14 support.**
-- Jailbreaks: get [TrollRecorder JB](https://havoc.app/package/trollrecorderjb) for [RootHide](https://github.com/roothide/Dopamine2-roothide), [Dopamine](https://github.com/opa334/Dopamine) or [palera1n](https://palera.in/).
+| | TrollStore version | Jailbreak version |
+|------|------|------|
+| Get it | [TrollRecorder](https://havoc.app/package/trollrecorder) | [TrollRecorder JB](https://havoc.app/package/trollrecorderjb) |
+| iOS | 15.0 to 17.0 | 15.0 to 26.x |
+| Requires | [TrollStore](https://ios.cfw.guide/installing-trollstore/) | A rootful, rootless ([Dopamine](https://github.com/opa334/Dopamine), [palera1n](https://palera.in/)) or [RootHide](https://github.com/roothide/Dopamine2-roothide) jailbreak |
+
+**No iOS 14 support.**
 
 Not supported:
 
@@ -32,34 +37,71 @@ Core features are free. A Pro license unlocks the rest:
 
 ### Free vs Pro
 
+#### Recording
+
 | Feature | Free | Pro | Notes |
 |------|:----:|:----:|------|
 | Voice Memo | ✅ | ✅ | Records the sound around you |
 | Call recording | ✅ | ✅ | Phone and FaceTime calls |
 | CallKit apps | ✅ | ✅ | Third-party apps that use CallKit |
 | WeChat and other apps | ✅ | ✅ | Third-party apps that do not use CallKit |
+| Automatic Recording and Quick Recording | ✅ | ✅ | Records calls by itself, or press both volume buttons during a call |
+| Play Recording Warning | ✅ | ✅ | Plays a voice prompt to the other side before recording |
 | System Audio Recording | | ✅ | Records the sound your device plays |
-| 👍 WeChat Assistant | | ✅ | Shows the remarks you gave your WeChat contacts |
-| 👍 Launch Shield | | ✅ | Starts the service after the first unlock. Needs the widget on the Lock Screen or Home Screen |
-| 👍 Always Keep-Alive in Background | | ✅ | Never misses a call. Needs the widget on the Lock Screen or Home Screen |
-| 👍 Low power use | ✅ | ✅ | Event-driven, so battery life barely changes |
-| Notifications | ✅ | ✅ | Vibration, haptics and notifications |
+| Record Calls on Other Devices | | ✅ | Records calls your nearby devices on the same iCloud account receive |
+| 👍 Live Captions | | ✅ | Captions both sides of a call, voice memos and system audio while recording |
+| 👍 Transcript | | ✅ | Turns a recording into text |
+| Trim | | ✅ | Cuts a recording down to the part you need |
+| 👍 Real-time Encoding | | ✅ | Encodes while recording, for smaller temporary files and shorter post-processing |
+| 👍 Combined Mode and Preserve All Channels | | ✅ | Keep and play the speaker and microphone channels separately |
+| More file and audio formats | | ✅ | m4a, caf and wav, with AAC encoding |
+| Custom sample rate | | ✅ | Better audio quality |
 | Location Services | ✅ | ✅ | Saves where each recording was made |
+
+#### Calls and Automation
+
+| Feature | Free | Pro | Notes |
+|------|:----:|:----:|------|
+| Shortcuts actions | ✅ | ✅ | Control recording, the hoverball, live captions and screen recording. Answer, reject, end or mute calls, and play audio or speak text into a call |
+| 👍 Automation | | ✅ | Run an action with a physical key combination or by holding the hoverball, and run shortcuts on call and recording events |
+| 👍 Contact Exceptions | | ✅ | Always or never record chosen contacts and unknown callers, for Phone and FaceTime |
+| Applications | | ✅ | Choose automatic recording, hoverball and live captions for each app |
+| 👍 WeChat Assistant | | ✅ | Shows the remarks you gave your WeChat contacts |
+| Associate with Call History | | ✅ | Jailbreak version: see a call’s recordings in Phone’s Recents |
+
+#### Service
+
+| Feature | Free | Pro | Notes |
+|------|:----:|:----:|------|
+| 👍 Low power use | ✅ | ✅ | Event-driven, so battery life barely changes |
+| 👍 Launch Shield | | ✅ | TrollStore version: starts the service after the first unlock. Needs the widget on the Lock Screen or Home Screen |
+| 👍 Always Keep-Alive in Background | | ✅ | Never misses a call. Needs the widget on the Lock Screen or Home Screen |
+| Go Home When Unlocked | | ✅ | Goes to the Home Screen after you unlock |
+| Notifications | ✅ | ✅ | Vibration, haptics and notifications |
+
+#### Hoverball and Appearance
+
+| Feature | Free | Pro | Notes |
+|------|:----:|:----:|------|
 | Hoverball | ✅ | ✅ | Shows the service and recording status |
-| Hoverball+ | | ✅ | Choose the hoverball’s size, style and effects |
-| Appearance | | ✅ | More app icons |
+| Hoverball Plus | | ✅ | Choose the hoverball’s size, style, effects and sound level meter |
+| Appearance | | ✅ | More app icons, background styles and list details |
+| Touch ID and Face ID | | ✅ | |
+| Discreet Voice Memos | | ✅ | Records voice memos without showing it. iOS 17 and earlier |
+
+#### Storage and Sharing
+
+| Feature | Free | Pro | Notes |
+|------|:----:|:----:|------|
 | Custom sharing | | ✅ | Share recordings with their details and your own file names |
 | Recycle Bin | | ✅ | Bring back recordings you deleted |
 | 👍 Favourites and Remove Outdated Recordings | | ✅ | Saves space on iPhones with little storage |
 | 👍 Smart Cloud Archive | | ✅ | Archives past recordings to iCloud Drive |
 | 👍 Backup With iCloud | | ✅ | Included in your device’s iCloud backups |
-| 👍 Combined Mode and Preserve All Channels | | ✅ | Keep and play the speaker and microphone channels separately |
-| More file and audio formats | | ✅ | m4a, caf and wav, with AAC encoding |
-| Custom sample rate | | ✅ | Better audio quality |
-| Touch ID and Face ID | | ✅ | |
-| Discreet Voice Memos | | ✅ | Records voice memos without showing it |
-| Phone and Contacts | | ✅ | Jailbreak version only: see a call’s recordings in Recents |
-| More network storage | | ✅ | Google Drive, Microsoft OneDrive and Dropbox |
+| 👍 Network Storage | | ✅ | WebDAV, Google Drive, Microsoft OneDrive and Dropbox |
+| WebDAV Server | | ✅ | Open your recordings from a browser or another device on the same network |
+| Transfer Recordings | | ✅ | Move recordings to or from another device on the same network |
+| Jailbreak Root Mode | | ✅ | RootHide only: keeps recordings, settings and caches in the jailbreak root |
 
 ### TrollStore vs Jailbreak
 
@@ -68,8 +110,9 @@ Core features are free. A Pro license unlocks the rest:
 | Always Keep-Alive in Background | ✅ | ✅ | |
 | Launch Shield | ✅ | | Starts the service after the first unlock. Needs the widget on the Lock Screen or Home Screen |
 | Launch after jailbreaking | | ✅ | Starts the service each time you jailbreak |
-| Discreet Voice Memos | ✅ | ✅ | Records voice memos without showing it |
-| Phone and Contacts | | ✅ | See a call’s recordings in Recents |
+| Discreet Voice Memos | ✅ | ✅ | iOS 17 and earlier |
+| Associate with Call History | | ✅ | See a call’s recordings in Phone’s Recents. iOS 15 to 26 |
+| Jailbreak Root Mode | | ✅ | RootHide only. iCloud features are not available in this mode |
 
 ### Smart Cloud Archive vs Backup With iCloud
 
