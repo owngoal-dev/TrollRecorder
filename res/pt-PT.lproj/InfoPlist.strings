@@ -1,0 +1,47 @@
+/* Translated with LLM */
+"CFBundleDisplayName" = "TrollRecorder";
+
+/* Translated with LLM */
+"NSContactsUsageDescription" = "O “TrollRecorder” precisa de acesso aos seus Contactos para apresentar o nome do seu amigo em vez do número de telefone.";
+
+/* Translated with LLM */
+"NSFaceIDUsageDescription" = "O “TrollRecorder” precisa de acesso ao Face ID para verificar a sua identidade.";
+
+/* Translated with LLM */
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "A app “TrollRecorder” precisa de acesso à sua localização para a guardar juntamente com as suas gravações.";
+
+/* Translated with LLM */
+"NSLocationAlwaysUsageDescription" = "A app “TrollRecorder” precisa de acesso à sua localização para a guardar juntamente com as suas gravações.";
+
+/* Translated with LLM */
+"NSLocationTemporaryUsageDescriptionDictionary" = "A app “TrollRecorder” precisa de acesso à sua localização para a guardar juntamente com as suas gravações.";
+
+/* Translated with LLM */
+"NSLocationUsageDescription" = "A app “TrollRecorder” precisa de acesso à sua localização para a guardar juntamente com as suas gravações.";
+
+/* Translated with LLM */
+"NSLocationWhenInUseUsageDescription" = "A app “TrollRecorder” precisa de acesso à sua localização para a guardar juntamente com as suas gravações.";
+
+/* Translated with LLM */
+"NSMicrophoneUsageDescription" = "O “TrollRecorder” precisa de acesso ao seu microfone para implementar as funcionalidades de gravação mais básicas.";
+
+/* Translated with LLM */
+"NSSpeechRecognitionUsageDescription" = "A app “TrollRecorder” pretende utilizar o reconhecimento de voz para criar transcrições das suas gravações.";
+
+/* Translated with LLM */
+"NSUbiquitousContainerName" = "TrollRecorder";
+
+/* Translated with LLM */
+"Toggle Call Recording" = "Ativar/desativar gravação de chamadas";
+
+/* Translated with LLM */
+"Toggle Hoverball" = "Ativar/desativar a Bola flutuante";
+
+/* Translated with LLM */
+"Toggle Recording" = "Ativar/desativar gravação";
+
+/* Translated with LLM */
+"Toggle System Audio Recording" = "Ativar/desativar gravação de áudio do sistema";
+
+/* Translated with LLM */
+"Toggle Voice Memo Recording" = "Ativar/desativar gravação de memo de voz";

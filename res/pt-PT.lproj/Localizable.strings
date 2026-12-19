@@ -1,0 +1,4517 @@
+/* Translated with LLM */
+"${requestedAction} ${requestedChannel}" = "${requestedAction} ${requestedChannel}";
+
+/* Translated with LLM */
+"${requestedAction} ${requestedMode} recording" = "${requestedAction} ${requestedMode} gravação";
+
+/* Translated with LLM */
+"${requestedAction} hoverball" = "${requestedAction} Bola flutuante";
+
+/* Translated with LLM */
+"${requestedAction} live captions" = "${requestedAction} Legendas em direto";
+
+/* Translated with LLM */
+"${requestedAction} screen recording" = "${requestedAction} gravação do ecrã";
+
+/* Translated with LLM */
+"${requestedResponse} incoming calls" = "${requestedResponse} chamadas recebidas";
+
+/* Translated with LLM */
+"%@ Help" = "%@ Ajuda";
+
+/* Translated with LLM */
+"%@ Hz" = "%@ Hz";
+
+/* Translated with LLM */
+"%@ is locked." = "%@ está bloqueado.";
+
+/* Translated with LLM */
+"%@ is not available." = "%@ não está disponível.";
+
+/* Translated with LLM */
+"%@ is not implemented yet." = "%@ ainda não está implementado.";
+
+/* Translated with LLM */
+"%@ is not set up." = "%@ não está configurado.";
+
+/* Translated with LLM */
+"%@ may not be configured" = "%@ pode não estar configurado";
+
+/* Translated with LLM */
+"%@ Reason: %@" = "%1$@ Motivo: %2$@";
+
+/* Translated with LLM */
+"%@ rows not loaded" = "%@ linhas não carregadas";
+
+/* Translated with LLM */
+"%d Exclusive Features" = "%d Funcionalidades exclusivas";
+
+/* Translated with LLM */
+"%ld Recording" = "%ld gravação";
+
+/* Translated with LLM */
+"%ld Recording ◇ %@" = "%ld gravação ◇ %@";
+
+/* Translated with LLM */
+"%ld Recordings" = "%ld gravações";
+
+/* Translated with LLM */
+"%ld Recordings ◇ %@" = "%ld gravações ◇ %@";
+
+/* Translated with LLM */
+"(%lu bytes)" = "(%lu bytes)";
+
+/* Translated with LLM */
+"(%lu items)" = "(%lu itens)";
+
+/* Translated with LLM */
+"(null)" = "(null)";
+
+/* Translated with LLM */
+"--arg=value" = "--arg=value";
+
+/* Translated with LLM */
+"15 Seconds" = "15 segundos";
+
+/* Translated with LLM */
+"3 Seconds" = "3 segundos";
+
+/* Translated with LLM */
+"30 Days Ago" = "Há 30 dias";
+
+/* Translated with LLM */
+"4 Seconds" = "4 segundos";
+
+/* Translated with LLM */
+"45 Days Ago" = "Há 45 dias";
+
+/* Translated with LLM */
+"5 Seconds" = "5 segundos";
+
+/* Translated with LLM */
+"6 Seconds" = "6 segundos";
+
+/* Translated with LLM */
+"90 Days Ago" = "Há 90 dias";
+
+/* Translated with LLM */
+"<%@: %p>" = "<%@: %p>";
+
+/* Translated with LLM */
+"A new version (%@) of “TrollRecorder” is available." = "Está disponível uma nova versão (%@) do “TrollRecorder”.";
+
+/* Translated with LLM */
+"A respring is required to completely apply the changes." = "É necessário reiniciar a interface para aplicar completamente as alterações.";
+
+/* Translated with LLM */
+"A widget is required for the “Launch Shield” feature." = "É necessário um widget para a funcionalidade “Escudo de arranque”.";
+
+/* Translated with LLM */
+"accept" = "Aceitar";
+
+/* Translated with LLM */
+"Accept" = "Aceitar";
+
+/* Translated with LLM */
+"accept call" = "aceitar chamada";
+
+/* Translated with LLM */
+"Accept Incoming Calls" = "Aceitar chamadas recebidas";
+
+/* Translated with LLM */
+"Accept or reject all incoming calls. Returns true if the request was sent to the daemon successfully; otherwise false." = "Aceitar ou rejeitar todas as chamadas recebidas. Devolve true se o pedido tiver sido enviado com êxito para o daemon; caso contrário, devolve false.";
+
+/* Translated with LLM */
+"Access From Web Browser" = "Acesso a partir do navegador Web";
+
+/* Translated with LLM */
+"Access your recordings from a WebDAV browser from another device in the network. The server is active only when the application is in foreground." = "Aceda às suas gravações a partir de um navegador WebDAV noutro dispositivo da rede. O servidor só está ativo quando a aplicação está em primeiro plano.";
+
+/* Translated with LLM */
+"actions" = "Ações";
+
+/* Translated with LLM */
+"activate" = "ativar";
+
+/* Translated with LLM */
+"activate hoverball" = "ativar bola flutuante";
+
+/* Translated with LLM */
+"activate live captions" = "ativar Legendas em direto";
+
+/* Translated with LLM */
+"Active Call Count" = "Número de chamadas ativas";
+
+/* Translated with LLM */
+"Active Call Identifiers" = "Identificadores de chamadas ativas";
+
+/* Translated with LLM */
+"Add" = "Adicionar";
+
+/* Translated with LLM */
+"Add Argument" = "Adicionar argumento";
+
+/* Translated with LLM */
+"Add Now" = "Adicionar agora";
+
+/* Translated with LLM */
+"Add Required Widget" = "Adicionar widget obrigatório";
+
+/* Translated with LLM */
+"Add Token" = "Adicionar token";
+
+/* Translated with LLM */
+"Add Tokens" = "Adicionar tokens";
+
+/* Translated with LLM */
+"Additional command-line options for the Rclone synchronization tool." = "Opções adicionais da linha de comandos para a ferramenta de sincronização Rclone.";
+
+/* Translated with LLM */
+"Additional Contact" = "Contacto adicional";
+
+/* Translated with LLM */
+"Adequate" = "Adequado";
+
+/* Translated with LLM */
+"Adjust Style" = "Ajustar estilo";
+
+/* Translated with LLM */
+"Advanced Audio Coding" = "Codificação de áudio avançada";
+
+/* Translated with LLM */
+"Advanced Options" = "Opções avançadas";
+
+/* Translated with LLM */
+"Advanced Search" = "Pesquisa avançada";
+
+/* Translated with LLM */
+"After %@" = "Após %@";
+
+/* Translated with LLM */
+"Agree" = "Concordo";
+
+/* Translated with LLM */
+"Alias" = "Pseudónimo";
+
+/* Translated with LLM */
+"alive" = "ativo";
+
+/* Translated with LLM */
+"All calls will be recorded automatically, excluding contacts in the “Exclusion List”. VIP contacts will also be added to the favourites." = "Todas as chamadas serão gravadas automaticamente, com exceção dos contactos na “Lista de Exclusão”. Os contactos VIP serão também adicionados aos favoritos.";
+
+/* Translated with LLM */
+"All Edges" = "Todas as margens";
+
+/* Translated with LLM */
+"All logs will be preserved for 7 days. Outdated logs will be removed automatically." = "Todos os registos serão conservados durante 7 dias. Os registos antigos serão removidos automaticamente.";
+
+/* Translated with LLM */
+"All recordings from %@ are now available on this device. You can close this screen when you’re ready." = "Todas as gravações de %@ já estão disponíveis neste dispositivo. Pode fechar este ecrã quando quiser.";
+
+/* Translated with LLM */
+"Allow Access to Call History" = "Permitir acesso ao Histórico de chamadas";
+
+/* Translated with LLM */
+"Allow Automatic Recording" = "Permitir gravação automática";
+
+/* Translated with LLM */
+"Allow Hoverball Wake-Ups" = "Permitir ativações da Bola flutuante";
+
+/* Translated with LLM */
+"Allow Live Captions" = "Permitir Legendas em direto";
+
+/* Translated with LLM */
+"Allow to read WeChat contact list and VoIP call history to populate contact names of recordings. Only recent WeChat versions are supported." = "Permitir a leitura da lista de contactos do WeChat e do Histórico de chamadas VoIP para preencher os nomes dos contactos nas gravações. Apenas as versões recentes do WeChat são suportadas.";
+
+/* Translated with LLM */
+"Allow to record phone calls received on devices signed into your iCloud account when they are nearby and on WLAN." = "Permitir gravar chamadas recebidas em dispositivos com sessão iniciada na sua conta iCloud quando estiverem por perto e ligados a uma rede WLAN.";
+
+/* Translated with LLM */
+"Always" = "Sempre";
+
+/* Translated with LLM */
+"Always Dark" = "Sempre escuro";
+
+/* Translated with LLM */
+"Always Dynamic" = "Sempre dinâmico";
+
+/* Translated with LLM */
+"Always Fold" = "Dobrar sempre";
+
+/* Translated with LLM */
+"Always keep the hoverball window visible." = "Manter sempre a janela da Bola flutuante visível.";
+
+/* Translated with LLM */
+"Always Keep-Alive in Background" = "Manter sempre ativo em segundo plano";
+
+/* Translated with LLM */
+"Always Light" = "Sempre claro";
+
+/* Translated with LLM */
+"Always On" = "Sempre ativo";
+
+/* Translated with LLM */
+"Always schedule background processing tasks to run at the next available opportunity." = "Agende sempre as tarefas de processamento em segundo plano para serem executadas na próxima oportunidade disponível.";
+
+/* Translated with LLM */
+"AM/PM String" = "Texto AM/PM";
+
+/* Translated with LLM */
+"An unknown error occurred." = "Ocorreu um erro desconhecido.";
+
+/* Translated with LLM */
+"Analysing Audio" = "A analisar áudio";
+
+/* Translated with LLM */
+"Another %@ is required to continue editing. Available capacity is %@." = "É necessário mais %1$@ para continuar a edição. A capacidade disponível é %2$@.";
+
+/* Translated with LLM */
+"answer" = "resposta";
+
+/* Translated with LLM */
+"answer call" = "atender chamada";
+
+/* Translated with LLM */
+"answer incoming call" = "atender chamada recebida";
+
+/* Translated with LLM */
+"answered" = "atendida";
+
+/* Translated with LLM */
+"answered call" = "chamada atendida";
+
+/* Translated with LLM */
+"Any" = "Qualquer";
+
+/* Translated with LLM */
+"Any Recording" = "Qualquer gravação";
+
+/* Translated with LLM */
+"App Icon" = "Ícone da app";
+
+/* Translated with LLM */
+"App Intent" = "Intenção da app";
+
+/* Translated with LLM */
+"App Language" = "Idioma da app";
+
+/* Translated with LLM */
+"Appearance" = "Aspeto";
+
+/* Translated with LLM */
+"Apple’s Core Audio" = "Core Audio da Apple";
+
+/* Translated with LLM */
+"Application" = "Aplicação";
+
+/* Translated with LLM */
+"Application Overrides" = "Substituições de aplicações";
+
+/* Translated with LLM */
+"Applications" = "Aplicações";
+
+/* Translated with LLM */
+"App Store" = "App Store";
+
+/* Translated with LLM */
+"archive" = "Arquivo";
+
+/* Translated with LLM */
+"Archive" = "Arquivo";
+
+/* Translated with LLM */
+"Archive Regeneration" = "Regeneração do arquivo";
+
+/* Translated with LLM */
+"Archive: Use “Content Sharing” → “Custom Export Name” to rename local mixed & combined primary recordings and upload to cloud drives. Unrestorable." = "Arquivo: Utilize “Partilha de conteúdo” → “Nome de exportação personalizado” para renomear as gravações primárias locais mistas e combinadas e carregá-las para unidades na nuvem. Irrecuperável.";
+
+/* Translated with LLM */
+"Are you sure you want to discard the changes you made?" = "Tem a certeza de que pretende descartar as alterações que efetuou?";
+
+/* Translated with LLM */
+"Are you sure you want to remove all shortcut definitions?" = "Tem a certeza de que pretende eliminar todas as definições de atalhos?";
+
+/* Translated with LLM */
+"Arguments added on this page will be passed through to the rclone command line exactly as entered." = "Os argumentos adicionados nesta página serão transmitidos à linha de comandos do rclone exatamente tal como foram introduzidos.";
+
+/* Translated with LLM */
+"Associate with Call History" = "Associar ao Histórico de chamadas";
+
+/* Translated with LLM */
+"At the end of recording, the audio files of each channel during recording are retained." = "No final da gravação, são guardados os ficheiros de áudio de cada canal gravados durante a gravação.";
+
+/* Translated with LLM */
+"Attachable Edges" = "Limites de fixação";
+
+/* Translated with LLM */
+"audio" = "áudio";
+
+/* Translated with LLM */
+"Audio CD" = "CD de áudio";
+
+/* Translated with LLM */
+"Audio File" = "Ficheiro de áudio";
+
+/* Translated with LLM */
+"Audio played to %@" = "Áudio reproduzido até %@";
+
+/* Translated with LLM */
+"Audio progress" = "Progresso do áudio";
+
+/* Translated with LLM */
+"Authenticate with %@" = "Autenticar com %@";
+
+/* Translated with LLM */
+"Authorization error: %@" = "Erro de autorização: %@";
+
+/* Translated with LLM */
+"Authorization flow was manually canceled by user." = "O fluxo de autorização foi cancelado manualmente pelo utilizador.";
+
+/* Translated with LLM */
+"Authorize with Dropbox" = "Autorizar com o Dropbox";
+
+/* Translated with LLM */
+"Authorize with Google" = "Autorizar com o Google";
+
+/* Translated with LLM */
+"Authorize with Microsoft" = "Autorizar com a Microsoft";
+
+/* Translated with LLM */
+"Automatic" = "Automático";
+
+/* Translated with LLM */
+"Automatic Recording" = "Gravação automática";
+
+/* Translated with LLM */
+"Automatic recording is disabled. Calls will not be recorded automatically in any situation." = "A gravação automática está desativada. As chamadas não serão gravadas automaticamente em nenhuma circunstância.";
+
+/* Translated with LLM */
+"Automatically create clones for mixed & combined primary recordings every month, and store them in iCloud Drive. Recordings from the current month will not be archived." = "Criar automaticamente clones das gravações principais mistas e combinadas todos os meses e guardá-los no iCloud Drive. As gravações do mês atual não serão arquivadas.";
+
+/* Translated with LLM */
+"Automatically launch background services and keep it alive when the device is rebooted and unlocked. To enable this feature, the “TrollRecorder” widget needs to be added somewhere on the lock or home screen." = "Iniciar automaticamente os serviços em segundo plano e mantê-los ativos quando o dispositivo for reiniciado e desbloqueado. Para ativar esta funcionalidade, é necessário adicionar o widget “TrollRecorder” em qualquer local do ecrã bloqueado ou do ecrã principal.";
+
+/* Translated with LLM */
+"Automatically merge microphone and speaker into a single file after record complete." = "Unir automaticamente o microfone e o altifalante num único ficheiro após a conclusão da gravação.";
+
+/* Translated with LLM */
+"Automatically move the hoverball to avoid the keyboard in portrait orientation." = "Mover automaticamente a bola flutuante para evitar o teclado na orientação vertical.";
+
+/* Translated with LLM */
+"Automatically purge recycle bin and remove failure caches." = "Esvaziar automaticamente a reciclagem e remover as caches de falhas.";
+
+/* Translated with LLM */
+"Automatically query the latest version from GitHub when the application starts." = "Consultar automaticamente a versão mais recente no GitHub quando a aplicação é iniciada.";
+
+/* Translated with LLM */
+"Automatically record all FaceTime calls: Excluding contacts in the “Exclusion List”." = "Gravar automaticamente todas as chamadas FaceTime: exceto os contactos na “Lista de Exclusão”.";
+
+/* Translated with LLM */
+"Automatically record FaceTime calls from contacts not in your address book." = "Gravar automaticamente chamadas FaceTime de contactos que não constam na sua lista de Contactos.";
+
+/* Translated with LLM */
+"Automatically record phone calls from contacts not in your address book." = "Gravar automaticamente chamadas telefónicas de contactos que não constam na sua lista de Contactos.";
+
+/* Translated with LLM */
+"Automatically record phone calls: Excluding contacts in the “Exclusion List”." = "Gravar automaticamente chamadas telefónicas: exceto os contactos na “Lista de Exclusão”.";
+
+/* Translated with LLM */
+"Automatically remove recordings created earlier than specified date except those marked ones." = "Eliminar automaticamente as gravações criadas antes da data especificada, exceto as que estiverem marcadas.";
+
+/* Translated with LLM */
+"Automatically stop recording when available disk space is extremely low." = "Parar automaticamente a gravação quando o espaço disponível em disco estiver extremamente baixo.";
+
+/* Translated with LLM */
+"Automatically Suspend in Background" = "Suspender automaticamente em segundo plano";
+
+/* Translated with LLM */
+"Automatically swipe up to desktop when unlocked. Unlocked within 10 seconds of locking, this action will not take effect." = "Deslizar automaticamente para cima para aceder ao ecrã principal quando o dispositivo for desbloqueado. Se o dispositivo for desbloqueado nos 10 segundos seguintes ao bloqueio, esta ação não terá efeito.";
+
+/* Translated with LLM */
+"Automation" = "Automação";
+
+/* Translated with LLM */
+"Avoid screen being locked automatically when WebDAV server is used by any client." = "Evitar que o ecrã seja bloqueado automaticamente quando o servidor WebDAV é utilizado por qualquer cliente.";
+
+/* Translated with LLM */
+"Background Style" = "Estilo de fundo";
+
+/* Translated with LLM */
+"backup" = "cópia de segurança";
+
+/* Translated with LLM */
+"Backup Synchronized" = "Cópia de segurança sincronizada";
+
+/* Translated with LLM */
+"Backup With iCloud" = "Cópia de segurança com o iCloud";
+
+/* Translated with LLM */
+"Batch Export" = "Exportação em lote";
+
+/* Translated with LLM */
+"BatchExport_%@.zip" = "ExportaçãoEmLote_%@.zip";
+
+/* Translated with LLM */
+"Before %@" = "Antes de %@";
+
+/* Translated with LLM */
+"Before starting a call recording, a prompt voice is played to the opposite end." = "Antes de iniciar a gravação de uma chamada, é reproduzida uma mensagem de aviso para a outra parte.";
+
+/* Translated with LLM */
+"begin recording" = "iniciar gravação";
+
+/* Translated with LLM */
+"begin screen recording" = "iniciar a gravação do ecrã";
+
+/* Translated with LLM */
+"Beta" = "Versão beta";
+
+/* Translated with LLM */
+"Bi-sync" = "Sincronização bidirecional";
+
+/* Translated with LLM */
+"Bi-sync: Perform bidirectional synchronization between two paths." = "Bi-sync: Efetuar a sincronização bidirecional entre dois caminhos.";
+
+/* Translated with LLM */
+"Biometric Authentication" = "Autenticação biométrica";
+
+/* Translated with LLM */
+"block incoming call" = "bloquear chamada recebida";
+
+/* Translated with LLM */
+"Bonjour server started at: %@" = "Servidor Bonjour iniciado em: %@";
+
+/* Translated with LLM */
+"Boost Periodic Tasks" = "Acelerar tarefas periódicas";
+
+/* Translated with LLM */
+"Bootstrap (TrollStore Compatible Mode)" = "Bootstrap (Modo compatível com o TrollStore)";
+
+/* Translated with LLM */
+"Both (Microphone & Speaker)" = "Ambos (microfone e altifalante)";
+
+/* Translated with LLM */
+"bottom edge" = "borda inferior";
+
+/* Translated with LLM */
+"Build and use a custom export name template for exported audio files." = "Crie e utilize um modelo personalizado de nomes de exportação para os ficheiros de áudio exportados.";
+
+/* Translated with LLM */
+"Bundle Display Name" = "Nome de apresentação do pacote";
+
+/* Translated with LLM */
+"Bundle Identifier" = "Identificador do pacote";
+
+/* Translated with LLM */
+"Bundle Name" = "Nome do pacote";
+
+/* Translated with LLM */
+"Buy TrollRecorder Pro" = "Comprar TrollRecorder Pro";
+
+/* Translated with LLM */
+"Byte Count" = "Contagem de bytes";
+
+/* Translated with LLM */
+"Cached Recording" = "Gravação em cache";
+
+/* Translated with LLM */
+"Calculating…" = "A calcular…";
+
+/* Translated with LLM */
+"Call" = "Chamada";
+
+/* Translated with LLM */
+"call" = "Chamada";
+
+/* Translated with LLM */
+"call audio" = "áudio da chamada";
+
+/* Translated with LLM */
+"call audio on" = "áudio da chamada ativado";
+
+/* Translated with LLM */
+"Call audio pipeline monitoring failed. Restarting the daemon immediately may resolve this exception. Proceed?" = "Falha na monitorização do fluxo de áudio da chamada. Reiniciar o daemon imediatamente pode resolver esta exceção. Pretende continuar?";
+
+/* Translated with LLM */
+"Call audio pipeline monitoring failed. Tap this notification to restart the recording service." = "A monitorização do fluxo de áudio da chamada falhou. Toque nesta notificação para reiniciar o serviço de gravação.";
+
+/* Translated with LLM */
+"Call Automation" = "Automatização de chamadas";
+
+/* Translated with LLM */
+"Call Automation (Legacy)" = "Automação de chamadas (legado)";
+
+/* Translated with LLM */
+"call connected" = "chamada estabelecida";
+
+/* Translated with LLM */
+"call duration" = "duração da chamada";
+
+/* Translated with LLM */
+"Call History Identifier" = "Identificador do histórico de chamadas";
+
+/* Translated with LLM */
+"Call Identifier" = "Identificador da chamada";
+
+/* Translated with LLM */
+"Call Info" = "Informações da chamada";
+
+/* Translated with LLM */
+"call info" = "Informações da chamada";
+
+/* Translated with LLM */
+"call information" = "informações da chamada";
+
+/* Translated with LLM */
+"Call Recording" = "Gravação de chamadas";
+
+/* Translated with LLM */
+"Call Recording Begins" = "Início da gravação da chamada";
+
+/* Translated with LLM */
+"Call Recording Ends" = "Fim da gravação da chamada";
+
+/* Translated with LLM */
+"Call recording from “%@” and other %ld applications." = "Gravação de chamadas de “%@” e de outras %ld aplicações.";
+
+/* Translated with LLM */
+"Call recording from “%@”." = "Gravação da chamada de “%@”.";
+
+/* Translated with LLM */
+"Call recording starts only when an outgoing call is answered or an incoming call is picked up." = "A gravação da chamada só começa quando uma chamada efetuada é atendida ou uma chamada recebida é atendida.";
+
+/* Translated with LLM */
+"Call Recording: My Side" = "Gravação de chamadas: o meu lado";
+
+/* Translated with LLM */
+"Call Recording: Other Side" = "Gravação de chamadas: o outro lado";
+
+/* Translated with LLM */
+"Call Sniffer" = "Deteção de chamadas";
+
+/* Translated with LLM */
+"call status" = "estado da chamada";
+
+/* Translated with LLM */
+"Calls can only be recorded when using the microphone on this device. Calls from this device that are answered on other devices will not be recorded." = "As chamadas só podem ser gravadas quando utiliza o microfone deste dispositivo. As chamadas deste dispositivo atendidas noutros dispositivos não serão gravadas.";
+
+/* Translated with LLM */
+"Camcorder" = "Câmara de vídeo";
+
+/* Translated with LLM */
+"Cancel" = "Cancelar";
+
+/* Translated with LLM */
+"Cannot parse text with UTF-8 encoding: “%@”." = "Não é possível analisar o texto com codificação UTF-8: “%@”.";
+
+/* Translated with LLM */
+"Caution" = "Atenção";
+
+/* Translated with LLM */
+"Channel" = "Canal";
+
+/* Translated with LLM */
+"check" = "verificar";
+
+/* Translated with LLM */
+"Check if the daemon is running. If not, launch it. Returns service information if the daemon is running after the check; otherwise returns nothing." = "Verifique se o daemon está em execução. Se não estiver, inicie-o. Devolve informações do serviço se o daemon estiver em execução após a verificação; caso contrário, não devolve nada.";
+
+/* Translated with LLM */
+"Check if the daemon is running. If not, launch it. Returns true if the daemon is running after the check; otherwise false." = "Verifique se o daemon está em execução. Se não estiver, inicie-o. Devolve verdadeiro se o daemon estiver em execução após a verificação; caso contrário, devolve falso.";
+
+/* Translated with LLM */
+"check service" = "verificar serviço";
+
+/* Translated with LLM */
+"Check Updates" = "Verificar atualizações";
+
+/* Translated with LLM */
+"Check Updates at Launch" = "Verificar atualizações ao iniciar";
+
+/* Translated with LLM */
+"Checking service status" = "A verificar o estado do serviço";
+
+/* Translated with LLM */
+"Child Pages" = "Páginas subordinadas";
+
+/* Translated with LLM */
+"Choose how many caption lines can be displayed at once." = "Escolha quantas linhas de legenda podem ser apresentadas ao mesmo tempo.";
+
+/* Translated with LLM */
+"Choose the output audio format for the mixer. Wave Audio format does not support advanced encoding." = "Escolha o formato de áudio de saída do misturador. O formato Wave Audio não suporta codificação avançada.";
+
+/* Translated with LLM */
+"Choose the output audio quality for the mixer. Higher quality means higher sample rate and bit rate, which will result in larger file size." = "Escolha a qualidade de áudio de saída do misturador. Uma qualidade superior significa uma taxa de amostragem e uma taxa de bits mais elevadas, o que resultará num ficheiro maior.";
+
+/* Translated with LLM */
+"Choose the output file format for the mixer." = "Escolha o formato de ficheiro de saída para o misturador.";
+
+/* Translated with LLM */
+"Choose the size preset of the hoverball." = "Escolha a predefinição de tamanho da Bola flutuante.";
+
+/* Translated with LLM */
+"Choose the text size used by the live caption window." = "Escolha o tamanho do texto utilizado na janela de Legendas em direto.";
+
+/* Translated with LLM */
+"Choose whether captions disappear after a short idle period or stay until they are replaced or cleared." = "Escolha se as legendas desaparecem após um curto período de inatividade ou se permanecem até serem substituídas ou apagadas.";
+
+/* Translated with LLM */
+"Clean Caches Automatically" = "Limpar caches automaticamente";
+
+/* Translated with LLM */
+"Clear" = "Limpar";
+
+/* Translated with LLM */
+"Clear Selection" = "Limpar seleção";
+
+/* Translated with LLM */
+"Clear Tokens" = "Limpar tokens";
+
+/* Translated with LLM */
+"Clear Wave Caches" = "Limpar caches de formas de onda";
+
+/* Translated with LLM */
+"Close" = "Fechar";
+
+/* Translated with LLM */
+"close hoverball" = "fechar bola flutuante";
+
+/* Translated with LLM */
+"close live captions" = "fechar Legendas em direto";
+
+/* Translated with LLM */
+"cloud archive sync" = "sincronização do arquivo na nuvem";
+
+/* Translated with LLM */
+"Collapse Recursively" = "Recolher recursivamente";
+
+/* Translated with LLM */
+"Collecting" = "A recolher";
+
+/* Translated with LLM */
+"Combined" = "Combinado";
+
+/* Translated with LLM */
+"Combined Mode" = "Modo combinado";
+
+/* Translated with LLM */
+"Compiled at %@" = "Compilado em %@";
+
+/* Translated with LLM */
+"Compressing" = "A comprimir";
+
+/* Translated with LLM */
+"Configure the embedded client with your WebDAV server address, username and password." = "Configure o cliente integrado com o endereço do seu servidor WebDAV, nome de utilizador e palavra-passe.";
+
+/* Translated with LLM */
+"Configure WebDAV Client" = "Configurar cliente WebDAV";
+
+/* Translated with LLM */
+"Confirm" = "Confirmar";
+
+/* Translated with LLM */
+"Confirm your Havoc account, it is the only proof of purchase. You are responsible for any loss of authorization due to forgotten accounts. When making a purchase, please click on the amount on the page to complete the payment, do not click on the gift icon." = "Confirme a sua conta Havoc, pois é a única prova de compra. É responsável por qualquer perda de autorização causada pelo esquecimento das contas. Ao efetuar uma compra, clique no valor apresentado na página para concluir o pagamento; não clique no ícone de presente.";
+
+/* Translated with LLM */
+"Connect to a Wi‑Fi network before transferring recordings." = "Ligue-se a uma rede Wi‑Fi antes de transferir as gravações.";
+
+/* Translated with LLM */
+"connected" = "Ligado";
+
+/* Translated with LLM */
+"Connected" = "Ligado";
+
+/* Translated with LLM */
+"Connected At" = "Ligado em";
+
+/* Translated with LLM */
+"connected call" = "chamada ligada";
+
+/* Translated with LLM */
+"Connected Clients: %d" = "Clientes ligados: %d";
+
+/* Translated with LLM */
+"Connection" = "Ligação";
+
+/* Translated with LLM */
+"Constants" = "Constantes";
+
+/* Translated with LLM */
+"Contact Exceptions" = "Exceções de contactos";
+
+/* Translated with LLM */
+"Contact Identifier" = "Identificador de contacto";
+
+/* Translated with LLM */
+"Contact Label" = "Rótulo de contacto";
+
+/* Translated with LLM */
+"Contact Name" = "Nome do contacto";
+
+/* Translated with LLM */
+"Contact Phone Address" = "Endereço telefónico do contacto";
+
+/* Translated with LLM */
+"Contact Us" = "Contacte-nos";
+
+/* Translated with LLM */
+"Contact via Discord" = "Contactar via Discord";
+
+/* Translated with LLM */
+"Contact via Email" = "Contactar por e-mail";
+
+/* Translated with LLM */
+"Contact via QQ" = "Contactar através do QQ";
+
+/* Translated with LLM */
+"Contact via TikTok" = "Contactar via TikTok";
+
+/* Translated with LLM */
+"Contacts" = "Contactos";
+
+/* Translated with LLM */
+"Contacts in this list will not be recorded in any situation." = "Os contactos desta lista não serão gravados em nenhuma circunstância.";
+
+/* Translated with LLM */
+"Contacts Permission Denied" = "Permissão de Contactos recusada";
+
+/* Translated with LLM */
+"Content" = "Conteúdo";
+
+/* Translated with LLM */
+"Content Sharing" = "Partilha de conteúdos";
+
+/* Translated with LLM */
+"Continue" = "Continuar";
+
+/* Translated with LLM */
+"Continuous Playback Off" = "Reprodução contínua desativada";
+
+/* Translated with LLM */
+"Continuous Playback On" = "Reprodução contínua ativada";
+
+/* Translated with LLM */
+"control call audio" = "controlar o silenciamento de chamadas";
+
+/* Translated with LLM */
+"Control Call Muting" = "Controlar o silenciamento de chamadas";
+
+/* Translated with LLM */
+"control call muting" = "controlar o silenciamento de chamadas";
+
+/* Translated with LLM */
+"Control Hoverball" = "Controlar Bola flutuante";
+
+/* Translated with LLM */
+"control hoverball" = "controlar bola flutuante";
+
+/* Translated with LLM */
+"Control Live Captions" = "Controlar Legendas em direto";
+
+/* Translated with LLM */
+"control live captions" = "controlar legendas em direto";
+
+/* Translated with LLM */
+"Control Recording" = "Controlar gravação";
+
+/* Translated with LLM */
+"control recording" = "controlar gravação";
+
+/* Translated with LLM */
+"Control Screen Recording" = "Controlar gravação do ecrã";
+
+/* Translated with LLM */
+"control screen recording" = "controlar gravação do ecrã";
+
+/* Translated with LLM */
+"Conversion Failed" = "Falha na conversão";
+
+/* Translated with LLM */
+"Conversion Succeed" = "Conversão concluída";
+
+/* Translated with LLM */
+"Convert latitude and longitude to human-readable address." = "Converter latitude e longitude num endereço legível.";
+
+/* Translated with LLM */
+"Convert Now" = "Converter agora";
+
+/* Translated with LLM */
+"Converting" = "A converter";
+
+/* Translated with LLM */
+"Copied" = "Copiado";
+
+/* Translated with LLM */
+"Copy" = "Copiar";
+
+/* Translated with LLM */
+"Copy Key" = "Copiar chave";
+
+/* Translated with LLM */
+"Copy or reset the current WebDAV password." = "Copiar ou repor a palavra-passe WebDAV atual.";
+
+/* Translated with LLM */
+"Copy Password" = "Copiar palavra-passe";
+
+/* Translated with LLM */
+"Copy Path" = "Copiar caminho";
+
+/* Translated with LLM */
+"Copy Transcript" = "Copiar transcrição";
+
+/* Translated with LLM */
+"Copy Value" = "Copiar valor";
+
+/* Translated with LLM */
+"Could not acquire token: %@" = "Não foi possível obter o token: %@";
+
+/* Translated with LLM */
+"Could not acquire token: No result returned." = "Não foi possível obter o token: não foi devolvido qualquer resultado.";
+
+/* Translated with LLM */
+"Could not get graph result: %@" = "Não foi possível obter o resultado do gráfico: %@";
+
+/* Translated with LLM */
+"Could not sign out account: %@" = "Não foi possível terminar a sessão da conta: %@";
+
+/* Translated with LLM */
+"Country Code" = "Código do país";
+
+/* Translated with LLM */
+"Created At" = "Criado em";
+
+/* Translated with LLM */
+"Credentials" = "Credenciais";
+
+/* Translated with LLM */
+"Current" = "Atual";
+
+/* Translated with LLM */
+"current call" = "chamada atual";
+
+/* Translated with LLM */
+"current call duration" = "duração da chamada atual";
+
+/* Translated with LLM */
+"Custom CLI Options" = "Opções personalizadas da CLI";
+
+/* Translated with LLM */
+"Custom Export Name" = "Nome de exportação personalizado";
+
+/* Translated with LLM */
+"Custom Key Combination…" = "Combinação de teclas personalizada…";
+
+/* Translated with LLM */
+"Custom Layout Guide" = "Guia de disposição personalizada";
+
+/* Translated with LLM */
+"Customize a rectangular region that helps you position the hoverball on the screen." = "Personalize uma região retangular que o ajuda a posicionar a Bola flutuante no ecrã.";
+
+/* Translated with LLM */
+"daemon" = "serviço em segundo plano";
+
+/* Translated with LLM */
+"daemon running" = "daemon em execução";
+
+/* Translated with LLM */
+"daemon service" = "serviço daemon";
+
+/* Translated with LLM */
+"Daily Arranged" = "Organizado por dia";
+
+/* Translated with LLM */
+"Date & Time" = "Data e hora";
+
+/* Translated with LLM */
+"Day of Month Number" = "Número do dia do mês";
+
+/* Translated with LLM */
+"Day of Week String" = "Nome do dia da semana";
+
+/* Translated with LLM */
+"deactivate" = "Desativar";
+
+/* Translated with LLM */
+"Deactivate" = "Desativar";
+
+/* Translated with LLM */
+"Deactivate & Sign Out" = "Desativar e terminar sessão";
+
+/* Translated with LLM */
+"deactivate hoverball" = "desativar bola flutuante";
+
+/* Translated with LLM */
+"deactivate live captions" = "desativar Legendas em direto";
+
+/* Translated with LLM */
+"Debugging" = "Depuração";
+
+/* Translated with LLM */
+"decline" = "recusar";
+
+/* Translated with LLM */
+"decline call" = "recusar chamada";
+
+/* Translated with LLM */
+"Decoding" = "A descodificar";
+
+/* Translated with LLM */
+"Default" = "Predefinição";
+
+/* Translated with LLM */
+"Delete" = "Eliminar";
+
+/* Translated with LLM */
+"Delete Recording" = "Eliminar gravação";
+
+/* Translated with LLM */
+"Delete Selected %ld Items" = "Eliminar %ld itens selecionados";
+
+/* Translated with LLM */
+"Delete Selected Item" = "Eliminar item selecionado";
+
+/* Translated with LLM */
+"Deleting" = "A eliminar";
+
+/* Translated with LLM */
+"Deselect All" = "Anular seleção";
+
+/* Translated with LLM */
+"Detail Only" = "Apenas detalhe";
+
+/* Translated with LLM */
+"Developer Options" = "Opções de programador";
+
+/* Translated with LLM */
+"Dialing" = "A marcar";
+
+/* Translated with LLM */
+"Dictation Disabled" = "Ditado desativado";
+
+/* Translated with LLM */
+"Digital Video" = "Vídeo digital";
+
+/* Translated with LLM */
+"Digits" = "Dígitos";
+
+/* Translated with LLM */
+"Direction" = "Direção";
+
+/* Translated with LLM */
+"Direction Capitalized" = "Direção (maiúsculas)";
+
+/* Translated with LLM */
+"Direction Description" = "Direção (descrição)";
+
+/* Translated with LLM */
+"directory" = "Diretório";
+
+/* Translated with LLM */
+"Directory" = "Diretório";
+
+/* Translated with LLM */
+"Directory not found." = "Diretório não encontrado.";
+
+/* Translated with LLM */
+"Disable Jailbreak Root Mode?" = "Desativar o modo de raiz do jailbreak?";
+
+/* Translated with LLM */
+"Disabled" = "Desativado";
+
+/* Translated with LLM */
+"Disallow" = "Não permitir";
+
+/* Translated with LLM */
+"Disallow Automatic Recording" = "Não permitir gravação automática";
+
+/* Translated with LLM */
+"Disallow Hoverball Wake-Ups" = "Não permitir ativações da Bola flutuante";
+
+/* Translated with LLM */
+"Disallow Live Captions" = "Não permitir Legendas em direto";
+
+/* Translated with LLM */
+"Discard" = "Descartar";
+
+/* Translated with LLM */
+"discard" = "Descartar";
+
+/* Translated with LLM */
+"Discard Changes" = "Descartar alterações";
+
+/* Translated with LLM */
+"Discard Recording" = "Descartar gravação";
+
+/* Translated with LLM */
+"discard recording" = "descartar gravação";
+
+/* Translated with LLM */
+"Disconnected" = "Desligado";
+
+/* Translated with LLM */
+"Disconnected At" = "Desligado em";
+
+/* Translated with LLM */
+"Discreet Mode" = "Modo discreto";
+
+/* Translated with LLM */
+"Discreet Mode Disabled" = "Modo discreto desativado";
+
+/* Translated with LLM */
+"Discreet Mode Enabled" = "Modo discreto ativado";
+
+/* Translated with LLM */
+"Discreet Voice Memos" = "Memos de voz discretos";
+
+/* Translated with LLM */
+"Dismiss" = "Dispensar";
+
+/* Translated with LLM */
+"Display a notification banner and play an audible notice." = "Mostrar um banner de notificação e reproduzir um aviso sonoro.";
+
+/* Translated with LLM */
+"Display a notification banner and update the badge above the application icon." = "Mostrar um banner de notificação e atualizar o indicador acima do ícone da aplicação.";
+
+/* Translated with LLM */
+"Display a notification banner when recording ends." = "Mostrar um banner de notificação quando a gravação terminar.";
+
+/* Translated with LLM */
+"Display a notification banner when recording starts." = "Mostrar um banner de notificação quando a gravação começar.";
+
+/* Translated with LLM */
+"Display a notification banner when the synchronization fails." = "Mostrar um banner de notificação quando a sincronização falhar.";
+
+/* Translated with LLM */
+"Display contact photos for Phone and FaceTime recordings." = "Mostrar fotografias dos Contactos nas gravações do Telefone e do FaceTime.";
+
+/* Translated with LLM */
+"Display large icons beside recordings instead of waveform previews." = "Mostrar ícones grandes junto às gravações em vez de pré-visualizações da forma de onda.";
+
+/* Translated with LLM */
+"Display the detail of recordings in the notification banner." = "Mostrar os detalhes das gravações no banner de notificação.";
+
+/* Translated with LLM */
+"Display the exact duration of the recorded audio." = "Mostrar a duração exata do áudio gravado.";
+
+/* Translated with LLM */
+"Display the hoverball during a call in the current application." = "Mostrar a Bola flutuante durante uma chamada na aplicação atual.";
+
+/* Translated with LLM */
+"Display the hoverball during a call." = "Mostrar a Bola flutuante durante uma chamada.";
+
+/* Translated with LLM */
+"Display the hoverball when both the audio inputs and outputs are continuously active." = "Mostrar a bola flutuante quando as entradas e saídas de áudio estiverem ambas continuamente ativas.";
+
+/* Translated with LLM */
+"Display the hoverball when record voice memo through this application, or the call recording is manually initiated." = "Mostrar a bola flutuante ao gravar um memo de voz através desta aplicação ou quando a gravação da chamada for iniciada manualmente.";
+
+/* Translated with LLM */
+"Display the name or description of each option." = "Mostrar o nome ou a descrição de cada opção.";
+
+/* Translated with LLM */
+"Display the names of contacts in your address book instead of their phone numbers." = "Mostrar os nomes dos contactos da sua lista de contactos em vez dos respetivos números de telefone.";
+
+/* Translated with LLM */
+"Display the path extension as the format of the recording." = "Mostrar a extensão do caminho como o formato da gravação.";
+
+/* Translated with LLM */
+"Display the preview images of the audio waveform of short recordings." = "Mostrar as imagens de pré-visualização da forma de onda do áudio de gravações curtas.";
+
+/* Translated with LLM */
+"Display the short name of the SIM card used for the recording if available." = "Mostrar o nome abreviado do cartão SIM utilizado na gravação, se disponível.";
+
+/* Translated with LLM */
+"Display the source bundle name of the recording." = "Mostrar o nome do pacote de origem da gravação.";
+
+/* Translated with LLM */
+"Displays a local notification. Returns true if the notification request was sent successfully; otherwise false." = "Apresenta uma notificação local. Devolve verdadeiro se o pedido de notificação tiver sido enviado com êxito; caso contrário, falso.";
+
+/* Translated with LLM */
+"Do you want to clear this log file “%@”?" = "Pretende limpar este ficheiro de registo “%@”?";
+
+/* Translated with LLM */
+"Do you want to merge recordings with “%@”?" = "Pretende fundir as gravações com “%@”?";
+
+/* Translated with LLM */
+"Do you want to reset the software license and restore all the settings to their default values? Your recordings will not be removed." = "Pretende repor a licença do software e restaurar todas as definições para os valores predefinidos? As suas gravações não serão eliminadas.";
+
+/* Translated with LLM */
+"Done" = "Concluído";
+
+/* Translated with LLM */
+"Don’t ask again" = "Não perguntar novamente";
+
+/* Translated with LLM */
+"Don’t Merge" = "Não fundir";
+
+/* Translated with LLM */
+"Double tap to restore __all edges__  \nto their default sizes." = "Toque duas vezes para restaurar __todas as margens__  \npara os tamanhos predefinidos.";
+
+/* Translated with LLM */
+"Downlink (Speaker)" = "Descendente (altifalante)";
+
+/* Translated with LLM */
+"Drag __here__ to adjust  \nthe size of the ___%@___." = "Arraste __aqui__ para ajustar  \no tamanho de ___%@___.";
+
+/* Translated with LLM */
+"Drag the __floating caption__ to adjust height\nDouble-tap to switch __line count__, swipe sideways to change __text size__\nLong press to __choose or remove a background__" = "Arraste a __legenda flutuante__ para ajustar a altura\nToque duas vezes para alternar o __número de linhas__, deslize lateralmente para alterar o __tamanho do texto__\nMantenha premido para __escolher ou remover um fundo__";
+
+/* Translated with LLM */
+"Drag the caption bar to adjust height" = "Arraste a barra de legendas para ajustar a altura";
+
+/* Translated with LLM */
+"Drag the caption bar up or down\nRelease to save automatically" = "Arraste a barra de legendas para cima ou para baixo\nSolte para guardar automaticamente";
+
+/* Translated with LLM */
+"Drag this live caption preview\nChange the vertical center on screen\nRelease to save automatically" = "Arraste esta pré-visualização de legendas em direto\nAltere o centro vertical no ecrã\nSolte para guardar automaticamente";
+
+/* Translated with LLM */
+"Drive ID" = "ID da unidade";
+
+/* Translated with LLM */
+"Dropbox" = "Dropbox";
+
+/* Translated with LLM */
+"Due to environmental limitations, if you encounter blank or missing widgets, please try rebooting your device or rebuilding the icon cache from TrollStore." = "Devido a limitações do ambiente, se encontrar widgets em branco ou em falta, tente reiniciar o dispositivo ou reconstruir a cache de ícones a partir do TrollStore.";
+
+/* Translated with LLM */
+"Due to technical limitations, automation-related capabilities must be implemented via the “Shortcuts” app. You can open the “Shortcuts” app, create a new shortcut containing a “TrollRecorder” action, and select it here." = "Devido a limitações técnicas, as funcionalidades de automatização têm de ser implementadas através da app “Atalhos”. Pode abrir a app “Atalhos”, criar um novo atalho com uma ação “TrollRecorder” e selecioná-lo aqui.";
+
+/* Translated with LLM */
+"Due to technical limitations, non-CallKit calls will not trigger shortcuts related to call states." = "Devido a limitações técnicas, as chamadas que não usam o CallKit não irão acionar atalhos relacionados com os estados das chamadas.";
+
+/* Translated with LLM */
+"Duration" = "Duração";
+
+/* Translated with LLM */
+"duration" = "Duração";
+
+/* Translated with LLM */
+"Duration Before Idle" = "Duração antes de ficar inativo";
+
+/* Translated with LLM */
+"Duration Description" = "Duração (descrição)";
+
+/* Translated with LLM */
+"Duration exceeded." = "Duração excedida.";
+
+/* Translated with LLM */
+"Dynamic Transition" = "Transição dinâmica";
+
+/* Translated with LLM */
+"E.U.L.A." = "CLUF";
+
+/* Translated with LLM */
+"Edit" = "Editar";
+
+/* Translated with LLM */
+"Edit Argument" = "Editar argumento";
+
+/* Translated with LLM */
+"elapsed recording time" = "tempo de gravação decorrido";
+
+/* Translated with LLM */
+"Empty Trash" = "Esvaziar lixo";
+
+/* Translated with LLM */
+"Empty Trash (%@)" = "Esvaziar lixo (%@)";
+
+/* Translated with LLM */
+"Enable Biometric Authentication" = "Ativar autenticação biométrica";
+
+/* Translated with LLM */
+"Enable Face ID" = "Ativar Face ID";
+
+/* Translated with LLM */
+"Enable Jailbreak Root Mode?" = "Ativar o modo de raiz do jailbreak?";
+
+/* Translated with LLM */
+"Enable level metering to drive the real-time waveform on the “Recording” status panel and present a bar indicator when the hoverball is folded." = "Ative a medição de nível para gerar a forma de onda em tempo real no painel de estado “Gravação” e apresentar um indicador de barras quando a Bola flutuante estiver recolhida.";
+
+/* Translated with LLM */
+"Enable Logging" = "Ativar registo";
+
+/* Translated with LLM */
+"Enable Optic ID" = "Ativar Optic ID";
+
+/* Translated with LLM */
+"Enable real-time captions while recording. Turning options on takes effect from the next recording. Turning options off hides the caption window immediately, but background transcription continues until the current recording ends." = "Ativar legendas em tempo real durante a gravação. Ativar as opções tem efeito a partir da gravação seguinte. Desativar as opções oculta imediatamente a janela de legendas, mas a transcrição em segundo plano continua até a gravação atual terminar.";
+
+/* Translated with LLM */
+"Enable Touch ID" = "Ativar Touch ID";
+
+/* Translated with LLM */
+"Enable WebDAV Server" = "Ativar servidor WebDAV";
+
+/* Translated with LLM */
+"Enabled" = "Ativado";
+
+/* Translated with LLM */
+"Enables the WebDAV server to automatically suspend itself when the application goes into the background and the last connection is closed, then resume itself when the application comes back to the foreground." = "Permite que o servidor WebDAV se suspenda automaticamente quando a aplicação passa para segundo plano e a última ligação é fechada, retomando depois quando a aplicação volta para primeiro plano.";
+
+/* Translated with LLM */
+"Encode audio while recording to reduce temporary file size and post-processing time. This may use more CPU and battery, and interrupted recordings may be harder to recover." = "Codificar o áudio durante a gravação para reduzir o tamanho do ficheiro temporário e o tempo de pós-processamento. Isto pode consumir mais CPU e bateria, e as gravações interrompidas podem ser mais difíceis de recuperar.";
+
+/* Translated with LLM */
+"Encoding" = "A codificar";
+
+/* Translated with LLM */
+"end calls" = "terminar chamadas";
+
+/* Translated with LLM */
+"End Date" = "Data de fim";
+
+/* Translated with LLM */
+"End Editing" = "Terminar edição";
+
+/* Translated with LLM */
+"end recording" = "terminar gravação";
+
+/* Translated with LLM */
+"end screen recording" = "terminar gravação do ecrã";
+
+/* Translated with LLM */
+"Ended" = "Terminado";
+
+/* Translated with LLM */
+"Enhanced Automatic Recording" = "Gravação automática melhorada";
+
+/* Translated with LLM */
+"Enhanced Scene Identification" = "Identificação de cena melhorada";
+
+/* Translated with LLM */
+"Ensure Daemon Is Running" = "Certificar-se de que o daemon está em execução";
+
+/* Translated with LLM */
+"Enter Pairing Code" = "Introduzir código de emparelhamento";
+
+/* Translated with LLM */
+"Enter the 4-digit code displayed on “%@”." = "Introduza o código de 4 dígitos apresentado em “%@”.";
+
+/* Translated with LLM */
+"Enter your password" = "Introduza a sua palavra-passe";
+
+/* Translated with LLM */
+"Erase All" = "Apagar tudo";
+
+/* Translated with LLM */
+"Erase all recordings, reset all settings, and clear all caches completely." = "Apagar todas as gravações, repor todas as definições e limpar completamente todas as caches.";
+
+/* Translated with LLM */
+"Erase Almost Completed" = "Apagar quase concluído";
+
+/* Translated with LLM */
+"Erasing…" = "A apagar…";
+
+/* Translated with LLM */
+"Error" = "Erro";
+
+/* Translated with LLM */
+"Error from network storage" = "Erro no armazenamento em rede";
+
+/* Translated with LLM */
+"Error retrieving discovery document: %@" = "Erro ao obter o documento de descoberta: %@";
+
+/* Translated with LLM */
+"exit" = "sair";
+
+/* Translated with LLM */
+"Exit Hoverball" = "Sair da bola flutuante";
+
+/* Translated with LLM */
+"Exit Live Captions" = "Sair das legendas em direto";
+
+/* Translated with LLM */
+"Expand Recursively" = "Expandir recursivamente";
+
+/* Translated with LLM */
+"Export as is…" = "Exportar tal como está…";
+
+/* Translated with LLM */
+"Export as ZIP" = "Exportar como ZIP";
+
+/* Translated with LLM */
+"Export File Name" = "Nome do ficheiro de exportação";
+
+/* Translated with LLM */
+"Export recordings to anywhere you want without limitations." = "Exporte gravações para qualquer lugar sem limitações.";
+
+/* Translated with LLM */
+"Export Service Ready" = "Serviço de exportação pronto";
+
+/* Translated with LLM */
+"Export to Another Device" = "Exportar para outro dispositivo";
+
+/* Translated with LLM */
+"Export to Anywhere" = "Exportar para qualquer lugar";
+
+/* Translated with LLM */
+"Export with Metadata" = "Exportar com metadados";
+
+/* Translated with LLM */
+"Exporting" = "A exportar";
+
+/* Translated with LLM */
+"FaceTime" = "FaceTime";
+
+/* Translated with LLM */
+"FaceTime Audio" = "Áudio do FaceTime";
+
+/* Translated with LLM */
+"FaceTime Exclusion List" = "Lista de exclusão do FaceTime";
+
+/* Translated with LLM */
+"FaceTime VIP" = "VIP do FaceTime";
+
+/* Translated with LLM */
+"Face ID" = "ID de rosto";
+
+/* Translated with LLM */
+"Failed to export %d recordings" = "Não foi possível exportar %d gravações";
+
+/* Translated with LLM */
+"Failed to initialize speech recognizer using current locale “%@”." = "Não foi possível inicializar o reconhecedor de voz com a região atual “%@”.";
+
+/* Translated with LLM */
+"Failed to open file pipe" = "Não foi possível abrir o pipe de ficheiros";
+
+/* Translated with LLM */
+"Failed to perform “%@” operation with service provider “%@”." = "Não foi possível realizar a operação “%1$@” com o prestador de serviços “%2$@”.";
+
+/* Translated with LLM */
+"Failed to play: %@" = "Não foi possível reproduzir: %@";
+
+/* Translated with LLM */
+"Failed to recover: %@" = "Não foi possível recuperar: %@";
+
+/* Translated with LLM */
+"Failed to remove: %@" = "Não foi possível remover: %@";
+
+/* Translated with LLM */
+"Failed to spawn process, reason: %s (%d)" = "Não foi possível iniciar o processo, motivo: %s (%2$d)";
+
+/* Translated with LLM */
+"Failed to start audio player." = "Não foi possível iniciar o reprodutor de áudio.";
+
+/* Translated with LLM */
+"Fatal error occurred. You may need to re-authorize to continue." = "Ocorreu um erro fatal. Poderá ser necessário voltar a autorizar para continuar.";
+
+/* Translated with LLM */
+"Features on this page are under active development, hang tight!" = "As funcionalidades desta página estão em desenvolvimento ativo, aguarde!";
+
+/* Translated with LLM */
+"Features Unlocked" = "Funcionalidades desbloqueadas";
+
+/* Translated with LLM */
+"file" = "ficheiro";
+
+/* Translated with LLM */
+"File Format" = "Formato de ficheiro";
+
+/* Translated with LLM */
+"File Name" = "Nome do ficheiro";
+
+/* Translated with LLM */
+"File not found." = "Ficheiro não encontrado.";
+
+/* Translated with LLM */
+"File Size" = "Tamanho do ficheiro";
+
+/* Translated with LLM */
+"File System" = "Sistema de ficheiros";
+
+/* Translated with LLM */
+"Filter" = "Filtro";
+
+/* Translated with LLM */
+"Finalizing" = "A finalizar";
+
+/* Translated with LLM */
+"finish" = "Concluir";
+
+/* Translated with LLM */
+"finish call" = "terminar chamada";
+
+/* Translated with LLM */
+"Fix File-System" = "Corrigir sistema de ficheiros";
+
+/* Translated with LLM */
+"Focus" = "Focar";
+
+/* Translated with LLM */
+"Fold When Inactive" = "Dobrar quando inativo";
+
+/* Translated with LLM */
+"Follow System" = "Seguir o sistema";
+
+/* Translated with LLM */
+"Font Size" = "Tamanho da letra";
+
+/* Translated with LLM */
+"Force the app to use a specific language. Reopen to apply changes." = "Forçar a app a utilizar um idioma específico. Reabra para aplicar as alterações.";
+
+/* Translated with LLM */
+"Format" = "Formato";
+
+/* Translated with LLM */
+"Formatted Location" = "Localização formatada";
+
+/* Translated with LLM */
+"Forward 15 Seconds" = "Avançar 15 segundos";
+
+/* Translated with LLM */
+"Frequently Asked Questions" = "Perguntas frequentes";
+
+/* Translated with LLM */
+"From %@" = "Desde %@";
+
+/* Translated with LLM */
+"From %@ to %@" = "De %1$@ a %2$@";
+
+/* Translated with LLM */
+"From: %@" = "Desde: %@";
+
+/* Translated with LLM */
+"From…" = "Desde…";
+
+/* Translated with LLM */
+"Full" = "Completo";
+
+/* Translated with LLM */
+"full backup sync" = "sincronização de cópia de segurança completa";
+
+/* Translated with LLM */
+"Full Date" = "Data completa";
+
+/* Translated with LLM */
+"Full Month Name" = "Nome completo do mês";
+
+/* Translated with LLM */
+"Full Time" = "Hora completa";
+
+/* Translated with LLM */
+"Full Year" = "Ano completo";
+
+/* Translated with LLM */
+"Generate and display live captions while recording system audio." = "Gerar e mostrar legendas em direto durante a gravação do áudio do sistema.";
+
+/* Translated with LLM */
+"Generate and display live captions while recording voice memos." = "Gerar e mostrar legendas em direto durante a gravação de memos de voz.";
+
+/* Translated with LLM */
+"Generate live captions for call recordings in the current application." = "Gerar legendas em direto para gravações de chamadas na aplicação atual.";
+
+/* Translated with LLM */
+"Generate live captions for the other side of call recordings." = "Gerar legendas em direto para o outro lado das gravações de chamadas.";
+
+/* Translated with LLM */
+"Generate live captions for your own side of call recordings." = "Gerar legendas em direto para o seu próprio lado das gravações de chamadas.";
+
+/* Translated with LLM */
+"Get ${requestedField}" = "Obter ${requestedField}";
+
+/* Translated with LLM */
+"Get ${requestedSession} call info" = "Obter informações da chamada ${requestedSession}";
+
+/* Translated with LLM */
+"Get ${requestedSession} recording info" = "Obter informações da gravação ${requestedSession}";
+
+/* Translated with LLM */
+"Get advanced control when recording right in your call." = "Obtenha controlo avançado ao gravar diretamente durante a sua chamada.";
+
+/* Translated with LLM */
+"Get Call Duration" = "Obter duração da chamada";
+
+/* Translated with LLM */
+"Get Call Info" = "Obter informações da chamada";
+
+/* Translated with LLM */
+"Get Call Status" = "Obter estado da chamada";
+
+/* Translated with LLM */
+"Get current recording path information as a legacy text value. Prefer “Get Recording Info” for new shortcuts." = "Obter as informações atuais do caminho da gravação como um valor de texto legado. Prefira “Obter informações da gravação” para novos atalhos.";
+
+/* Translated with LLM */
+"Get In Touch" = "Entrar em contacto";
+
+/* Translated with LLM */
+"Get notifications after record complete." = "Receber notificações após a conclusão da gravação.";
+
+/* Translated with LLM */
+"Get primary call information as a single object." = "Obter as informações principais da chamada como um único objeto.";
+
+/* Translated with LLM */
+"Get Recording Duration" = "Obter duração da gravação";
+
+/* Translated with LLM */
+"Get Recording Info" = "Obter informações da gravação";
+
+/* Translated with LLM */
+"Get recording information as a single object." = "Obter as informações da gravação como um único objeto.";
+
+/* Translated with LLM */
+"Get Recording Paths" = "Obter caminhos da gravação";
+
+/* Translated with LLM */
+"Get Recording Status" = "Obter estado da gravação";
+
+/* Translated with LLM */
+"Get Screen Recording Info" = "Obter informações da gravação do ecrã";
+
+/* Translated with LLM */
+"Get screen recording information as a single object." = "Obter as informações da gravação do ecrã como um único objeto.";
+
+/* Translated with LLM */
+"Get Service Info" = "Obter informações do serviço";
+
+/* Translated with LLM */
+"Get the current recording duration as a legacy numeric value. Prefer “Get Recording Info” for new shortcuts." = "Obter a duração atual da gravação como um valor numérico legado. Prefira “Obter informações da gravação” para novos atalhos.";
+
+/* Translated with LLM */
+"Get the current recording status as a legacy Boolean value. The result is true when the selected status field is true; false when it is false or unavailable. Prefer “Get Recording Info” for new shortcuts." = "Obter o estado atual da gravação como um valor booleano legado. O resultado é verdadeiro quando o campo de estado selecionado é verdadeiro; falso quando é falso ou indisponível. Prefira “Obter informações da gravação” para novos atalhos.";
+
+/* Translated with LLM */
+"Get the primary call duration as a legacy numeric value. Prefer “Get Call Info” for new shortcuts." = "Obter a duração principal da chamada como um valor numérico legado. Prefira “Obter informações da chamada” para novos atalhos.";
+
+/* Translated with LLM */
+"Get the primary call status as a legacy text value. Prefer “Get Call Info” for new shortcuts." = "Obter o estado principal da chamada como um valor de texto legado. Prefira “Obter informações da chamada” para novos atalhos.";
+
+/* Translated with LLM */
+"Go Home When Unlocked" = "Ir para o ecrã principal quando desbloqueado";
+
+/* Translated with LLM */
+"Google Drive" = "Google Drive";
+
+/* Translated with LLM */
+"Group Call" = "Chamada em grupo";
+
+/* Translated with LLM */
+"handle incoming calls" = "Gerir chamadas recebidas";
+
+/* Translated with LLM */
+"Handle Incoming Calls" = "Gerir chamadas recebidas";
+
+/* Translated with LLM */
+"hang up calls" = "desligar chamadas";
+
+/* Translated with LLM */
+"hang up incoming call" = "desligar chamada recebida";
+
+/* Translated with LLM */
+"Hide Hoverball" = "Ocultar Bola flutuante";
+
+/* Translated with LLM */
+"Hide the “Voice Memos” app from the lock screen, and hide its “Dynamic Island” activities. This feature may require a re-spring to take effect." = "Ocultar a app “Memos de voz” do ecrã bloqueado e ocultar as suas atividades na “Dynamic Island”. Esta funcionalidade pode exigir um reinício do SpringBoard para entrar em vigor.";
+
+/* Translated with LLM */
+"Hide the “Voice Memos” app from the lock screen, and hide its “Dynamic Island” activities. You have to inject it into “Voice Memos” app via TrollFools or similar technologies." = "Ocultar a app “Memos de voz” do ecrã bloqueado e ocultar as suas atividades na “Dynamic Island”. Tem de a injetar na app “Memos de voz” através do TrollFools ou de tecnologias semelhantes.";
+
+/* Translated with LLM */
+"Hide When Landscape" = "Ocultar no modo horizontal";
+
+/* Translated with LLM */
+"Hide When Snapshot" = "Ocultar ao capturar o ecrã";
+
+/* Translated with LLM */
+"Hours Minutes Seconds" = "Horas Minutos Segundos";
+
+/* Translated with LLM */
+"Hours, 12-hour Clock" = "Horas, relógio de 12 horas";
+
+/* Translated with LLM */
+"Hours, 24-hour Clock" = "Horas, relógio de 24 horas";
+
+/* Translated with LLM */
+"Hoverball" = "Bola flutuante";
+
+/* Translated with LLM */
+"Hoverball (Legacy)" = "Bola flutuante (Legado)";
+
+/* Translated with LLM */
+"Hoverball Plus" = "Bola flutuante Plus";
+
+/* Translated with LLM */
+"Hoverball Size" = "Tamanho da Bola flutuante";
+
+/* Translated with LLM */
+"Hoverball Style" = "Estilo da Bola flutuante";
+
+/* Translated with LLM */
+"hud" = "Bola flutuante";
+
+/* Translated with LLM */
+"HUD" = "Bola flutuante";
+
+/* Translated with LLM */
+"HUD_CALL_RECORDING" = "Gravação de chamadas";
+
+/* Translated with LLM */
+"Hyphen" = "Hífen";
+
+/* Translated with LLM */
+"I Agree to the E.U.L.A." = "Concordo com o E.U.L.A.";
+
+/* Translated with LLM */
+"icloud" = "iCloud";
+
+/* Translated with LLM */
+"icloud backup" = "cópia de segurança do iCloud";
+
+/* Translated with LLM */
+"iCloud Drive" = "iCloud Drive";
+
+/* Translated with LLM */
+"ICP Filling Number: 苏ICP备15002715号-2A" = "Número de registo ICP: 苏ICP备15002715号-2A";
+
+/* Translated with LLM */
+"Idle" = "Inativo";
+
+/* Translated with LLM */
+"If the value contains spaces, please enclose it in quotes." = "Se o valor contiver espaços, coloque-o entre aspas.";
+
+/* Translated with LLM */
+"If there is something wrong with the search indexes, you can reset them here." = "Se houver algum problema com os índices de pesquisa, pode repô-los aqui.";
+
+/* Translated with LLM */
+"If there’s no active phone call, press and hold the power button to perform specified action." = "Se não houver nenhuma chamada telefónica ativa, mantenha premido o botão de alimentação para executar a ação especificada.";
+
+/* Translated with LLM */
+"If there’s no active phone call, press both of the physical volume buttons to perform specified action." = "Se não houver nenhuma chamada telefónica ativa, prima os dois botões físicos de volume para executar a ação especificada.";
+
+/* Translated with LLM */
+"If this happens frequently, turn off “Real-time Encoding” in “Post-processing & Output” settings." = "Se isto acontecer com frequência, desative “Codificação em tempo real” nas definições de “Pós-processamento e saída”.";
+
+/* Translated with LLM */
+"If you modified recordings with Filza or encountered any file-system privilege issues, you can fix them here." = "Se modificou gravações com o Filza ou encontrou problemas de privilégios do sistema de ficheiros, pode corrigi-los aqui.";
+
+/* Translated with LLM */
+"If your phone supports dual SIM cards, the SIM card alias used for the recorded call is displayed here." = "Se o seu telemóvel suportar dois cartões SIM, o alias do cartão SIM utilizado na chamada gravada é apresentado aqui.";
+
+/* Translated with LLM */
+"If you’ve enabled “Backup with iCloud” and the backup is synchronized successfully, this action will be triggered." = "Se tiver ativado “Cópia de segurança com o iCloud” e a cópia de segurança for sincronizada com êxito, esta ação será acionada.";
+
+/* Translated with LLM */
+"Ignore the last modification date on all directories and files and make a deep clone of all recordings." = "Ignorar a data da última modificação em todos os diretórios e ficheiros e fazer uma clonagem profunda de todas as gravações.";
+
+/* Translated with LLM */
+"Import as Ringtone" = "Importar como toque";
+
+/* Translated with LLM */
+"Import Complete" = "Importação concluída";
+
+/* Translated with LLM */
+"Import Failed" = "Falha na importação";
+
+/* Translated with LLM */
+"Import From Another Device" = "Importar de outro dispositivo";
+
+/* Translated with LLM */
+"Import recordings from the Troll Recorder on another device within the local area network." = "Importar gravações do TrollRecorder noutro dispositivo na rede local.";
+
+/* Translated with LLM */
+"In 1 Hour" = "Dentro de 1 hora";
+
+/* Translated with LLM */
+"In 15 Minutes" = "Dentro de 15 minutos";
+
+/* Translated with LLM */
+"Inaccurate Time Detected" = "Hora incorreta detetada";
+
+/* Translated with LLM */
+"Incoming" = "Recebida";
+
+/* Translated with LLM */
+"incoming" = "Recebida";
+
+/* Translated with LLM */
+"Incoming Call" = "Chamada recebida";
+
+/* Translated with LLM */
+"incoming call" = "Chamada recebida";
+
+/* Translated with LLM */
+"Incoming Call Answered" = "Chamada recebida atendida";
+
+/* Translated with LLM */
+"Incoming Call Hang Up" = "Chamada recebida terminada";
+
+/* Translated with LLM */
+"Incoming call recording from “%@” and other %ld applications." = "Gravação de chamada recebida de “%@” e de outras %ld aplicações.";
+
+/* Translated with LLM */
+"Incoming call recording from “%@”." = "Gravação de chamada recebida de “%@”.";
+
+/* Translated with LLM */
+"Inconsistency Found" = "Detetada inconsistência";
+
+/* Translated with LLM */
+"Install" = "Instalar";
+
+/* Translated with LLM */
+"Install Call History Tweak" = "Instalar ajuste do Histórico de chamadas";
+
+/* Translated with LLM */
+"Interrupt any uplink audio or voice-over currently playing to the microphone. Returns true if playback was interrupted; otherwise false." = "Interrompe qualquer áudio de uplink ou narração que esteja a ser reproduzido para o microfone. Devolve verdadeiro se a reprodução tiver sido interrompida; caso contrário, falso.";
+
+/* Translated with LLM */
+"interrupt call playback" = "interromper a reprodução da chamada";
+
+/* Translated with LLM */
+"interrupt uplink audio" = "interromper o áudio de uplink";
+
+/* Translated with LLM */
+"Interrupt Uplink Playback" = "Interromper a reprodução de uplink";
+
+/* Translated with LLM */
+"interrupt uplink playback" = "interromper a reprodução de uplink";
+
+/* Translated with LLM */
+"interrupt voice over" = "interromper a narração";
+
+/* Translated with LLM */
+"Invalid Code Signature" = "Assinatura de código inválida";
+
+/* Translated with LLM */
+"Invalid code signature.\nPlease reinstall this application from TrollStore." = "Assinatura de código inválida.\nReinstale esta aplicação a partir do TrollStore.";
+
+/* Translated with LLM */
+"iPad" = "iPad";
+
+/* Translated with LLM */
+"iPhone" = "iPhone";
+
+/* Translated with LLM */
+"Is Available" = "Está disponível";
+
+/* Translated with LLM */
+"Is Favourite" = "É favorito";
+
+/* Translated with LLM */
+"Is Finalized" = "Está finalizado";
+
+/* Translated with LLM */
+"Is Finalizing" = "Está a finalizar";
+
+/* Translated with LLM */
+"Is Microphone Enabled" = "Microfone ativado";
+
+/* Translated with LLM */
+"Is Paused" = "Está em pausa";
+
+/* Translated with LLM */
+"is recording" = "está a gravar";
+
+/* Translated with LLM */
+"Is Recording" = "Está a gravar";
+
+/* Translated with LLM */
+"Is Running" = "Está em execução";
+
+/* Translated with LLM */
+"Is Service Running" = "Serviço em execução";
+
+/* Translated with LLM */
+"Is Waiting For Device" = "A aguardar o dispositivo";
+
+/* Translated with LLM */
+"ISO Country Code" = "Código ISO do país";
+
+/* Translated with LLM */
+"Item #%lu" = "Item n.º %lu";
+
+/* Translated with LLM */
+"Jailbreak Root Mode" = "Modo de raiz do jailbreak";
+
+/* Translated with LLM */
+"Just in case that you love it." = "Só para o caso de adorar.";
+
+/* Translated with LLM */
+"Just now" = "Agora mesmo";
+
+/* Translated with LLM */
+"Keep recordings, settings and caches in the jailbreak root instead of their default location. iCloud features are not available in this mode." = "Mantenha as gravações, as definições e as caches na raiz do jailbreak em vez da localização predefinida. As funcionalidades do iCloud não estão disponíveis neste modo.";
+
+/* Translated with LLM */
+"Keep Screen On When Connected" = "Manter o ecrã ligado quando ligado";
+
+/* Translated with LLM */
+"Key Event" = "Evento de tecla";
+
+/* Translated with LLM */
+"Keyboard Avoidance" = "Evitar o teclado";
+
+/* Translated with LLM */
+"Kill all applications and restart the render server (backboardd)." = "Encerrar todas as aplicações e reiniciar o servidor de renderização (backboardd).";
+
+/* Translated with LLM */
+"Language Changed" = "Idioma alterado";
+
+/* Translated with LLM */
+"Larger" = "Maior";
+
+/* Translated with LLM */
+"Last successful synchronization: %@" = "Última sincronização bem-sucedida: %@";
+
+/* Translated with LLM */
+"Later" = "Mais tarde";
+
+/* Translated with LLM */
+"Latest" = "Mais recente";
+
+/* Translated with LLM */
+"launch" = "iniciar";
+
+/* Translated with LLM */
+"Launch a temporary WebDAV server and broadcast it within the local area network to allow the Troll Recorder on another device to discover it." = "Iniciar um servidor WebDAV temporário e difundi-lo na rede local para permitir que o TrollRecorder noutro dispositivo o detete.";
+
+/* Translated with LLM */
+"Launch App at End" = "Iniciar a app no final";
+
+/* Translated with LLM */
+"Launch Shield" = "Escudo de arranque";
+
+/* Translated with LLM */
+"Leading & Trailing" = "Início e fim";
+
+/* Translated with LLM */
+"leading edge" = "margem inicial";
+
+/* Translated with LLM */
+"Legacy action. Wait for any calls to be answered and connected. Returns true if a dialing call stops dialing before the timeout; otherwise false. Prefer “Wait for Call Event” for new shortcuts." = "Ação legada. Aguardar que quaisquer chamadas sejam atendidas e ligadas. Devolve verdadeiro se uma chamada em marcação parar de marcar antes do tempo limite; caso contrário, falso. Prefira “Aguardar evento de chamada” para novos atalhos.";
+
+/* Translated with LLM */
+"Legacy call audio action. Prefer “Control Call Muting” for new shortcuts. Returns true if the request was sent to the daemon successfully; otherwise false." = "Ação legada de áudio de chamada. Prefira “Controlar silenciamento de chamadas” para novos atalhos. Devolve verdadeiro se o pedido tiver sido enviado com êxito ao daemon; caso contrário, falso.";
+
+/* Translated with LLM */
+"Legacy hoverball action. Prefer “Control Hoverball” for new shortcuts. Returns true if the hoverball setting was disabled successfully; otherwise false." = "Ação legada da Bola flutuante. Prefira “Controlar Bola flutuante” para novos atalhos. Devolve verdadeiro se a definição da Bola flutuante tiver sido desativada com êxito; caso contrário, falso.";
+
+/* Translated with LLM */
+"Legacy hoverball action. Prefer “Control Hoverball” for new shortcuts. Returns true if the hoverball setting was enabled successfully; otherwise false." = "Ação legada da Bola flutuante. Prefira “Controlar Bola flutuante” para novos atalhos. Devolve verdadeiro se a definição da Bola flutuante tiver sido ativada com êxito; caso contrário, falso.";
+
+/* Translated with LLM */
+"Legacy hoverball action. Prefer “Control Hoverball” for new shortcuts. Returns true if the hoverball setting was toggled successfully; otherwise false." = "Ação legada da Bola flutuante. Prefira “Controlar Bola flutuante” para novos atalhos. Devolve verdadeiro se a definição da Bola flutuante tiver sido alternada com êxito; caso contrário, falso.";
+
+/* Translated with LLM */
+"Legacy incoming call action. Prefer “Handle Incoming Calls” for new shortcuts. Returns true if the request was sent to the daemon successfully; otherwise false." = "Ação legada de chamada recebida. Prefira “Tratar chamadas recebidas” para novos atalhos. Devolve verdadeiro se o pedido tiver sido enviado ao daemon com êxito; caso contrário, falso.";
+
+/* Translated with LLM */
+"Legacy Jailbreak" = "Jailbreak antigo";
+
+/* Translated with LLM */
+"Legacy live captions action. Prefer “Control Live Captions” for new shortcuts. Returns true if live captions were disabled successfully; otherwise false." = "Ação legada de Legendas em direto. Prefira “Controlar Legendas em direto” para novos atalhos. Devolve verdadeiro se as Legendas em direto tiverem sido desativadas com êxito; caso contrário, falso.";
+
+/* Translated with LLM */
+"Legacy live captions action. Prefer “Control Live Captions” for new shortcuts. Returns true if live captions were enabled successfully; otherwise false." = "Ação legada de Legendas em direto. Prefira “Controlar Legendas em direto” para novos atalhos. Devolve verdadeiro se as Legendas em direto tiverem sido ativadas com êxito; caso contrário, falso.";
+
+/* Translated with LLM */
+"Legacy live captions action. Prefer “Control Live Captions” for new shortcuts. Returns true if live captions were toggled successfully; otherwise false." = "Ação legada de Legendas em direto. Prefira “Controlar Legendas em direto” para novos atalhos. Devolve verdadeiro se as Legendas em direto tiverem sido alternadas com êxito; caso contrário, falso.";
+
+/* Translated with LLM */
+"Legacy recording action. Prefer “Control Recording” for new shortcuts. Returns true if the recording request succeeded; otherwise false." = "Ação legada de gravação. Prefira “Controlar gravação” para novos atalhos. Devolve verdadeiro se o pedido de gravação tiver sido bem-sucedido; caso contrário, falso.";
+
+/* Translated with LLM */
+"Legacy recording action. Prefer “Control Recording” for new shortcuts. Returns true if the stop request succeeded; otherwise false." = "Ação legada de gravação. Prefira “Controlar gravação” para novos atalhos. Devolve verdadeiro se o pedido de paragem tiver sido bem-sucedido; caso contrário, falso.";
+
+/* Translated with LLM */
+"Legacy screen recording action. Prefer “Control Screen Recording” for new shortcuts. Returns true if the screen recording request succeeded; otherwise false." = "Ação legada de gravação do ecrã. Prefira “Controlar gravação do ecrã” para novos atalhos. Devolve verdadeiro se o pedido de gravação do ecrã tiver sido bem-sucedido; caso contrário, falso.";
+
+/* Translated with LLM */
+"Legacy screen recording action. Prefer “Control Screen Recording” for new shortcuts. Returns true if the stop request succeeded; otherwise false." = "Ação legada de gravação do ecrã. Prefira “Controlar gravação do ecrã” para novos atalhos. Devolve verdadeiro se o pedido de paragem tiver sido bem-sucedido; caso contrário, falso.";
+
+/* Translated with LLM */
+"Less serious error occurred." = "Ocorreu um erro menos grave.";
+
+/* Translated with LLM */
+"Lifetime Guarantee" = "Garantia vitalícia";
+
+/* Translated with LLM */
+"Line Count" = "Número de linhas";
+
+/* Translated with LLM */
+"Link Device to Havoc" = "Ligar o dispositivo ao Havoc";
+
+/* Translated with LLM */
+"List" = "Lista";
+
+/* Translated with LLM */
+"List and Detail" = "Lista e detalhe";
+
+/* Translated with LLM */
+"List view enabled" = "Vista de lista ativada";
+
+/* Translated with LLM */
+"Live Captions" = "Legendas em direto";
+
+/* Translated with LLM */
+"Live Captions (Legacy)" = "Legendas em direto (legado)";
+
+/* Translated with LLM */
+"Loading…" = "A carregar…";
+
+/* Translated with LLM */
+"local notification" = "notificação local";
+
+/* Translated with LLM */
+"Local Storage" = "Armazenamento local";
+
+/* Translated with LLM */
+"Localized name of the provider application. That is, where this recording comes from." = "Nome localizado da aplicação fornecedora. Ou seja, a origem desta gravação.";
+
+/* Translated with LLM */
+"Locate in Maps" = "Localizar no Maps";
+
+/* Translated with LLM */
+"Location" = "Localização";
+
+/* Translated with LLM */
+"Location Permission Denied" = "Permissão de localização recusada";
+
+/* Translated with LLM */
+"Location Services" = "Serviços de localização";
+
+/* Translated with LLM */
+"Locked" = "Bloqueado";
+
+/* Translated with LLM */
+"Log Viewer" = "Visualizador de registos";
+
+/* Translated with LLM */
+"Logging" = "Registo";
+
+/* Translated with LLM */
+"Login Name: %@" = "Nome de início de sessão: %@";
+
+/* Translated with LLM */
+"Login Password: " = "Palavra-passe de início de sessão: ";
+
+/* Translated with LLM */
+"Login Tips" = "Dicas de início de sessão";
+
+/* Translated with LLM */
+"Long Date" = "Data longa";
+
+/* Translated with LLM */
+"Long press the hoverball to start or stop recording by convenience." = "Mantenha premida a bola flutuante para iniciar ou parar a gravação de forma conveniente.";
+
+/* Translated with LLM */
+"Long Time" = "Hora longa";
+
+/* Translated with LLM */
+"Low Disk Space" = "Espaço em disco insuficiente";
+
+/* Translated with LLM */
+"Made with ♥ by OwnGoal Studio" = "Feito com ♥ pela OwnGoal Studio";
+
+/* Translated with LLM */
+"Mail composition failed" = "Falha ao compor o e-mail";
+
+/* Translated with LLM */
+"Maintenance" = "Manutenção";
+
+/* Translated with LLM */
+"Make a ${requestedMode} recording" = "Fazer uma gravação ${requestedMode}";
+
+/* Translated with LLM */
+"Make a new voice memo, or stop an existing one." = "Criar um novo memo de voz ou parar um existente.";
+
+/* Translated with LLM */
+"Make shallow copies of recordings in a backup domain, and allow iCloud Backup to include them." = "Criar cópias superficiais das gravações num domínio de cópia de segurança e permitir que a Cópia de segurança do iCloud as inclua.";
+
+/* Translated with LLM */
+"Make the associated call recordings displayed on the call history page, jump to TrollRecorder for a playback." = "Mostrar as gravações de chamadas associadas na página do Histórico de chamadas e abrir o TrollRecorder para as reproduzir.";
+
+/* Translated with LLM */
+"Make the device ring or vibrate when recording ends." = "Fazer o dispositivo tocar ou vibrar quando a gravação terminar.";
+
+/* Translated with LLM */
+"Make the device ring or vibrate when recording starts." = "Fazer o dispositivo tocar ou vibrar quando a gravação começar.";
+
+/* Translated with LLM */
+"Make the hoverball invisible when taking screenshots or screen recordings." = "Tornar a bola flutuante invisível ao tirar capturas de ecrã ou gravações de ecrã.";
+
+/* Translated with LLM */
+"Make the hoverball invisible when the device is in landscape orientation." = "Tornar a bola flutuante invisível quando o dispositivo está na orientação horizontal.";
+
+/* Translated with LLM */
+"Make the hoverball semi-transparent or folded when leave it for a while." = "Tornar a bola flutuante semitransparente ou dobrada quando fica inativa durante algum tempo.";
+
+/* Translated with LLM */
+"Make the live caption window invisible when taking screenshots or screen recordings." = "Tornar a janela de Legendas em direto invisível ao tirar capturas de ecrã ou gravações de ecrã.";
+
+/* Translated with LLM */
+"Making a phone call to begin recording." = "A efetuar uma chamada telefónica para iniciar a gravação.";
+
+/* Translated with LLM */
+"Mark" = "Marcar";
+
+/* Translated with LLM */
+"Maximum" = "Máximo";
+
+/* Translated with LLM */
+"Maybe you should look elsewhere — anywhere but here." = "Talvez devesse procurar noutro sítio — em qualquer sítio, menos aqui.";
+
+/* Translated with LLM */
+"Medium" = "Médio";
+
+/* Translated with LLM */
+"Medium Date" = "Data média";
+
+/* Translated with LLM */
+"Medium Time" = "Hora média";
+
+/* Translated with LLM */
+"Merge" = "Juntar";
+
+/* Translated with LLM */
+"Merged File" = "Ficheiro combinado";
+
+/* Translated with LLM */
+"Message" = "Mensagem";
+
+/* Translated with LLM */
+"Metadata" = "Metadados";
+
+/* Translated with LLM */
+"Metadata Path" = "Caminho dos metadados";
+
+/* Translated with LLM */
+"Microphone" = "Microfone";
+
+/* Translated with LLM */
+"microphone" = "Microfone";
+
+/* Translated with LLM */
+"Microphone and speaker are recorded in different channels." = "O microfone e o altifalante são gravados em canais diferentes.";
+
+/* Translated with LLM */
+"microphone audio" = "áudio do microfone";
+
+/* Translated with LLM */
+"microphone off" = "microfone desligado";
+
+/* Translated with LLM */
+"microphone on" = "microfone ligado";
+
+/* Translated with LLM */
+"microphone speech" = "voz do microfone";
+
+/* Translated with LLM */
+"Microsoft OneDrive" = "Microsoft OneDrive";
+
+/* Translated with LLM */
+"Minutes" = "Minutos";
+
+/* Translated with LLM */
+"Missing required permissions to access Google Drive. Please re-authorize with Google and grant all “Google Drive” permissions to “TrollRecorder”." = "Faltam as autorizações necessárias para aceder ao Google Drive. Volte a autorizar com o Google e conceda todas as autorizações do “Google Drive” ao “TrollRecorder”.";
+
+/* Translated with LLM */
+"Mixed" = "Misto";
+
+/* Translated with LLM */
+"Mixer Audio Format" = "Formato de áudio do misturador";
+
+/* Translated with LLM */
+"Mixer File Format" = "Formato de ficheiro do misturador";
+
+/* Translated with LLM */
+"Mixer Quality" = "Qualidade do misturador";
+
+/* Translated with LLM */
+"Month Number" = "Número do mês";
+
+/* Translated with LLM */
+"Monthly Arranged" = "Organizado por mês";
+
+/* Translated with LLM */
+"More icons, more innovation." = "Mais ícones, mais inovação.";
+
+/* Translated with LLM */
+"More Options" = "Mais opções";
+
+/* Translated with LLM */
+"Move deleted recordings to a special folder that allows you to restore them if you change your mind or realize you need them later." = "Mova as gravações eliminadas para uma pasta especial que lhe permite restaurá-las caso mude de ideias ou perceba que precisa delas mais tarde.";
+
+/* Translated with LLM */
+"MPEG-4 Audio" = "Áudio MPEG-4";
+
+/* Translated with LLM */
+"mute" = "Silenciar";
+
+/* Translated with LLM */
+"Mute" = "Silenciar";
+
+/* Translated with LLM */
+"Mute ${requestedChannel}" = "Silenciar ${requestedChannel}";
+
+/* Translated with LLM */
+"mute call" = "silenciar chamada";
+
+/* Translated with LLM */
+"mute call audio" = "silenciar áudio da chamada";
+
+/* Translated with LLM */
+"Mute Existing Calls" = "Silenciar chamadas existentes";
+
+/* Translated with LLM */
+"Mute or unmute the specified channel of all existing calls. Returns true if the request was sent to the daemon successfully; otherwise false." = "Silencie ou reative o som do canal especificado de todas as chamadas existentes. Devolve true se o pedido tiver sido enviado com êxito ao daemon; caso contrário, devolve false.";
+
+/* Translated with LLM */
+"My Favourite" = "O meu favorito";
+
+/* Translated with LLM */
+"My Favourites" = "Os meus favoritos";
+
+/* Translated with LLM */
+"Name" = "Nome";
+
+/* Translated with LLM */
+"Name with Alias" = "Nome com alias";
+
+/* Translated with LLM */
+"Network Code" = "Código de rede";
+
+/* Translated with LLM */
+"Network Storage" = "Armazenamento em rede";
+
+/* Translated with LLM */
+"Never" = "Nunca";
+
+/* Translated with LLM */
+"Never Show This Again" = "Nunca mostrar novamente";
+
+/* Translated with LLM */
+"New" = "Novo";
+
+/* Translated with LLM */
+"New Matching Pattern" = "Novo padrão de correspondência";
+
+/* Translated with LLM */
+"new recording" = "nova gravação";
+
+/* Translated with LLM */
+"New Version Available" = "Nova versão disponível";
+
+/* Translated with LLM */
+"New Version Installed" = "Nova versão instalada";
+
+/* Translated with LLM */
+"NO" = "NÃO";
+
+/* Translated with LLM */
+"No Available Version" = "Nenhuma versão disponível";
+
+/* Translated with LLM */
+"No phone number found in selected contacts." = "Não foi encontrado nenhum número de telefone nos contactos selecionados.";
+
+/* Translated with LLM */
+"No phone number or email address found in selected contacts." = "Não foi encontrado nenhum número de telefone nem endereço de e-mail nos contactos selecionados.";
+
+/* Translated with LLM */
+"No Recording" = "Sem gravação";
+
+/* Translated with LLM */
+"No Recordings to Export" = "Não existem gravações para exportar";
+
+/* Translated with LLM */
+"No speech detected." = "Não foi detetada qualquer fala.";
+
+/* Translated with LLM */
+"No Transition" = "Sem transição";
+
+/* Translated with LLM */
+"None" = "Nenhum";
+
+/* Translated with LLM */
+"Not Implemented" = "Não implementado";
+
+/* Translated with LLM */
+"Not My Favourite" = "Não é o meu favorito";
+
+/* Translated with LLM */
+"Not Now" = "Agora não";
+
+/* Translated with LLM */
+"Not Properly Configured" = "Não configurado corretamente";
+
+/* Translated with LLM */
+"Nothing Imported" = "Nada importado";
+
+/* Translated with LLM */
+"Nothing Inside" = "Não contém nada";
+
+/* Translated with LLM */
+"notification" = "Notificação";
+
+/* Translated with LLM */
+"Notification" = "Notificação";
+
+/* Translated with LLM */
+"Notification Permission Denied" = "Permissão de notificações recusada";
+
+/* Translated with LLM */
+"Notifications" = "Notificações";
+
+/* Translated with LLM */
+"notify" = "notificar";
+
+/* Translated with LLM */
+"Notify at Begin" = "Notificar no início";
+
+/* Translated with LLM */
+"Notify at End" = "Notificar no final";
+
+/* Translated with LLM */
+"Object Viewer" = "Visualizador de objetos";
+
+/* Translated with LLM */
+"Off" = "Desligado";
+
+/* Translated with LLM */
+"OK" = "OK";
+
+/* Translated with LLM */
+"On" = "Ligado";
+
+/* Translated with LLM */
+"On another device, choose “Import From Another Device”, then pick “%@”. Do not leave this page during transmission." = "Noutro dispositivo, escolha “Importar de outro dispositivo” e, em seguida, selecione “%@”. Não saia desta página durante a transmissão.";
+
+/* Translated with LLM */
+"OneDrive" = "OneDrive";
+
+/* Translated with LLM */
+"Only calls from contacts not in your address book or in the “VIP” list will be recorded automatically. VIP contacts will also be added to the favourites." = "Só serão gravadas automaticamente as chamadas de contactos que não constem da sua lista de contactos nem da lista “VIP”. Os contactos VIP serão também adicionados aos favoritos.";
+
+/* Translated with LLM */
+"Only calls from VIP contacts will be recorded automatically and added to the favourites." = "Só serão gravadas automaticamente as chamadas de contactos VIP e adicionadas aos favoritos.";
+
+/* Translated with LLM */
+"Oops!" = "Ups!";
+
+/* Translated with LLM */
+"Open" = "Abrir";
+
+/* Translated with LLM */
+"open" = "Abrir";
+
+/* Translated with LLM */
+"Open Application" = "Abrir aplicação";
+
+/* Translated with LLM */
+"Open Hoverball" = "Abrir Bola flutuante";
+
+/* Translated with LLM */
+"open hoverball" = "Abrir Bola flutuante";
+
+/* Translated with LLM */
+"Open in Filza" = "Abrir no Filza";
+
+/* Translated with LLM */
+"Open in Maps" = "Abrir no Maps";
+
+/* Translated with LLM */
+"Open Live Captions" = "Abrir Legendas em direto";
+
+/* Translated with LLM */
+"open live captions" = "Abrir Legendas em direto";
+
+/* Translated with LLM */
+"Open Troll Recorder" = "Abrir TrollRecorder";
+
+/* Translated with LLM */
+"Open, close, or toggle live captions. Returns true if the live captions setting was changed successfully; otherwise false." = "Abrir, fechar ou alternar as Legendas em direto. Devolve true se a definição das Legendas em direto tiver sido alterada com êxito; caso contrário, devolve false.";
+
+/* Translated with LLM */
+"Open, close, or toggle the recorder hoverball. Returns true if the hoverball setting was changed successfully; otherwise false." = "Abrir, fechar ou alternar a Bola flutuante do gravador. Devolve true se a definição da Bola flutuante tiver sido alterada com êxito; caso contrário, devolve false.";
+
+/* Translated with LLM */
+"Operation Failed" = "Operação falhada";
+
+/* Translated with LLM */
+"Operation Succeed" = "Operação concluída com êxito";
+
+/* Translated with LLM */
+"Operation succeed, but no files transferred." = "A operação foi concluída com êxito, mas não foram transferidos ficheiros.";
+
+/* Translated with LLM */
+"Operator Name" = "Nome do operador";
+
+/* Translated with LLM */
+"Optic ID" = "ID de ótica";
+
+/* Translated with LLM */
+"Options" = "Opções";
+
+/* Translated with LLM */
+"Orbit" = "Órbita";
+
+/* Translated with LLM */
+"Orbit view enabled" = "Vista de órbita ativada";
+
+/* Translated with LLM */
+"Outgoing" = "Efetuada";
+
+/* Translated with LLM */
+"Outgoing Call" = "Chamada efetuada";
+
+/* Translated with LLM */
+"Outgoing Call Answered" = "Chamada efetuada atendida";
+
+/* Translated with LLM */
+"Outgoing Call Hang Up" = "Desligar chamada efetuada";
+
+/* Translated with LLM */
+"Outgoing call recording from “%@” and other %ld applications." = "Gravação de chamada efetuada de “%@” e de outras %ld aplicações.";
+
+/* Translated with LLM */
+"Outgoing call recording from “%@”." = "Gravação de chamada efetuada de “%@”.";
+
+/* Translated with LLM */
+"Page not found" = "Página não encontrada";
+
+/* Translated with LLM */
+"Pairing code" = "Código de emparelhamento";
+
+/* Translated with LLM */
+"Passcode: %@" = "Código de acesso: %@";
+
+/* Translated with LLM */
+"Password (Optional)" = "Palavra-passe (opcional)";
+
+/* Translated with LLM */
+"Password Copied" = "Palavra-passe copiada";
+
+/* Translated with LLM */
+"path" = "caminho";
+
+/* Translated with LLM */
+"Pause" = "Pausar";
+
+/* Translated with LLM */
+"Pause Recording" = "Pausar gravação";
+
+/* Translated with LLM */
+"pause recording" = "pausar gravação";
+
+/* Translated with LLM */
+"Paused" = "Em pausa";
+
+/* Translated with LLM */
+"Perform a full synchronization of “Backup with iCloud” and “Smart Cloud Archive”. Returns true if the daemon is running and synchronization reports success; otherwise false." = "Efetue uma sincronização completa de “Cópia de segurança com o iCloud” e “Arquivo inteligente na nuvem”. Devolve verdadeiro se o daemon estiver em execução e a sincronização indicar êxito; caso contrário, falso.";
+
+/* Translated with LLM */
+"Perform Full Synchronization" = "Efetuar sincronização completa";
+
+/* Translated with LLM */
+"perform synchronization" = "efetuar sincronização";
+
+/* Translated with LLM */
+"Period" = "Ponto";
+
+/* Translated with LLM */
+"Phone" = "Telefone";
+
+/* Translated with LLM */
+"phone" = "Telefone";
+
+/* Translated with LLM */
+"Phone Address" = "Endereço telefónico";
+
+/* Translated with LLM */
+"phone answer" = "atender telefone";
+
+/* Translated with LLM */
+"Phone Call Exclusion List" = "Lista de exclusão de chamadas telefónicas";
+
+/* Translated with LLM */
+"phone call recording" = "gravação de chamadas telefónicas";
+
+/* Translated with LLM */
+"phone call timer" = "cronómetro de chamadas";
+
+/* Translated with LLM */
+"Phone Call VIP" = "Chamada telefónica VIP";
+
+/* Translated with LLM */
+"Phone Number" = "Número de telefone";
+
+/* Translated with LLM */
+"Phone Number or Email Address" = "Número de telefone ou endereço de e-mail";
+
+/* Translated with LLM */
+"phone status" = "estado da chamada";
+
+/* Translated with LLM */
+"Physical Key Combination" = "Combinação de teclas físicas";
+
+/* Translated with LLM */
+"pick up call" = "atender chamada";
+
+/* Translated with LLM */
+"Placemark Name" = "Nome do local";
+
+/* Translated with LLM */
+"Play" = "Reproduzir";
+
+/* Translated with LLM */
+"play" = "Reproduzir";
+
+/* Translated with LLM */
+"Play ${audioFile}" = "Reproduzir ${audioFile}";
+
+/* Translated with LLM */
+"Play an audio file into the current call. Returns true if playback started successfully; otherwise false. Invalid audio files throw an error." = "Reproduz um ficheiro de áudio na chamada atual. Devolve true se a reprodução tiver começado com êxito; caso contrário, false. Ficheiros de áudio inválidos geram um erro.";
+
+/* Translated with LLM */
+"play audio file" = "reproduzir ficheiro de áudio";
+
+/* Translated with LLM */
+"Play Call Audio" = "Reproduzir áudio da chamada";
+
+/* Translated with LLM */
+"play call audio" = "reproduzir áudio da chamada";
+
+/* Translated with LLM */
+"Play Recording Warning" = "Aviso de reprodução da gravação";
+
+/* Translated with LLM */
+"Play Sound" = "Reproduzir som";
+
+/* Translated with LLM */
+"Play Through Receiver" = "Reproduzir pelo auscultador";
+
+/* Translated with LLM */
+"Play Through Speaker" = "Reproduzir pelo altifalante";
+
+/* Translated with LLM */
+"play uplink audio" = "reproduzir áudio da chamada";
+
+/* Translated with LLM */
+"play voice over" = "reproduzir voz sobre";
+
+/* Translated with LLM */
+"Play/Pause" = "Reproduzir/Pausar";
+
+/* Translated with LLM */
+"Playback Rate" = "Velocidade de reprodução";
+
+/* Translated with LLM */
+"Playback Rate: %@x" = "Velocidade de reprodução: %@x";
+
+/* Translated with LLM */
+"Playback Route" = "Rota de reprodução";
+
+/* Translated with LLM */
+"Player Options" = "Opções do reprodutor";
+
+/* Translated with LLM */
+"Please check your mail configuration." = "Verifique a configuração do seu e-mail.";
+
+/* Translated with LLM */
+"Please enter a valid port number between 1 and 65535." = "Introduza um número de porta válido entre 1 e 65535.";
+
+/* Translated with LLM */
+"Please enter the server URL." = "Introduza o URL do servidor.";
+
+/* Translated with LLM */
+"Please keep both devices unlocked while we receive recordings from %@. Do not leave this page during transmission." = "Mantenha ambos os dispositivos desbloqueados enquanto recebemos as gravações de %@. Não saia desta página durante a transmissão.";
+
+/* Translated with LLM */
+"Please note that TrollRecorder is exclusively sold and redeemed through the Havoc Marketplace. We do not sell through any other channels. You are about to open the store page: If this is your first time using the Havoc Marketplace, we recommend logging in with your Google account. If you are a user in mainland China, logging into Google requires a special network." = "Tenha em atenção que o TrollRecorder é vendido e resgatado exclusivamente através do Havoc Marketplace. Não vendemos através de quaisquer outros canais. Está prestes a abrir a página da loja: se for a primeira vez que utiliza o Havoc Marketplace, recomendamos que inicie sessão com a sua conta Google. Se for um utilizador na China continental, o início de sessão no Google requer uma rede especial.";
+
+/* Translated with LLM */
+"Please reinstall this application from TrollStore." = "Reinstale esta aplicação a partir do TrollStore.";
+
+/* Translated with LLM */
+"Please remember to uninstall “%@” from Sileo." = "Lembre-se de desinstalar “%@” do Sileo.";
+
+/* Translated with LLM */
+"Please remember to uninstall “%@” from TrollStore." = "Lembre-se de desinstalar “%@” do TrollStore.";
+
+/* Translated with LLM */
+"Please stay on this screen while we get everything ready." = "Mantenha-se neste ecrã enquanto preparamos tudo.";
+
+/* Translated with LLM */
+"Please try again in a moment." = "Tente novamente dentro de momentos.";
+
+/* Translated with LLM */
+"Popover Control" = "Controlo por popover";
+
+/* Translated with LLM */
+"Populate Location When App Starts" = "Preencher localização ao iniciar a aplicação";
+
+/* Translated with LLM */
+"Popup Banner at Begin" = "Banner no início";
+
+/* Translated with LLM */
+"Popup Banner at End" = "Banner no fim";
+
+/* Translated with LLM */
+"Popup Banner when Fail" = "Banner em caso de falha";
+
+/* Translated with LLM */
+"Popup Banner with Badge" = "Banner com indicador";
+
+/* Translated with LLM */
+"Popup Banner with Detail" = "Banner com detalhes";
+
+/* Translated with LLM */
+"Popup Banner with Sound" = "Banner com som";
+
+/* Translated with LLM */
+"Port (Optional)" = "Porta (opcional)";
+
+/* Translated with LLM */
+"post notification" = "publicar notificação";
+
+/* Translated with LLM */
+"Post-processing & Output" = "Pós-processamento e saída";
+
+/* Translated with LLM */
+"Pre-release Version" = "Versão de pré-lançamento";
+
+/* Translated with LLM */
+"Preparing" = "A preparar";
+
+/* Translated with LLM */
+"Preparing Export Service" = "A preparar o serviço de exportação";
+
+/* Translated with LLM */
+"Preserve All Channels" = "Preservar todos os canais";
+
+/* Translated with LLM */
+"Preset Providers" = "Fornecedores predefinidos";
+
+/* Translated with LLM */
+"Press & Hold Action" = "Ação de manter premido";
+
+/* Translated with LLM */
+"Press & Hold Hoverball" = "Manter premida a Bola flutuante";
+
+/* Translated with LLM */
+"Press & Hold Power Button" = "Manter premido o botão de energia";
+
+/* Translated with LLM */
+"Press and hold the power button to start or stop recording during a call." = "Mantenha premido o botão de energia para iniciar ou parar a gravação durante uma chamada.";
+
+/* Translated with LLM */
+"Press both of the physical volume buttons to start or stop recording during a call." = "Prima os dois botões físicos de volume para iniciar ou parar a gravação durante uma chamada.";
+
+/* Translated with LLM */
+"Press Both Volume Buttons" = "Premir os dois botões de volume";
+
+/* Translated with LLM */
+"Preview and adjust the live caption position, text size, line count, and background." = "Pré-visualize e ajuste a posição das legendas em direto, o tamanho do texto, o número de linhas e o fundo.";
+
+/* Translated with LLM */
+"Preview Disabled" = "Pré-visualização desativada";
+
+/* Translated with LLM */
+"Privacy Policy" = "Política de Privacidade";
+
+/* Translated with LLM */
+"Privacy Policy & User Agreements" = "Política de Privacidade e Termos de Utilização";
+
+/* Translated with LLM */
+"Private Browsing Detected" = "Navegação privada detetada";
+
+/* Translated with LLM */
+"Proceed Anyway" = "Continuar mesmo assim";
+
+/* Translated with LLM */
+"Process execution timeout" = "Tempo limite de execução do processo";
+
+/* Translated with LLM */
+"Process exited with status %d." = "O processo terminou com o estado %d.";
+
+/* Translated with LLM */
+"Process terminated by signal %d." = "O processo foi terminado pelo sinal %d.";
+
+/* Translated with LLM */
+"Process terminated for unknown reasons." = "O processo foi terminado por motivos desconhecidos.";
+
+/* Translated with LLM */
+"Process terminated with exit code %d.\n%@" = "O processo terminou com o código de saída %1$d.\n%2$@";
+
+/* Translated with LLM */
+"Processing" = "A processar";
+
+/* Translated with LLM */
+"Pulse-code modulation" = "Modulação por código de impulsos";
+
+/* Translated with LLM */
+"Purchase" = "Comprar";
+
+/* Translated with LLM */
+"Purchase Tips" = "Dicas de compra";
+
+/* Translated with LLM */
+"Pure TrollStore" = "TrollStore puro";
+
+/* Translated with LLM */
+"Query the latest version from GitHub." = "Consulte a versão mais recente no GitHub.";
+
+/* Translated with LLM */
+"Querying" = "A consultar";
+
+/* Translated with LLM */
+"Quick Recording" = "Gravação rápida";
+
+/* Translated with LLM */
+"Quit and relaunch to continue using the Pro features." = "Saia e volte a abrir para continuar a utilizar as funcionalidades Pro.";
+
+/* Translated with LLM */
+"Quit this application and try again." = "Saia desta aplicação e tente novamente.";
+
+/* Translated with LLM */
+"Rclone Documentation" = "Documentação do Rclone";
+
+/* Translated with LLM */
+"Re-authorize with Dropbox" = "Reautorizar com o Dropbox";
+
+/* Translated with LLM */
+"Re-authorize with Google" = "Reautorizar com o Google";
+
+/* Translated with LLM */
+"Re-authorize with Microsoft" = "Reautorizar com a Microsoft";
+
+/* Translated with LLM */
+"Re-enable Suggested Options" = "Reativar opções sugeridas";
+
+/* Translated with LLM */
+"Reaching Daemon" = "A ligar ao daemon";
+
+/* Translated with LLM */
+"README_APP_DOCUMENTS" = "Esta pasta contém a cópia de segurança das gravações do TrollRecorder.\r\nPode restaurá-las copiando-as de volta para a localização original: /var/mobile/Media/DCIM/TrollRecorder/Recordings";
+
+/* Translated with LLM */
+"README_SERVICE_ARCHIVED_RECORDINGS" = "Esta pasta contém arquivos de ligações físicas às gravações do TrollRecorder.\r\nNão estão incluídos na cópia de segurança do iCloud nem são contabilizados na quota de armazenamento.\r\nNão os elimine, a menos que tenha a certeza de que já não precisa deles.";
+
+/* Translated with LLM */
+"README_SERVICE_RECORDINGS" = "Esta pasta contém as gravações do TrollRecorder.\r\nPode fazer uma cópia de segurança das mesmas copiando-as para uma localização segura.";
+
+/* Translated with LLM */
+"Ready" = "Pronto";
+
+/* Translated with LLM */
+"Ready to record!" = "Pronto para gravar!";
+
+/* Translated with LLM */
+"real-time captions" = "legendas em tempo real";
+
+/* Translated with LLM */
+"Real-time Encoding" = "Codificação em tempo real";
+
+/* Translated with LLM */
+"Received authorization error: %@" = "Erro de autorização recebido: %@";
+
+/* Translated with LLM */
+"Received transient error: %@" = "Erro transitório recebido: %@";
+
+/* Translated with LLM */
+"Receiving Recordings" = "A receber gravações";
+
+/* Translated with LLM */
+"Recents Only" = "Apenas recentes";
+
+/* Translated with LLM */
+"Recommended for Apple devices" = "Recomendado para dispositivos Apple";
+
+/* Translated with LLM */
+"Record" = "Gravar";
+
+/* Translated with LLM */
+"Record (Legacy)" = "Gravar (legado)";
+
+/* Translated with LLM */
+"Record All Calls" = "Gravar todas as chamadas";
+
+/* Translated with LLM */
+"Record all incoming and outgoing calls automatically." = "Gravar automaticamente todas as chamadas recebidas e efetuadas.";
+
+/* Translated with LLM */
+"Record Automatically" = "Gravar automaticamente";
+
+/* Translated with LLM */
+"Record Calls on Other Devices" = "Gravar chamadas noutros dispositivos";
+
+/* Translated with LLM */
+"Record Only When Connected" = "Gravar apenas quando ligado";
+
+/* Translated with LLM */
+"record screen" = "gravar ecrã";
+
+/* Translated with LLM */
+"Record Unknown Calls" = "Gravar chamadas desconhecidas";
+
+/* Translated with LLM */
+"Record with Location" = "Gravar com localização";
+
+/* Translated with LLM */
+"recorder hoverball" = "bola flutuante do gravador";
+
+/* Translated with LLM */
+"Recording" = "A gravar";
+
+/* Translated with LLM */
+"recording" = "A gravar";
+
+/* Translated with LLM */
+"Recording (Localized)" = "Gravação (localizada)";
+
+/* Translated with LLM */
+"Recording Briefly Interrupted" = "Gravação brevemente interrompida";
+
+/* Translated with LLM */
+"recording directory" = "pasta de gravações";
+
+/* Translated with LLM */
+"recording duration" = "duração da gravação";
+
+/* Translated with LLM */
+"recording file" = "ficheiro de gravação";
+
+/* Translated with LLM */
+"Recording has resumed, but audio during the interruption was not recorded." = "A gravação foi retomada, mas o áudio durante a interrupção não foi gravado.";
+
+/* Translated with LLM */
+"Recording Info" = "Informações da gravação";
+
+/* Translated with LLM */
+"recording info" = "Informações da gravação";
+
+/* Translated with LLM */
+"recording information" = "informações da gravação";
+
+/* Translated with LLM */
+"Recording Interrupted" = "Gravação interrompida";
+
+/* Translated with LLM */
+"recording off" = "gravação desativada";
+
+/* Translated with LLM */
+"recording on" = "gravação ativada";
+
+/* Translated with LLM */
+"Recording Options" = "Opções de gravação";
+
+/* Translated with LLM */
+"recording path" = "Caminho da gravação";
+
+/* Translated with LLM */
+"Recording Path" = "Caminho da gravação";
+
+/* Translated with LLM */
+"Recording starts when both the audio inputs and outputs are continuously active." = "A gravação começa quando as entradas e saídas de áudio estão ambas continuamente ativas.";
+
+/* Translated with LLM */
+"recording state" = "estado da gravação";
+
+/* Translated with LLM */
+"recording status" = "estado da gravação";
+
+/* Translated with LLM */
+"Recording successfully started." = "A gravação foi iniciada com êxito.";
+
+/* Translated with LLM */
+"recording switch" = "interruptor de gravação";
+
+/* Translated with LLM */
+"recording timer" = "temporizador de gravação";
+
+/* Translated with LLM */
+"Recording Type" = "Tipo de gravação";
+
+/* Translated with LLM */
+"Recording Type Description" = "Descrição do tipo de gravação";
+
+/* Translated with LLM */
+"Recording will begin when the call is answered." = "A gravação começa quando a chamada for atendida.";
+
+/* Translated with LLM */
+"Recording “%@” is in progress." = "A gravação “%@” está em curso.";
+
+/* Translated with LLM */
+"RECORDING_LOCALIZED" = "Gravação";
+
+/* Translated with LLM */
+"Recordings" = "Gravações";
+
+/* Translated with LLM */
+"Recordings here are permanently removed after 30 days." = "As gravações aqui são eliminadas definitivamente após 30 dias.";
+
+/* Translated with LLM */
+"Recycle Bin" = "Reciclagem";
+
+/* Translated with LLM */
+"Regenerate All" = "Regenerar tudo";
+
+/* Translated with LLM */
+"reject" = "Rejeitar";
+
+/* Translated with LLM */
+"Reject" = "Rejeitar";
+
+/* Translated with LLM */
+"reject call" = "rejeitar chamada";
+
+/* Translated with LLM */
+"Reject Incoming Calls" = "Rejeitar chamadas recebidas";
+
+/* Translated with LLM */
+"Related Application Bundle Identifiers" = "Identificadores de pacote de aplicações relacionadas";
+
+/* Translated with LLM */
+"Related Application Count" = "Número de aplicações relacionadas";
+
+/* Translated with LLM */
+"Relaunched" = "Reiniciado";
+
+/* Translated with LLM */
+"Release" = "Lançamento";
+
+/* Translated with LLM */
+"Release Notes" = "Notas de lançamento";
+
+/* Translated with LLM */
+"Remove" = "Remover";
+
+/* Translated with LLM */
+"Remove all cached waveforms and allow them to be rebuilt from the original recordings." = "Remover todas as formas de onda em cache e permitir que sejam reconstruídas a partir das gravações originais.";
+
+/* Translated with LLM */
+"Remove All Recordings Permanently" = "Remover todas as gravações permanentemente";
+
+/* Translated with LLM */
+"Remove Other Variants" = "Remover outras variantes";
+
+/* Translated with LLM */
+"Remove Outdated Recordings" = "Remover gravações desatualizadas";
+
+/* Translated with LLM */
+"Remove Token" = "Remover token";
+
+/* Translated with LLM */
+"Remove Tokens" = "Remover tokens";
+
+/* Translated with LLM */
+"Rename" = "Mudar o nome";
+
+/* Translated with LLM */
+"Repeat Infinitely" = "Repetir infinitamente";
+
+/* Translated with LLM */
+"Reset" = "Repor";
+
+/* Translated with LLM */
+"Reset All Shortcuts" = "Repor todos os atalhos";
+
+/* Translated with LLM */
+"Reset Password" = "Repor palavra-passe";
+
+/* Translated with LLM */
+"Reset Search Indexes" = "Repor índices de pesquisa";
+
+/* Translated with LLM */
+"Reset Service" = "Repor serviço";
+
+/* Translated with LLM */
+"responses" = "respostas";
+
+/* Translated with LLM */
+"Respring" = "Reiniciar SpringBoard";
+
+/* Translated with LLM */
+"Restart Render Server" = "Reiniciar servidor de renderização";
+
+/* Translated with LLM */
+"Restart Required" = "É necessário reiniciar";
+
+/* Translated with LLM */
+"Restart SpringBoard and “Launch Shield” widgets." = "Reinicie o SpringBoard e os widgets “Escudo de arranque”.";
+
+/* Translated with LLM */
+"Restart Userspace" = "Reiniciar espaço de utilizador";
+
+/* Translated with LLM */
+"Restore" = "Restaurar";
+
+/* Translated with LLM */
+"Restore %d Items From Recycle Bin" = "Restaurar %d itens da Reciclagem";
+
+/* Translated with LLM */
+"restore call audio" = "restaurar áudio da chamada";
+
+/* Translated with LLM */
+"Restore Selected %ld Items" = "Restaurar %ld itens selecionados";
+
+/* Translated with LLM */
+"Restore Selected Item" = "Restaurar item selecionado";
+
+/* Translated with LLM */
+"Restoring" = "A restaurar";
+
+/* Translated with LLM */
+"Resume" = "Retomar";
+
+/* Translated with LLM */
+"Resume Recording" = "Retomar gravação";
+
+/* Translated with LLM */
+"resume recording" = "retomar gravação";
+
+/* Translated with LLM */
+"Resume with Warning" = "Retomar com aviso";
+
+/* Translated with LLM */
+"Retry" = "Tentar novamente";
+
+/* Translated with LLM */
+"Reverse Geocoding" = "Geocodificação inversa";
+
+/* Translated with LLM */
+"Reverse Selection" = "Inverter seleção";
+
+/* Translated with LLM */
+"Rewind 15 Seconds" = "Retroceder 15 segundos";
+
+/* Translated with LLM */
+"Ring" = "Tocar";
+
+/* Translated with LLM */
+"Ring & Vibrate" = "Tocar e vibrar";
+
+/* Translated with LLM */
+"Root" = "Raiz";
+
+/* Translated with LLM */
+"Root directory is empty." = "O diretório raiz está vazio.";
+
+/* Translated with LLM */
+"RootHide Jailbreak" = "Jailbreak RootHide";
+
+/* Translated with LLM */
+"Rootless Jailbreak" = "Jailbreak sem root";
+
+/* Translated with LLM */
+"Runtime Environment: %@" = "Ambiente de execução: %@";
+
+/* Translated with LLM */
+"Sample Rate" = "Taxa de amostragem";
+
+/* Translated with LLM */
+"Sandbox Build" = "Compilação em sandbox";
+
+/* Translated with LLM */
+"Save" = "Guardar";
+
+/* Translated with LLM */
+"Save as Duplicate" = "Guardar como duplicado";
+
+/* Translated with LLM */
+"Save as Duplicate…" = "Guardar como duplicado…";
+
+/* Translated with LLM */
+"saved recording location" = "localização da gravação guardada";
+
+/* Translated with LLM */
+"Say ${requestedText}" = "Dizer ${requestedText}";
+
+/* Translated with LLM */
+"Scene Identification" = "Identificação de cena";
+
+/* Translated with LLM */
+"Scheduled for Automatic Removal" = "Agendada para remoção automática";
+
+/* Translated with LLM */
+"screen" = "ecrã";
+
+/* Translated with LLM */
+"screen capture" = "captura de ecrã";
+
+/* Translated with LLM */
+"screen capture stop" = "parar captura de ecrã";
+
+/* Translated with LLM */
+"Screen Recording Info" = "Informações da gravação do ecrã";
+
+/* Translated with LLM */
+"screen recording info" = "informações da gravação do ecrã";
+
+/* Translated with LLM */
+"screen recording off" = "gravação do ecrã desativada";
+
+/* Translated with LLM */
+"screen recording status" = "estado da gravação do ecrã";
+
+/* Translated with LLM */
+"SCRN: 2025SR1911573" = "Número de registo de software: 2025SR1911573";
+
+/* Translated with LLM */
+"Search" = "Pesquisar";
+
+/* Translated with LLM */
+"Search %@ in %@…" = "Pesquisar %1$@ em %2$@…";
+
+/* Translated with LLM */
+"Search %@…" = "Pesquisar %@…";
+
+/* Translated with LLM */
+"Search Apps…" = "Pesquisar apps…";
+
+/* Translated with LLM */
+"Search Arguments…" = "Pesquisar argumentos…";
+
+/* Translated with LLM */
+"Search Contacts…" = "Pesquisar contactos…";
+
+/* Translated with LLM */
+"Search in %@…" = "Pesquisar em %@…";
+
+/* Translated with LLM */
+"Search in depth with all available information saved when recording such as contact info or locations." = "Pesquise em profundidade com todas as informações disponíveis guardadas durante a gravação, como dados de contacto ou localizações.";
+
+/* Translated with LLM */
+"Search in Maps" = "Pesquisar no Maps";
+
+/* Translated with LLM */
+"Search Recordings…" = "Pesquisar gravações…";
+
+/* Translated with LLM */
+"Search Shortcuts…" = "Pesquisar atalhos…";
+
+/* Translated with LLM */
+"Search Transcript…" = "Pesquisar na transcrição…";
+
+/* Translated with LLM */
+"Searching for nearby devices" = "A procurar dispositivos nas proximidades";
+
+/* Translated with LLM */
+"Seconds" = "Segundos";
+
+/* Translated with LLM */
+"Secure" = "Seguro";
+
+/* Translated with LLM */
+"Secure Payment" = "Pagamento seguro";
+
+/* Translated with LLM */
+"See ya!" = "Até já!";
+
+/* Translated with LLM */
+"Select" = "Selecionar";
+
+/* Translated with LLM */
+"Select a recording to view or play." = "Selecione uma gravação para ver ou reproduzir.";
+
+/* Translated with LLM */
+"Select All" = "Selecionar tudo";
+
+/* Translated with LLM */
+"Select the primary cloud service provider for recording synchronization." = "Selecione o principal fornecedor de serviços na nuvem para a sincronização das gravações.";
+
+/* Translated with LLM */
+"Semi-Transparent" = "Semitransparente";
+
+/* Translated with LLM */
+"Send Diagnostic" = "Enviar diagnóstico";
+
+/* Translated with LLM */
+"Sender Address" = "Endereço do remetente";
+
+/* Translated with LLM */
+"Sender Localized Name" = "Nome localizado do remetente";
+
+/* Translated with LLM */
+"Sender Localized Short Name" = "Nome abreviado localizado do remetente";
+
+/* Translated with LLM */
+"Sender Name" = "Nome do remetente";
+
+/* Translated with LLM */
+"Sender Phone Address" = "Número de telefone do remetente";
+
+/* Translated with LLM */
+"Sender Service Name" = "Nome do serviço do remetente";
+
+/* Translated with LLM */
+"Sender Short Name" = "Nome abreviado do remetente";
+
+/* Translated with LLM */
+"Separated Channels" = "Canais separados";
+
+/* Translated with LLM */
+"Separators" = "Separadores";
+
+/* Translated with LLM */
+"Server" = "Servidor";
+
+/* Translated with LLM */
+"Server started at: %@" = "Servidor iniciado em: %@";
+
+/* Translated with LLM */
+"Server URL" = "URL do servidor";
+
+/* Translated with LLM */
+"service" = "serviço";
+
+/* Translated with LLM */
+"service active" = "serviço ativo";
+
+/* Translated with LLM */
+"Service Info" = "Informações do serviço";
+
+/* Translated with LLM */
+"service info" = "informações do serviço";
+
+/* Translated with LLM */
+"Service is alive" = "O serviço está ativo";
+
+/* Translated with LLM */
+"Service is dead" = "O serviço está inativo";
+
+/* Translated with LLM */
+"service status" = "estado do serviço";
+
+/* Translated with LLM */
+"service statuses" = "estados do serviço";
+
+/* Translated with LLM */
+"Set a new name for this recording, or leave blank to use default." = "Defina um novo nome para esta gravação ou deixe em branco para utilizar o nome predefinido.";
+
+/* Translated with LLM */
+"Settings" = "Definições";
+
+/* Translated with LLM */
+"Setup Failed" = "Falha na configuração";
+
+/* Translated with LLM */
+"Share" = "Partilhar";
+
+/* Translated with LLM */
+"Short Date" = "Data abreviada";
+
+/* Translated with LLM */
+"Short Day of Week String" = "Nome abreviado do dia da semana";
+
+/* Translated with LLM */
+"Short Month Name" = "Nome abreviado do mês";
+
+/* Translated with LLM */
+"Short Time" = "Hora abreviada";
+
+/* Translated with LLM */
+"Show Bundle Name" = "Mostrar nome do pacote";
+
+/* Translated with LLM */
+"Show Contact Avatars" = "Mostrar avatares dos contactos";
+
+/* Translated with LLM */
+"Show Contact Names" = "Mostrar nomes dos contactos";
+
+/* Translated with LLM */
+"Show Hoverball" = "Mostrar Bola flutuante";
+
+/* Translated with LLM */
+"Show Large Icons" = "Mostrar ícones grandes";
+
+/* Translated with LLM */
+"Show Notification" = "Mostrar notificação";
+
+/* Translated with LLM */
+"show notification" = "mostrar notificação";
+
+/* Translated with LLM */
+"Show notification ${requestedMessage}" = "Mostrar notificação ${requestedMessage}";
+
+/* Translated with LLM */
+"Show on Lock Screen" = "Mostrar no ecrã bloqueado";
+
+/* Translated with LLM */
+"Show Option Description" = "Mostrar descrição da opção";
+
+/* Translated with LLM */
+"Show Recording Duration" = "Mostrar duração da gravação";
+
+/* Translated with LLM */
+"Show Recording Format" = "Mostrar formato da gravação";
+
+/* Translated with LLM */
+"Show SIM Card Alias" = "Mostrar alias do cartão SIM";
+
+/* Translated with LLM */
+"Show Waveform Previews" = "Mostrar pré-visualizações da forma de onda";
+
+/* Translated with LLM */
+"Show “View Details” menu item for developers to check the manifests of recordings." = "Mostrar o item de menu “Ver detalhes” para que os programadores possam verificar os manifestos das gravações.";
+
+/* Translated with LLM */
+"Sign in with your Dropbox account to authorize the app to access your Dropbox." = "Inicie sessão com a sua conta Dropbox para autorizar a app a aceder ao seu Dropbox.";
+
+/* Translated with LLM */
+"Sign in with your Google account to authorize the app to access your Google Drive." = "Inicie sessão com a sua conta Google para autorizar a app a aceder ao seu Google Drive.";
+
+/* Translated with LLM */
+"Sign in with your Microsoft account to authorize the app to access your Microsoft OneDrive." = "Inicie sessão com a sua conta Microsoft para autorizar a app a aceder ao seu Microsoft OneDrive.";
+
+/* Translated with LLM */
+"silence call" = "silenciar chamada";
+
+/* Translated with LLM */
+"Silent Mode" = "Modo silencioso";
+
+/* Translated with LLM */
+"SIM Card Alias" = "Alias do cartão SIM";
+
+/* Translated with LLM */
+"Simulator" = "Simulador";
+
+/* Translated with LLM */
+"Simulator (Sandbox)" = "Simulador (Sandbox)";
+
+/* Translated with LLM */
+"Single Line" = "Linha única";
+
+/* Translated with LLM */
+"Skip Silence" = "Ignorar silêncio";
+
+/* Translated with LLM */
+"Smaller" = "Mais pequeno";
+
+/* Translated with LLM */
+"Smart Cloud Archive" = "Arquivo inteligente na nuvem";
+
+/* Translated with LLM */
+"Software License" = "Licença de software";
+
+/* Translated with LLM */
+"Some settings have been reset to default values." = "Algumas definições foram repostas para os valores predefinidos.";
+
+/* Translated with LLM */
+"Something important is missing. Please reinstall “TrollRecorder JB” from Sileo." = "Falta algo importante. Reinstale a app “TrollRecorder JB” a partir do Sileo.";
+
+/* Translated with LLM */
+"Something is wrong, we are not able to verify your license. You can tap “View My Account” to check your orders, purchases or redeem a gift code." = "Algo está errado; não conseguimos verificar a sua licença. Pode tocar em “Ver a minha conta” para consultar as suas encomendas, compras ou resgatar um código de oferta.";
+
+/* Translated with LLM */
+"Sound Level Meter" = "Medidor de nível de som";
+
+/* Translated with LLM */
+"Space" = "Espaço";
+
+/* Translated with LLM */
+"speak call voice over" = "reproduzir voz sobre";
+
+/* Translated with LLM */
+"Speak Call Voice-Over" = "Reproduzir voz sobre a chamada";
+
+/* Translated with LLM */
+"Speak voice-over text into the current call. Returns true if playback started successfully; otherwise false. When waiting for playback to finish, the maximum waiting time is 60 seconds." = "Reproduz o texto de voz sobre na chamada atual. Devolve true se a reprodução tiver começado com êxito; caso contrário, devolve false. Ao aguardar o fim da reprodução, o tempo máximo de espera é de 60 segundos.";
+
+/* Translated with LLM */
+"Speaker" = "Altifalante";
+
+/* Translated with LLM */
+"speaker" = "altifalante";
+
+/* Translated with LLM */
+"speaker off" = "altifalante desligado";
+
+/* Translated with LLM */
+"speaker on" = "altifalante ligado";
+
+/* Translated with LLM */
+"Specified range from %@ to %@ is invalid." = "O intervalo especificado de %1$@ a %2$@ é inválido.";
+
+/* Translated with LLM */
+"Speech Recognition Permission Denied" = "Permissão de reconhecimento de voz recusada";
+
+/* Translated with LLM */
+"spoken audio" = "áudio falado";
+
+/* Translated with LLM */
+"Stable Version" = "Versão estável";
+
+/* Translated with LLM */
+"Standby" = "Em espera";
+
+/* Translated with LLM */
+"start" = "Iniciar";
+
+/* Translated with LLM */
+"Start" = "Iniciar";
+
+/* Translated with LLM */
+"Start Call Recording" = "Iniciar gravação de chamada";
+
+/* Translated with LLM */
+"start daemon" = "iniciar daemon";
+
+/* Translated with LLM */
+"Start Date" = "Data de início";
+
+/* Translated with LLM */
+"Start Recording" = "Iniciar gravação";
+
+/* Translated with LLM */
+"start recording" = "Iniciar gravação";
+
+/* Translated with LLM */
+"Start Screen Recording" = "Iniciar gravação do ecrã";
+
+/* Translated with LLM */
+"start screen recording" = "iniciar gravação do ecrã";
+
+/* Translated with LLM */
+"Start System Audio Recording" = "Iniciar gravação de áudio do sistema";
+
+/* Translated with LLM */
+"Start Voice Memo Recording" = "Iniciar gravação de memo de voz";
+
+/* Translated with LLM */
+"Start, stop, or toggle system screen recording. Returns true if the screen recording request succeeded; otherwise false." = "Iniciar, parar ou ativar/desativar a gravação do ecrã do sistema. Devolve true se o pedido de gravação do ecrã tiver sido bem-sucedido; caso contrário, devolve false.";
+
+/* Translated with LLM */
+"Start, stop, pause, resume, or toggle a recording. Returns true if the recording request succeeded; otherwise false." = "Iniciar, parar, pausar, retomar ou ativar/desativar uma gravação. Devolve true se o pedido de gravação tiver sido bem-sucedido; caso contrário, devolve false.";
+
+/* Translated with LLM */
+"Starting the export service is taking longer than expected. Please check the network and try again." = "O início do serviço de exportação está a demorar mais do que o esperado. Verifique a ligação à rede e tente novamente.";
+
+/* Translated with LLM */
+"status" = "estado";
+
+/* Translated with LLM */
+"Stay Duration" = "Duração de permanência";
+
+/* Translated with LLM */
+"Stay tuned. We’re recording your call in the background." = "Fique atento. Estamos a gravar a sua chamada em segundo plano.";
+
+/* Translated with LLM */
+"stop" = "Parar";
+
+/* Translated with LLM */
+"Stop" = "Parar";
+
+/* Translated with LLM */
+"Stop & Reset Service" = "Parar e repor o serviço";
+
+/* Translated with LLM */
+"Stop & Save" = "Parar e guardar";
+
+/* Translated with LLM */
+"Stop Recording" = "Parar gravação";
+
+/* Translated with LLM */
+"stop recording" = "parar gravação";
+
+/* Translated with LLM */
+"Stop Recording When Disk Exhausted" = "Parar gravação quando o disco estiver cheio";
+
+/* Translated with LLM */
+"Stop Screen Recording" = "Parar gravação do ecrã";
+
+/* Translated with LLM */
+"stop screen recording" = "parar gravação do ecrã";
+
+/* Translated with LLM */
+"Stop Service" = "Parar serviço";
+
+/* Translated with LLM */
+"Successfully authorized to Google and connected to Google Drive." = "Autorização para o Google e ligação ao Google Drive efetuadas com êxito.";
+
+/* Translated with LLM */
+"Successfully authorized to Microsoft and connected to OneDrive." = "Autorização para a Microsoft e ligação ao OneDrive efetuadas com êxito.";
+
+/* Translated with LLM */
+"Successfully connected to Dropbox." = "Ligação ao Dropbox efetuada com êxito.";
+
+/* Translated with LLM */
+"Successfully connected to the server %@." = "Ligação ao servidor %@ efetuada com êxito.";
+
+/* Translated with LLM */
+"Suggested" = "Sugerido";
+
+/* Translated with LLM */
+"Suggested Applications" = "Aplicações sugeridas";
+
+/* Translated with LLM */
+"Switch to list view" = "Mudar para a vista de lista";
+
+/* Translated with LLM */
+"Switch to orbit view" = "Mudar para a vista orbital";
+
+/* Translated with LLM */
+"Sync" = "Sincronizar";
+
+/* Translated with LLM */
+"Sync Service Mode" = "Modo do serviço de sincronização";
+
+/* Translated with LLM */
+"Sync Service Provider" = "Fornecedor do serviço de sincronização";
+
+/* Translated with LLM */
+"Sync: Make local and cloud recordings identical, modifying cloud drives only." = "Sincronização: Tornar as gravações locais e na nuvem idênticas, modificando apenas as unidades na nuvem.";
+
+/* Translated with LLM */
+"synchronization" = "sincronização";
+
+/* Translated with LLM */
+"Synchronization Failed" = "Falha na sincronização";
+
+/* Translated with LLM */
+"Synchronization Locked" = "Sincronização bloqueada";
+
+/* Translated with LLM */
+"Synchronize the playback status of the recording with Control Center." = "Sincronizar o estado de reprodução da gravação com o Centro de controlo.";
+
+/* Translated with LLM */
+"Synchronizing" = "A sincronizar";
+
+/* Translated with LLM */
+"Syntax or usage error occurred." = "Ocorreu um erro de sintaxe ou de utilização.";
+
+/* Translated with LLM */
+"System Applications" = "Aplicações do sistema";
+
+/* Translated with LLM */
+"System Audio" = "Áudio do sistema";
+
+/* Translated with LLM */
+"System Audio Recording" = "Gravação de áudio do sistema";
+
+/* Translated with LLM */
+"system audio recording" = "gravação de áudio do sistema";
+
+/* Translated with LLM */
+"System Language" = "Idioma do sistema";
+
+/* Translated with LLM */
+"System Record" = "Gravação do sistema";
+
+/* Translated with LLM */
+"System Record (Legacy)" = "Gravação do sistema (clássica)";
+
+/* Translated with LLM */
+"system record info" = "informações da gravação do sistema";
+
+/* Translated with LLM */
+"system recording status" = "estado da gravação do sistema";
+
+/* Translated with LLM */
+"Tap __any edge__  \nto select it as an ___active edge___." = "Toque em __qualquer bordo__  \npara o selecionar como um ___bordo ativo___.";
+
+/* Translated with LLM */
+"Tap to add required widget." = "Toque para adicionar o widget obrigatório.";
+
+/* Translated with LLM */
+"Tap to calculate the total size of all recordings." = "Toque para calcular o tamanho total de todas as gravações.";
+
+/* Translated with LLM */
+"Tap to Copy" = "Toque para copiar";
+
+/* Translated with LLM */
+"Tap to Exit" = "Toque para sair";
+
+/* Translated with LLM */
+"Tap to open settings." = "Toque para abrir as definições.";
+
+/* Translated with LLM */
+"Tap to open Wi-Fi settings." = "Toque para abrir as definições de Wi-Fi.";
+
+/* Translated with LLM */
+"Tap to view details" = "Toque para ver os detalhes";
+
+/* Translated with LLM */
+"Technical Error Detected" = "Erro técnico detetado";
+
+/* Translated with LLM */
+"Telephony Utilities" = "Utilitários de telefonia";
+
+/* Translated with LLM */
+"Temporarily Ignore" = "Ignorar temporariamente";
+
+/* Translated with LLM */
+"Temporary error occurred, more retries might fix." = "Ocorreu um erro temporário; mais tentativas podem resolver o problema.";
+
+/* Translated with LLM */
+"Temporary Recording Path" = "Caminho da gravação temporária";
+
+/* Translated with LLM */
+"terminate" = "terminar";
+
+/* Translated with LLM */
+"Terminate all active calls immediately. Returns true if the request was sent to the daemon successfully; otherwise false." = "Terminar imediatamente todas as chamadas ativas. Devolve true se o pedido tiver sido enviado com êxito para o daemon; caso contrário, devolve false.";
+
+/* Translated with LLM */
+"terminate call" = "terminar chamada";
+
+/* Translated with LLM */
+"Terminate Calls" = "Terminar chamadas";
+
+/* Translated with LLM */
+"Test Connection" = "Testar ligação";
+
+/* Translated with LLM */
+"Text Copied" = "Texto copiado";
+
+/* Translated with LLM */
+"text to speech" = "texto para voz";
+
+/* Translated with LLM */
+"The %@ has been interrupted by the system. You may convert the recording manually later." = "A %@ foi interrompida pelo sistema. Pode converter a gravação manualmente mais tarde.";
+
+/* Translated with LLM */
+"The application setup has encountered an unknown error, the Launch Daemon has not responded to our requests. We are attempting to reconnect, please wait. If the issue persists, you may try reinstalling the application." = "A configuração da aplicação encontrou um erro desconhecido; o Launch Daemon não respondeu aos nossos pedidos. Estamos a tentar restabelecer a ligação, aguarde. Se o problema persistir, pode tentar reinstalar a aplicação.";
+
+/* Translated with LLM */
+"The application will launch automatically when recording ends." = "A aplicação será iniciada automaticamente quando a gravação terminar.";
+
+/* Translated with LLM */
+"The audio file to be played to the opposite side." = "O ficheiro de áudio a reproduzir para a outra parte.";
+
+/* Translated with LLM */
+"The bundle identifier of the application that initiated the call." = "O identificador do pacote da aplicação que iniciou a chamada.";
+
+/* Translated with LLM */
+"The call event to wait for." = "O evento de chamada a aguardar.";
+
+/* Translated with LLM */
+"The content of text file “%@” is empty." = "O conteúdo do ficheiro de texto “%@” está vazio.";
+
+/* Translated with LLM */
+"The current state of the call. Possible values are: Dialing, Connected, Disconnected, and Unknown." = "O estado atual da chamada. Os valores possíveis são: A marcar, Ligada, Desligada e Desconhecido.";
+
+/* Translated with LLM */
+"The date and time when the audio was created." = "A data e a hora em que o áudio foi criado.";
+
+/* Translated with LLM */
+"The device will vibrate with special haptic patterns when recording starts and ends." = "O dispositivo vibrará com padrões hápticos especiais quando a gravação começar e terminar.";
+
+/* Translated with LLM */
+"The direction of the call. May not available for all audio files." = "A direção da chamada. Pode não estar disponível para todos os ficheiros de áudio.";
+
+/* Translated with LLM */
+"The direction of the call. Possible values are: Incoming, Outgoing, and Unknown." = "A direção da chamada. Os valores possíveis são: Entrante, Saída e Desconhecida.";
+
+/* Translated with LLM */
+"The display name of the application that initiated the call." = "O nome de apresentação da aplicação que iniciou a chamada.";
+
+/* Translated with LLM */
+"The field of information to get." = "O campo de informação a obter.";
+
+/* Translated with LLM */
+"The file format of the selected audio file." = "O formato do ficheiro de áudio selecionado.";
+
+/* Translated with LLM */
+"The hoverball can display even if you do not unlock your device." = "A Bola flutuante pode ser apresentada mesmo que não desbloqueie o dispositivo.";
+
+/* Translated with LLM */
+"The key combination of “Quick Recording” and “Physical Key Combination” has been changed to “%@”." = "A combinação de teclas de “Gravação rápida” e “Combinação de teclas físicas” foi alterada para “%@”.";
+
+/* Translated with LLM */
+"The latest version of “TrollRecorder” is %@ (%@). Current version is %@ (%@)." = "A versão mais recente do “TrollRecorder” é %1$@ (%2$@). A versão atual é %3$@ (%4$@).";
+
+/* Translated with LLM */
+"The location metadata will be continuously updated while the recording is in progress." = "Os metadados de localização serão atualizados continuamente enquanto a gravação estiver em curso.";
+
+/* Translated with LLM */
+"The location where the recording was recorded." = "A localização onde a gravação foi efetuada.";
+
+/* Translated with LLM */
+"The maximum seconds to wait for calls to be connected." = "O número máximo de segundos a aguardar até as chamadas serem estabelecidas.";
+
+/* Translated with LLM */
+"The maximum seconds to wait for the selected call event." = "O número máximo de segundos a aguardar pelo evento de chamada selecionado.";
+
+/* Translated with LLM */
+"The missing location metadata will be populated if you open the application right after the recording." = "Os metadados de localização em falta serão preenchidos se abrir a aplicação imediatamente após a gravação.";
+
+/* Translated with LLM */
+"The name of the contact." = "O nome do contacto.";
+
+/* Translated with LLM */
+"The name of the sender." = "O nome do remetente.";
+
+/* Translated with LLM */
+"The number of samples per second, higher sample rate means better audio quality with larger file size." = "O número de amostras por segundo; uma taxa de amostragem mais elevada significa melhor qualidade de áudio, com ficheiros de maior tamanho.";
+
+/* Translated with LLM */
+"The options on this page require “Dictation” and on-device speech recognition for the current language. Enable “Dictation” in “Settings” → “General” → “Keyboard” → “Enable Dictation”." = "As opções nesta página requerem “Ditado” e reconhecimento de voz no dispositivo para o idioma atual. Ative “Ditado” em “Definições” → “Geral” → “Teclado” → “Ativar Ditado”.";
+
+/* Translated with LLM */
+"The options on this page require “Speech Recognition” permission. Enable “TrollRecorder” in “Settings” → “Privacy & Security” → “Speech Recognition”. Audio may be sent to Apple for processing." = "As opções nesta página requerem a autorização “Reconhecimento de voz”. Ative o “TrollRecorder” em “Definições” → “Privacidade e Segurança” → “Reconhecimento de voz”. O áudio pode ser enviado à Apple para processamento.";
+
+/* Translated with LLM */
+"the other device" = "o outro dispositivo";
+
+/* Translated with LLM */
+"The phone number of the contact." = "O número de telefone do contacto.";
+
+/* Translated with LLM */
+"The phone number of the sender." = "O número de telefone do remetente.";
+
+/* Translated with LLM */
+"The phone number. Third party application or CallKit calls may not have this value." = "O número de telefone. As chamadas de aplicações de terceiros ou do CallKit podem não ter este valor.";
+
+/* Translated with LLM */
+"The post process mode to be used. Combine mode will squash stereo speaker audio into left channel, with microphone on right channel. Mixed mode will duplicate microphone channel to stereo and mix it with speaker channels." = "O modo de pós-processamento a utilizar. O modo combinado comprime o áudio estéreo do altifalante no canal esquerdo, com o microfone no canal direito. O modo misturado duplica o canal do microfone para estéreo e mistura-o com os canais do altifalante.";
+
+/* Translated with LLM */
+"The primary button action at the right side of the hoverball when no call is active." = "A ação do botão principal no lado direito da Bola flutuante quando não há nenhuma chamada ativa.";
+
+/* Translated with LLM */
+"The selected audio file is invalid or unsupported." = "O ficheiro de áudio selecionado é inválido ou não é suportado.";
+
+/* Translated with LLM */
+"The service is not properly configured." = "O serviço não está devidamente configurado.";
+
+/* Translated with LLM */
+"The service operator name of the sender." = "O nome do operador de serviço do remetente.";
+
+/* Translated with LLM */
+"The session to inspect." = "A sessão a inspecionar.";
+
+/* Translated with LLM */
+"The size of selected audio file." = "O tamanho do ficheiro de áudio selecionado.";
+
+/* Translated with LLM */
+"The text to be played to the opposite side." = "O texto a reproduzir para a outra parte.";
+
+/* Translated with LLM */
+"The time interval before the hoverball becomes idle." = "O intervalo de tempo até a Bola flutuante ficar inativa.";
+
+/* Translated with LLM */
+"The type of content to be recorded." = "O tipo de conteúdo a gravar.";
+
+/* Translated with LLM */
+"The type of recording to control. Any Recording only applies to stop, pause, resume, and toggle." = "O tipo de gravação a controlar. A opção Qualquer gravação aplica-se apenas a parar, pausar, retomar e alternar.";
+
+/* Translated with LLM */
+"The type of recording to stop." = "O tipo de gravação a parar.";
+
+/* Translated with LLM */
+"The unique identifier of the call." = "O identificador único da chamada.";
+
+/* Translated with LLM */
+"The unique identifier of the provider application." = "O identificador único da aplicação fornecedora.";
+
+/* Translated with LLM */
+"The URL is not valid." = "O URL não é válido.";
+
+/* Translated with LLM */
+"There is nothing but air." = "Não há nada além de ar.";
+
+/* Translated with LLM */
+"There is still a risk that the background service will not be able to convert the recording file right after it has been recorded. Fortunately, you can now complete this final step!" = "Ainda existe o risco de o serviço em segundo plano não conseguir converter o ficheiro de gravação imediatamente após a gravação. Felizmente, já pode concluir esta etapa final!";
+
+/* Translated with LLM */
+"There was a problem verifying your identity." = "Ocorreu um problema ao verificar a sua identidade.";
+
+/* Translated with LLM */
+"This feature requires a paid subscription. Please upgrade to use this feature." = "Esta funcionalidade requer uma subscrição paga. Atualize para utilizar esta funcionalidade.";
+
+/* Translated with LLM */
+"This field accept phone number for matching contact." = "Este campo aceita um número de telefone para corresponder ao contacto.";
+
+/* Translated with LLM */
+"This field accept phone number or an email address for matching contact." = "Este campo aceita um número de telefone ou um endereço de e-mail para corresponder ao contacto.";
+
+/* Translated with LLM */
+"This is a widget daemon for Troll Recorder." = "Este é um daemon de widget do TrollRecorder.";
+
+/* Translated with LLM */
+"This option affects the behavior of the “Quick Recording” and “Physical Key Combination”." = "Esta opção afeta o comportamento de “Gravação rápida” e “Combinação de teclas físicas”.";
+
+/* Translated with LLM */
+"This option overrides the “Press & Hold Action” of the Hoverball." = "Esta opção substitui a “Ação ao premir e manter premido” da Bola flutuante.";
+
+/* Translated with LLM */
+"This recording contains multiple audio variants. Saving in-place will delete other variants. Do you still want to continue, or save as duplicate?" = "Esta gravação contém várias variantes de áudio. Guardar no local irá eliminar as outras variantes. Pretende continuar ou guardar como duplicado?";
+
+/* Translated with LLM */
+"This recording is from WeChat, and “WeChat Assistant” helps you populate WeChat contact names and remarks next time.\nYou can buy “TrollRecorder Pro” to enable “WeChat Assistant”, do you want to buy it now?" = "Esta gravação é do WeChat e o “WeChat Assistant” ajuda a preencher os nomes e as observações dos contactos do WeChat da próxima vez.\nPode comprar o “TrollRecorder Pro” para ativar o “WeChat Assistant”. Quer comprá-lo agora?";
+
+/* Translated with LLM */
+"This recording is from WeChat, and “WeChat Assistant” helps you populate WeChat contact names and remarks next time.\nYou don’t seem to have “WeChat Assistant” enabled, do you want to enable it immediately?" = "Esta gravação é do WeChat e o “WeChat Assistant” ajuda a preencher os nomes e as observações dos contactos do WeChat da próxima vez.\nParece que não tem o “WeChat Assistant” ativado. Quer ativá-lo imediatamente?";
+
+/* Translated with LLM */
+"This recording was recorded using “Real-time Encoding”. This recording method does not produce raw temporary audio that can be used for recovery, so interrupted recordings cannot be recovered." = "Esta gravação foi efetuada com “Codificação em tempo real”. Este método de gravação não produz áudio temporário em bruto que possa ser utilizado para recuperação, pelo que as gravações interrompidas não podem ser recuperadas.";
+
+/* Translated with LLM */
+"This version of WeChat (%@) is not supported. Please upgrade to the latest version." = "Esta versão do WeChat (%@) não é suportada. Atualize para a versão mais recente.";
+
+/* Translated with LLM */
+"This version of WeChat (%@) is not tested nor officially supported. Some features may not work as expected." = "Esta versão do WeChat (%@) não foi testada nem é oficialmente suportada. Algumas funcionalidades podem não funcionar como esperado.";
+
+/* Translated with LLM */
+"This version of WeChat (%@) is partially supported. It is recommended to upgrade to the latest version." = "Esta versão do WeChat (%@) é parcialmente suportada. Recomenda-se a atualização para a versão mais recente.";
+
+/* Translated with LLM */
+"This version of WeChat (%@) is supported." = "Esta versão do WeChat (%@) é suportada.";
+
+/* Translated with LLM */
+"This will generate a new password and restart the WebDAV server." = "Isto irá gerar uma nova palavra-passe e reiniciar o servidor WebDAV.";
+
+/* Translated with LLM */
+"Three Lines" = "Três linhas";
+
+/* Translated with LLM */
+"Three-digit Milliseconds" = "Milissegundos com três dígitos";
+
+/* Translated with LLM */
+"Threshold" = "Limiar";
+
+/* Translated with LLM */
+"Time Sensitive" = "Urgente";
+
+/* Translated with LLM */
+"time sensitive notification" = "notificação urgente";
+
+/* Translated with LLM */
+"Timeout" = "Tempo limite";
+
+/* Translated with LLM */
+"Title" = "Título";
+
+/* Translated with LLM */
+"To %@" = "Até %@";
+
+/* Translated with LLM */
+"To activate the “Launch Shield” feature, you have to add the “Troll Recorder” widget to the lock or home screen. Tap “Add Now” to add that widget to the initial page of the home screen. You can long press and drag to change its position later." = "Para ativar a funcionalidade “Escudo de arranque”, tem de adicionar o widget “Troll Recorder” ao ecrã bloqueado ou ao ecrã principal. Toque em “Adicionar agora” para adicionar esse widget à página inicial do ecrã principal. Pode manter premido e arrastar para alterar a sua posição mais tarde.";
+
+/* Translated with LLM */
+"To configure iCloud Drive, go to “Settings” → “Cellular” → “iCloud Drive”." = "Para configurar o iCloud Drive, aceda a “Definições” → “Dados móveis” → “iCloud Drive”.";
+
+/* Translated with LLM */
+"To configure notifications related to recording synchronization, go to “Network Storage” settings page." = "Para configurar as notificações relacionadas com a sincronização das gravações, aceda à página de definições “Armazenamento em rede”.";
+
+/* Translated with LLM */
+"To configure “Press & Hold Action”, you have to remove custom shortcut from “Automation” → “Press & Hold Hoverball”." = "Para configurar a “Ação ao premir e manter premido”, tem de remover o atalho personalizado de “Automação” → “Manter premida a Bola flutuante”.";
+
+/* Translated with LLM */
+"To get a more accurate call history, you have to inject it into “WeChat” app via TrollFools or similar technologies." = "Para obter um histórico de chamadas mais preciso, tem de o injetar na app “WeChat” através do TrollFools ou de tecnologias semelhantes.";
+
+/* Translated with LLM */
+"To keep alive for WebDAV access, you have to select “Always” or “While Using the App” for “Troll Recorder”." = "Para manter a app ativa para acesso WebDAV, tem de selecionar “Sempre” ou “Enquanto estiver a utilizar a app” para o “Troll Recorder”.";
+
+/* Translated with LLM */
+"To use “Smart Cloud Archive”, you have to enable “Background App Refresh” for “Troll Recorder”." = "Para utilizar o “Arquivo inteligente na nuvem”, tem de ativar a “Atualização de apps em segundo plano” para o “Troll Recorder”.";
+
+/* Translated with LLM */
+"To use “Smart Cloud Archive”, you have to sign in to iCloud Drive in “Settings”." = "Para utilizar o “Arquivo inteligente na nuvem”, tem de iniciar sessão no iCloud Drive em “Definições”.";
+
+/* Translated with LLM */
+"To: %@" = "Até: %@";
+
+/* Translated with LLM */
+"toggle" = "Alternar";
+
+/* Translated with LLM */
+"Toggle" = "Alternar";
+
+/* Translated with LLM */
+"Toggle ${requestedMode}" = "Alternar ${requestedMode}";
+
+/* Translated with LLM */
+"Toggle Call Recording" = "Ativar/desativar gravação de chamadas";
+
+/* Translated with LLM */
+"Toggle Hoverball" = "Ativar/desativar a Bola flutuante";
+
+/* Translated with LLM */
+"toggle hoverball" = "ativar/desativar a Bola flutuante";
+
+/* Translated with LLM */
+"Toggle Live Captions" = "Ativar/desativar Legendas em direto";
+
+/* Translated with LLM */
+"toggle live captions" = "ativar/desativar Legendas em direto";
+
+/* Translated with LLM */
+"Toggle Recording" = "Ativar/desativar gravação";
+
+/* Translated with LLM */
+"toggle recording" = "ativar/desativar gravação";
+
+/* Translated with LLM */
+"Toggle Screen Recording" = "Ativar/desativar gravação do ecrã";
+
+/* Translated with LLM */
+"toggle screen recording" = "ativar/desativar gravação do ecrã";
+
+/* Translated with LLM */
+"Toggle System Audio Recording" = "Ativar/desativar gravação de áudio do sistema";
+
+/* Translated with LLM */
+"Toggle Voice Memo Recording" = "Ativar/desativar gravação de memo de voz";
+
+/* Translated with LLM */
+"Token expired. Please re-authorize to continue." = "O token expirou. Volte a autorizar para continuar.";
+
+/* Translated with LLM */
+"top edge" = "margem superior";
+
+/* Translated with LLM */
+"Total size is %@, path is %@" = "O tamanho total é %@, o caminho é %@";
+
+/* Translated with LLM */
+"Touch ID" = "ID de toque";
+
+/* Translated with LLM */
+"To…" = "Até…";
+
+/* Translated with LLM */
+"Track Location Updates" = "Acompanhar atualizações de localização";
+
+/* Translated with LLM */
+"trailing edge" = "margem final";
+
+/* Translated with LLM */
+"Transcript" = "Transcrição";
+
+/* Translated with LLM */
+"Transcript Copied" = "Transcrição copiada";
+
+/* Translated with LLM */
+"Transfer exceeded." = "Limite de transferência excedido.";
+
+/* Translated with LLM */
+"Transfer Recordings" = "Transferir gravações";
+
+/* Translated with LLM */
+"Transition When Idle" = "Transição quando inativo";
+
+/* Translated with LLM */
+"Translated by @AUTHOR_NAME" = "Traduzido por @AUTHOR_NAME";
+
+/* Translated with LLM */
+"Trim" = "Cortar";
+
+/* Translated with LLM */
+"Troll Recorder" = "TrollRecorder";
+
+/* Translated with LLM */
+"Troll Recorder %@" = "TrollRecorder %@";
+
+/* Translated with LLM */
+"tts" = "TTS";
+
+/* Translated with LLM */
+"tts playback" = "reprodução TTS";
+
+/* Translated with LLM */
+"Turn Off “Real-time Encoding”" = "Desativar “Codificação em tempo real”";
+
+/* Translated with LLM */
+"Turn this option off to make the other options on this page take effect for the current application." = "Desative esta opção para que as outras opções desta página tenham efeito na aplicação atual.";
+
+/* Translated with LLM */
+"Two Lines" = "Duas linhas";
+
+/* Translated with LLM */
+"Two-digit Day of Month Number" = "Número do dia do mês com dois dígitos";
+
+/* Translated with LLM */
+"Two-digit Hours, 12-hour Clock" = "Horas com dois dígitos, relógio de 12 horas";
+
+/* Translated with LLM */
+"Two-digit Hours, 24-hour Clock" = "Horas com dois dígitos, relógio de 24 horas";
+
+/* Translated with LLM */
+"Two-digit Minutes" = "Minutos com dois dígitos";
+
+/* Translated with LLM */
+"Two-digit Month Number" = "Número do mês com dois dígitos";
+
+/* Translated with LLM */
+"Two-digit Seconds" = "Segundos com dois dígitos";
+
+/* Translated with LLM */
+"Type to search…" = "Escreva para pesquisar…";
+
+/* Translated with LLM */
+"Unable to locate remote directory for bi-directional synchronization. You may need to create “TrollRecorder/Recordings” directory on the remote storage." = "Não foi possível localizar o diretório remoto para a sincronização bidirecional. Poderá ser necessário criar o diretório “TrollRecorder/Recordings” no armazenamento remoto.";
+
+/* Translated with LLM */
+"Unable to locate your personal “OneDrive”." = "Não foi possível localizar o seu “OneDrive” pessoal.";
+
+/* Translated with LLM */
+"Unable to move your data. Nothing has been changed." = "Não foi possível mover os seus dados. Nada foi alterado.";
+
+/* Translated with LLM */
+"Unable to perform incremental bi-directional synchronization, a full resynchronization is required." = "Não é possível efetuar a sincronização bidirecional incremental; é necessária uma ressincronização completa.";
+
+/* Translated with LLM */
+"Unauthorize" = "Desautorizar";
+
+/* Translated with LLM */
+"Uncompressed" = "Não comprimido";
+
+/* Translated with LLM */
+"Underscore" = "Sublinhado";
+
+/* Translated with LLM */
+"Unknown" = "Desconhecido";
+
+/* Translated with LLM */
+"Unknown Address" = "Endereço desconhecido";
+
+/* Translated with LLM */
+"Unknown Artist" = "Artista desconhecido";
+
+/* Translated with LLM */
+"Unknown Direction" = "Direção desconhecida";
+
+/* Translated with LLM */
+"Unknown Duration" = "Duração desconhecida";
+
+/* Translated with LLM */
+"Unknown Error" = "Erro desconhecido";
+
+/* Translated with LLM */
+"Unknown error occurred." = "Ocorreu um erro desconhecido.";
+
+/* Translated with LLM */
+"Unknown error occurred. Please check the log for more details." = "Ocorreu um erro desconhecido. Consulte o registo para obter mais detalhes.";
+
+/* Translated with LLM */
+"Unknown File Format" = "Formato de ficheiro desconhecido";
+
+/* Translated with LLM */
+"Unknown Location" = "Localização desconhecida";
+
+/* Translated with LLM */
+"Unknown Operator" = "Operador desconhecido";
+
+/* Translated with LLM */
+"Unknown Phone Address" = "Endereço telefónico desconhecido";
+
+/* Translated with LLM */
+"Unknown Place" = "Local desconhecido";
+
+/* Translated with LLM */
+"Unknown Provider" = "Fornecedor desconhecido";
+
+/* Translated with LLM */
+"Unknown Sample Rate" = "Taxa de amostragem desconhecida";
+
+/* Translated with LLM */
+"Unknown Sender" = "Remetente desconhecido";
+
+/* Translated with LLM */
+"Unknown Type" = "Tipo desconhecido";
+
+/* Translated with LLM */
+"Unknown Variant" = "Variante desconhecida";
+
+/* Translated with LLM */
+"Unlock all features?" = "Desbloquear todas as funcionalidades?";
+
+/* Translated with LLM */
+"Unmark" = "Desmarcar";
+
+/* Translated with LLM */
+"unmute" = "Ativar som";
+
+/* Translated with LLM */
+"Unmute" = "Ativar som";
+
+/* Translated with LLM */
+"Unmute ${requestedChannel}" = "Ativar som ${requestedChannel}";
+
+/* Translated with LLM */
+"unmute call" = "ativar som da chamada";
+
+/* Translated with LLM */
+"Unmute Existing Calls" = "Ativar som de chamadas existentes";
+
+/* Translated with LLM */
+"Unspecified" = "Não especificado";
+
+/* Translated with LLM */
+"Unsupported Configuration" = "Configuração não suportada";
+
+/* Translated with LLM */
+"Untitled" = "Sem título";
+
+/* Translated with LLM */
+"Up to 5 Personal Devices" = "Até 5 dispositivos pessoais";
+
+/* Translated with LLM */
+"Updating…" = "A atualizar…";
+
+/* Translated with LLM */
+"Upgrade Now" = "Atualizar agora";
+
+/* Translated with LLM */
+"Upgrade to %@" = "Atualizar para %@";
+
+/* Translated with LLM */
+"uplink" = "ligação ascendente";
+
+/* Translated with LLM */
+"Uplink (Microphone)" = "Uplink (microfone)";
+
+/* Translated with LLM */
+"uplink playback" = "reprodução de uplink";
+
+/* Translated with LLM */
+"uplink voice" = "voz de uplink";
+
+/* Translated with LLM */
+"Upload" = "Carregar";
+
+/* Translated with LLM */
+"Upload, download or synchronize recordings between local and cloud drive." = "Carregue, descarregue ou sincronize gravações entre a unidade local e a unidade na nuvem.";
+
+/* Translated with LLM */
+"Upload: Upload local recordings to cloud drives as is. Restorable." = "Carregar: Carregue as gravações locais para as unidades na nuvem tal como estão. Recuperável.";
+
+/* Translated with LLM */
+"Use biometric authentication to unlock the application. Background playing is not available when this feature is enabled." = "Utilize a autenticação biométrica para desbloquear a aplicação. A reprodução em segundo plano não está disponível quando esta funcionalidade está ativada.";
+
+/* Translated with LLM */
+"Use Cellular Network" = "Utilizar a rede móvel";
+
+/* Translated with LLM */
+"Use Date" = "Utilizar data";
+
+/* Translated with LLM */
+"Use Date Range" = "Utilizar intervalo de datas";
+
+/* Translated with LLM */
+"Use Default Settings" = "Utilizar as definições predefinidas";
+
+/* Translated with LLM */
+"Use Haptic Patterns" = "Utilizar padrões hápticos";
+
+/* Translated with LLM */
+"Use Media Controls" = "Utilizar os controlos multimédia";
+
+/* Translated with LLM */
+"Use Recycle Bin" = "Utilizar a Reciclagem";
+
+/* Translated with LLM */
+"Use Snapshot Transition" = "Utilizar a transição de instantâneo";
+
+/* Translated with LLM */
+"User Agreement" = "Acordo de Utilizador";
+
+/* Translated with LLM */
+"User Applications" = "Aplicações do utilizador";
+
+/* Translated with LLM */
+"User denied access to speech recognition." = "O utilizador negou o acesso ao reconhecimento de voz.";
+
+/* Translated with LLM */
+"User Initiated Recording" = "Gravação iniciada pelo utilizador";
+
+/* Translated with LLM */
+"User Interface Style" = "Estilo da interface de utilizador";
+
+/* Translated with LLM */
+"Username (Optional)" = "Nome de utilizador (opcional)";
+
+/* Translated with LLM */
+"Utility" = "Utilitário";
+
+/* Translated with LLM */
+"Utility (Legacy)" = "Utilitário (Legado)";
+
+/* Translated with LLM */
+"Variant" = "Variante";
+
+/* Translated with LLM */
+"Variant Capitalized" = "Variante (maiúsculas)";
+
+/* Translated with LLM */
+"Variant Description" = "Descrição da variante";
+
+/* Translated with LLM */
+"Verification Failed" = "Falha na verificação";
+
+/* Translated with LLM */
+"Verify License" = "Verificar licença";
+
+/* Translated with LLM */
+"Version %@ Build %@" = "Versão %1$@ Compilação %2$@";
+
+/* Translated with LLM */
+"Version %@ Build %@ - New Version %@ Build %@" = "Versão %1$@ Compilação %2$@ - Nova versão %3$@ Compilação %4$@";
+
+/* Translated with LLM */
+"Vibrate" = "Vibrar";
+
+/* Translated with LLM */
+"View" = "Ver";
+
+/* Translated with LLM */
+"View Details" = "Ver detalhes";
+
+/* Translated with LLM */
+"View Logs" = "Ver registos";
+
+/* Translated with LLM */
+"View Logs: Application" = "Ver registos: Aplicação";
+
+/* Translated with LLM */
+"View Logs: Audio Player" = "Ver registos: Reprodutor de áudio";
+
+/* Translated with LLM */
+"View Logs: Call Monitor" = "Ver registos: Monitor de chamadas";
+
+/* Translated with LLM */
+"View Logs: Call Recorder" = "Ver registos: Gravador de chamadas";
+
+/* Translated with LLM */
+"View Logs: Hoverball" = "Ver registos: Bola flutuante";
+
+/* Translated with LLM */
+"View Logs: Launch Agent" = "Ver registos: Agente de arranque";
+
+/* Translated with LLM */
+"View Logs: Network Storage" = "Ver registos: Armazenamento em rede";
+
+/* Translated with LLM */
+"View Logs: Real-time Recorder" = "Ver registos: Gravador em tempo real";
+
+/* Translated with LLM */
+"View Logs: Speech Utterance" = "Ver registos: Enunciado de voz";
+
+/* Translated with LLM */
+"View Logs: System Audio" = "Ver registos: Áudio do sistema";
+
+/* Translated with LLM */
+"View Logs: Voice Memo" = "Ver registos: Memo de voz";
+
+/* Translated with LLM */
+"View My Account" = "Ver a minha conta";
+
+/* Translated with LLM */
+"View Recording Details" = "Ver detalhes da gravação";
+
+/* Translated with LLM */
+"VIP contacts will always be recorded and added to the favourites." = "Os contactos VIP serão sempre gravados e adicionados aos favoritos.";
+
+/* Translated with LLM */
+"Voice Chat" = "Conversa por voz";
+
+/* Translated with LLM */
+"Voice Memo" = "Memo de voz";
+
+/* Translated with LLM */
+"voice memo recording" = "gravação de memo de voz";
+
+/* Translated with LLM */
+"voice-over" = "voz sobre";
+
+/* Translated with LLM */
+"Voice-Over Voice" = "Voz de voz sobre";
+
+/* Translated with LLM */
+"Voice Memo" = "Memo de voz";
+
+/* Translated with LLM */
+"Voice Memo Recording" = "Gravação de memo de voz";
+
+/* Translated with LLM */
+"Voice Memos" = "Memos de voz";
+
+/* Translated with LLM */
+"VoIP" = "VoIP";
+
+/* Translated with LLM */
+"Volume" = "Volume";
+
+/* Translated with LLM */
+"wait" = "aguardar";
+
+/* Translated with LLM */
+"Wait for ${requestedEvent} call" = "Aguardar evento de chamada ${requestedEvent}";
+
+/* Translated with LLM */
+"Wait for ${requestedEvent} call event" = "Aguardar evento de chamada ${requestedEvent}";
+
+/* Translated with LLM */
+"Wait for ${requestedTimeout} seconds" = "Aguardar ${requestedTimeout} segundos";
+
+/* Translated with LLM */
+"Wait for a call event. Returns call information when the selected event occurs; otherwise returns nothing when the timeout expires." = "Aguarda um evento de chamada. Devolve as informações da chamada quando o evento selecionado ocorre; caso contrário, não devolve nada quando o tempo limite expira.";
+
+/* Translated with LLM */
+"wait for call" = "Aguardar evento de chamada";
+
+/* Translated with LLM */
+"Wait for Call" = "Aguardar evento de chamada";
+
+/* Translated with LLM */
+"wait for call ended" = "aguardar chamada terminada";
+
+/* Translated with LLM */
+"Wait for Call Event" = "Aguardar evento de chamada";
+
+/* Translated with LLM */
+"wait for call event" = "Aguardar evento de chamada";
+
+/* Translated with LLM */
+"Wait for Calls" = "Aguardar chamadas";
+
+/* Translated with LLM */
+"wait for connected call" = "aguardar chamada ligada";
+
+/* Translated with LLM */
+"Wait for Connected Calls" = "Aguardar chamadas ligadas";
+
+/* Translated with LLM */
+"wait for incoming call" = "aguardar chamada recebida";
+
+/* Translated with LLM */
+"wait for outgoing call" = "aguardar chamada efetuada";
+
+/* Translated with LLM */
+"Wait Until Finished" = "Aguardar até terminar";
+
+/* Translated with LLM */
+"Waiting For Device" = "A aguardar o dispositivo";
+
+/* Translated with LLM */
+"Warning, your call is being recorded now. Warning, your call is being recorded now." = "Atenção, a sua chamada está a ser gravada neste momento. Atenção, a sua chamada está a ser gravada neste momento.";
+
+/* Translated with LLM */
+"Waveform Audio" = "Áudio Waveform";
+
+/* Translated with LLM */
+"We are unable to verify your purchase due to inaccurate time. Please ensure that your device’s time is accurate to proceed." = "Não é possível verificar a sua compra devido a uma hora incorreta. Certifique-se de que a hora do seu dispositivo está correta para continuar.";
+
+/* Translated with LLM */
+"We are unable to verify your purchase in private browsing mode. Please ensure that you are not in private browsing mode of Safari to proceed." = "Não é possível verificar a sua compra no modo de navegação privada. Certifique-se de que não está no modo de navegação privada do Safari para continuar.";
+
+/* Translated with LLM */
+"We couldn’t finish importing recordings from %@." = "Não foi possível concluir a importação das gravações de %@.";
+
+/* Translated with LLM */
+"We love colorful and moving backgrounds, but option here for you to disable it." = "Adoramos fundos coloridos e animados, mas disponibilizamos aqui a opção de os desativar.";
+
+/* Translated with LLM */
+"WebDAV" = "WebDAV";
+
+/* Translated with LLM */
+"WebDAV Password Actions" = "Ações da palavra-passe WebDAV";
+
+/* Translated with LLM */
+"WebDAV Server" = "Servidor WebDAV";
+
+/* Translated with LLM */
+"WeChat" = "WeChat";
+
+/* Translated with LLM */
+"WeChat Assistant" = "Assistente do WeChat";
+
+/* Translated with LLM */
+"Welcome to" = "Bem-vindo ao";
+
+/* Translated with LLM */
+"We’re recording system audio in the background." = "Estamos a gravar o áudio do sistema em segundo plano.";
+
+/* Translated with LLM */
+"We’re recording your voice memo in the background." = "Estamos a gravar o seu memo de voz em segundo plano.";
+
+/* Translated with LLM */
+"We’ve got a new phone call recording!" = "Temos uma nova gravação de chamada telefónica!";
+
+/* Translated with LLM */
+"We’ve got a new system audio recording!" = "Temos uma nova gravação de áudio do sistema!";
+
+/* Translated with LLM */
+"We’ve got a new voice memo!" = "Temos um novo memo de voz!";
+
+/* Translated with LLM */
+"We’ve got new phone call recordings!" = "Temos novas gravações de chamadas telefónicas!";
+
+/* Translated with LLM */
+"What’s New" = "Novidades";
+
+/* Translated with LLM */
+"When any of the following actions is triggered, run the shortcut without any notification." = "Quando qualquer uma das seguintes ações for acionada, execute o atalho sem qualquer notificação.";
+
+/* Translated with LLM */
+"When Foreground" = "Quando em primeiro plano";
+
+/* Translated with LLM */
+"When Locked" = "Quando bloqueado";
+
+/* Translated with LLM */
+"When not connected to WLAN, use cellular network to transfer recording. Additional charges may apply." = "Quando não estiver ligado a uma WLAN, utilize a rede móvel para transferir a gravação. Poderão ser aplicadas taxas adicionais.";
+
+/* Translated with LLM */
+"When there is no call…" = "Quando não há nenhuma chamada…";
+
+/* Translated with LLM */
+"When Visible" = "Quando visível";
+
+/* Translated with LLM */
+"When WebDAV server is enabled, whether to allow you to visit from a common web browser like Safari, Chrome, Edge, etc." = "Quando o servidor WebDAV estiver ativado, se deve permitir o acesso a partir de um navegador Web comum, como o Safari, o Chrome, o Edge, etc.";
+
+/* Translated with LLM */
+"Whether to accept or reject incoming calls." = "Se deve aceitar ou rejeitar chamadas recebidas.";
+
+/* Translated with LLM */
+"Whether to discard the recording when stopping. Ignored when starting or toggling." = "Se deve descartar a gravação ao parar. Ignorado ao iniciar ou ao alternar.";
+
+/* Translated with LLM */
+"Whether to force the application to use the light or the dark user interface." = "Se deve forçar a aplicação a utilizar a interface de utilizador clara ou escura.";
+
+/* Translated with LLM */
+"Whether to force the hoverball to use the light or the dark style." = "Se deve forçar a Bola flutuante a utilizar o estilo claro ou escuro.";
+
+/* Translated with LLM */
+"Whether to include microphone audio when starting or toggling screen recording." = "Se deve incluir o áudio do microfone ao iniciar ou ao alternar a gravação do ecrã.";
+
+/* Translated with LLM */
+"Whether to infinitely repeat playing the audio. If enabled, this action will return immediately after it starts playing." = "Se deve repetir infinitamente a reprodução do áudio. Se ativado, esta ação será devolvida imediatamente após o início da reprodução.";
+
+/* Translated with LLM */
+"Whether to mute or unmute call audio." = "Se deve silenciar ou ativar o som do áudio da chamada.";
+
+/* Translated with LLM */
+"Whether to open, close, or toggle live captions." = "Se deve abrir, fechar ou alternar as Legendas em direto.";
+
+/* Translated with LLM */
+"Whether to open, close, or toggle the hoverball." = "Se deve abrir, fechar ou alternar a Bola flutuante.";
+
+/* Translated with LLM */
+"Whether to start, stop, or toggle screen recording." = "Se deve iniciar, parar ou alternar a gravação do ecrã.";
+
+/* Translated with LLM */
+"Whether to start, stop, pause, resume, or toggle recording." = "Se deve iniciar, parar, pausar, retomar ou alternar a gravação.";
+
+/* Translated with LLM */
+"Whether to wait until playback finishes. If disabled, this action will return immediately after playback starts." = "Se deve aguardar até que a reprodução termine. Se desativado, esta ação será devolvida imediatamente após o início da reprodução.";
+
+/* Translated with LLM */
+"Whether to wait until playback finishes. If disabled, this action will return immediately after playback starts. Repeat Infinitely always returns immediately after playback starts." = "Se deve aguardar até que a reprodução termine. Se desativado, esta ação será devolvida imediatamente após o início da reprodução. Repetir infinitamente devolve sempre imediatamente após o início da reprodução.";
+
+/* Translated with LLM */
+"Which channel to control." = "Qual o canal a controlar.";
+
+/* Translated with LLM */
+"Which channel to mute." = "Qual o canal a silenciar.";
+
+/* Translated with LLM */
+"Which channel to unmute." = "Qual o canal a ativar o som.";
+
+/* Translated with LLM */
+"Which edges of the screen the hoverball can be attached to." = "A que limites do ecrã a Bola flutuante pode ser fixada.";
+
+/* Translated with LLM */
+"Why don’t you make a phone call?" = "Porque não faz uma chamada telefónica?";
+
+/* Translated with LLM */
+"Wi-Fi Required" = "Wi-Fi necessário";
+
+/* Translated with LLM */
+"Will start recording automatically on audio or video calls in the current application." = "Iniciará a gravação automaticamente em chamadas de áudio ou vídeo na aplicação atual.";
+
+/* Translated with LLM */
+"Will start recording automatically on audio or video calls." = "Iniciará a gravação automaticamente em chamadas de áudio ou vídeo.";
+
+/* Translated with LLM */
+"Write ID3 tags to the exported audio files, including title, artist, album, genre, year, and artwork." = "Escrever etiquetas ID3 nos ficheiros de áudio exportados, incluindo título, artista, álbum, género, ano e capa.";
+
+/* Translated with LLM */
+"Write latitude and longitude to the recording metadata." = "Escrever a latitude e a longitude nos metadados da gravação.";
+
+/* Translated with LLM */
+"Write runtime logs into filesystem. You need to restart services to apply changes." = "Escrever os registos de execução no sistema de ficheiros. É necessário reiniciar os serviços para aplicar as alterações.";
+
+/* Translated with LLM */
+"Year Month Day" = "Ano Mês Dia";
+
+/* Translated with LLM */
+"YES" = "SIM";
+
+/* Translated with LLM */
+"You are about to erase all recordings, reset all settings, and clear all caches completely.\nTHIS OPERATION CANNOT BE UNDONE!" = "Está prestes a apagar todas as gravações, repor todas as definições e limpar completamente todas as caches.\nESTA OPERAÇÃO NÃO PODE SER DESFEITA!";
+
+/* Translated with LLM */
+"You are about to fix the file-system owners and permissions of all recordings and settings." = "Está prestes a corrigir os proprietários e as permissões do sistema de ficheiros de todas as gravações e definições.";
+
+/* Translated with LLM */
+"You are already using the latest version of “TrollRecorder” %@ (%@)." = "Já está a utilizar a versão mais recente do “TrollRecorder” %1$@ (%2$@).";
+
+/* Translated with LLM */
+"You can download a voice pack in “Settings” → “Accessibility” → “VoiceOver” → “Speech” → “Voice” to download voice packs, and then choose one here for voice announcements." = "Pode descarregar um pacote de vozes em “Definições” → “Acessibilidade” → “VoiceOver” → “Fala” → “Voz” e, em seguida, escolher um aqui para os anúncios de voz.";
+
+/* Translated with LLM */
+"You have to select “Always” for “Troll Recorder” to determine your location in background. If you select “While Using the App”, locations will be updated only when you launch the application after recording." = "Tem de selecionar “Sempre” para o “Troll Recorder” determinar a sua localização em segundo plano. Se selecionar “Enquanto estiver a utilizar a app”, as localizações só serão atualizadas quando iniciar a aplicação após a gravação.";
+
+/* Translated with LLM */
+"You may need to enable “Enhanced Automatic Recording” or “Enhanced Scene Identification” in order to make options on this page to take effect." = "Poderá ter de ativar “Gravação automática melhorada” ou “Identificação de cenas melhorada” para que as opções desta página entrem em vigor.";
+
+/* Translated with LLM */
+"You may need to reboot your device to make this application work properly." = "Poderá ser necessário reiniciar o seu dispositivo para que esta aplicação funcione corretamente.";
+
+/* Translated with LLM */
+"Your data has been moved, but userspace could not be restarted. Please restart userspace manually." = "Os seus dados foram movidos, mas não foi possível reiniciar o espaço do utilizador. Reinicie o espaço do utilizador manualmente.";
+
+/* Translated with LLM */
+"Your information on this %@ will be uploaded and merged with the recordings stored in “%@”." = "As suas informações neste %1$@ serão carregadas e fundidas com as gravações armazenadas em “%2$@”.";
+
+/* Translated with LLM */
+"Your recordings, settings and caches will be moved back to their default location. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "As suas gravações, definições e caches serão movidas de volta para a localização predefinida. Qualquer gravação em curso será interrompida. O espaço do utilizador precisa de ser reiniciado para aplicar esta alteração.";
+
+/* Translated with LLM */
+"Your recordings, settings and caches will be moved to the jailbreak root. “Smart Cloud Archive” and “Backup With iCloud” will be turned off. Any recording in progress will be stopped. Userspace needs to restart to apply this change." = "As suas gravações, definições e caches serão movidas para a raiz do jailbreak. “Arquivo inteligente na nuvem” e “Cópia de segurança com o iCloud” serão desativados. Qualquer gravação em curso será interrompida. O espaço do utilizador precisa de ser reiniciado para aplicar esta alteração.";
+
+/* Translated with LLM */
+"You’re now using the free version of “TrollRecorder JB”." = "Está agora a utilizar a versão gratuita do “TrollRecorder JB”.";
+
+/* Translated with LLM */
+"You’re now using the free version of “TrollRecorder”." = "Está agora a utilizar a versão gratuita do “TrollRecorder”.";
+
+/* Translated with LLM */
+"You’ve changed the display language of the application to “%@”. A respring is required to completely apply the changes." = "Alterou o idioma de visualização da aplicação para “%@”. É necessário reiniciar o SpringBoard para aplicar completamente as alterações.";
+
+/* Translated with LLM */
+"You’ve changed “Custom Export Name”. Do you want to regenerate the archived recordings in “Network Storage”?\nThis operation may take a while and consume extra cellular data traffic quota. You may want to delete “TrollRecorder/ArchivedRecordings” from your cloud drives to avoid duplicates." = "Alterou o “Nome de exportação personalizado”. Quer regenerar as gravações arquivadas em “Armazenamento em rede”?\nEsta operação pode demorar algum tempo e consumir quota adicional de tráfego de dados móveis. Poderá querer eliminar “TrollRecorder/ArchivedRecordings” das suas unidades na nuvem para evitar duplicados.";
+
+/* Translated with LLM */
+"You’ve chosen to proceed without valid code signature. You can still use the application to view or export existing recordings, but other features may not be available." = "Optou por continuar sem uma assinatura de código válida. Ainda pode utilizar a aplicação para ver ou exportar gravações existentes, mas outras funcionalidades poderão não estar disponíveis.";
+
+/* Translated with LLM */
+"You’ve enabled biometric authentication so it’s required to verify your identity." = "Ativou a autenticação biométrica, pelo que é necessário verificar a sua identidade.";
+
+/* Translated with LLM */
+"You’ve pressed cancel." = "Premiu cancelar.";
+
+/* Translated with LLM */
+"You’ve pressed password." = "Premiu palavra-passe.";
+
+/* Translated with LLM */
+"¼ Audio CD" = "¼ CD de áudio";
+
+/* Translated with LLM */
+"½ Audio CD" = "½ CD de áudio";
+
+/* Translated with LLM */
+"“%@” is not available." = "“%@” não está disponível.";
+
+/* Translated with LLM */
+"“Background App Refresh” Permission Denied" = "Permissão “Atualização de apps em segundo plano” recusada";
+
+/* Translated with LLM */
+"“iCloud Drive” Not Logged In" = "“iCloud Drive” sem sessão iniciada";
+
+/* Translated with LLM */
+"“Launch Shield” is enabled: the service will be re-enabled in some scenarios. To permanently stop the service, disable “Advanced Options” → “Launch Shield”, quit and reopen the application, then select this option again." = "“Escudo de arranque” está ativado: o serviço será reativado em algumas situações. Para parar o serviço permanentemente, desative “Opções avançadas” → “Escudo de arranque”, saia e volte a abrir a aplicação e, em seguida, selecione novamente esta opção.";
+
+/* Translated with LLM */
+"“TrollRecorder JB” and TrollStore versions are both installed. Please remove both of them, re-install “TrollRecorder JB” from Sileo, or “TrollRecorder” from TrollStore." = "As versões “TrollRecorder JB” e TrollStore estão ambas instaladas. Remova ambas e reinstale o “TrollRecorder JB” a partir do Sileo ou o “TrollRecorder” a partir do TrollStore.";
+
+/* Translated with LLM */
+"“TrollRecorder JB” is not compatible with Bootstrap (RootHide). Please remove “TrollRecorder JB”, and install “TrollRecorder” from TrollStore." = "O “TrollRecorder JB” não é compatível com o Bootstrap (RootHide). Remova o “TrollRecorder JB” e instale o “TrollRecorder” a partir do TrollStore.";
+
+/* Translated with LLM */
+"“TrollRecorder” is not compatible with this version of iOS." = "O “TrollRecorder” não é compatível com esta versão do iOS.";
+
+/* Translated with LLM */
+"…" = "…";
